@@ -660,6 +660,8 @@ body.mobile #keyhint{display:none!important}
 #pedido{padding:0}
 #pedido .pl-l{position:absolute;left:0;top:0;bottom:0;width:820px;padding:var(--m)}
 #pedido .pl-r{position:absolute;right:0;top:0;bottom:0;width:1100px;padding:70px var(--m) 70px 80px;background:var(--orbyt-platino);color:var(--orbyt-azul-profundo)}
+#pedido .pl-r::after{content:"";position:absolute;left:calc(100% - 2px);top:-100vh;bottom:-100vh;width:100vw;background:var(--orbyt-platino);pointer-events:none}
+body.mobile #pedido .pl-r::after{display:none}
 #pedido .h1{font-size:60px;margin-top:34px}
 #pedido .zero{font-family:var(--font-display);font-weight:800;font-size:112px;color:var(--brand-accent);line-height:.9;letter-spacing:-.03em;margin-top:40px}
 #pedido .zero small{display:block;font-family:var(--font-body);font-weight:300;font-size:21px;color:var(--brand-text-muted);letter-spacing:0;margin-top:12px}
@@ -1739,7 +1741,7 @@ const HS = [
   {x:0.80, y:1.20, s:1.00, r:4,   o:.4},   // speakers
   {x:0.85, y:-0.85,s:0.90, r:-6,  o:.4},   // marcas
   {x:0.48, y:0.04, s:0.50, r:0,   o:.3},   // versión mínima
-  {x:0.15, y:1.02, s:0.95, r:-4,  o:.55},  // equipo
+  {x:0.15, y:1.07, s:0.95, r:-4,  o:.55},  // equipo
   {x:-0.62,y:1.22, s:0.90, r:-6,  o:.5}    // pedido (al final)
 ];
 const halo = {
