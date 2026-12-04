@@ -1067,6 +1067,14 @@ body.mobile #jumpback{left:16px;bottom:16px}
   .grain{animation:none}
   #mapsvg .pulse,.iso .ipulse,#flowsvg .lk,.pinsbox .lnk{animation:none!important}
 }
+/* s11 equipo · versión oscura con halo, como el resto */
+#s11 .tstats b,#s11 .creds .k,#s11 .team li.more b{color:var(--orbyt-verde-claro)}
+#s11 .tstats span,#s11 .team span,#s11 .creds span{color:var(--brand-text-muted)}
+#s11 .team,#s11 .team li,#s11 .creds,#s11 .creds li{border-color:var(--brand-border)}
+#s11 .creds li:hover{background:rgb(227 227 227 / .05)}
+#s11 .creds li .plus{border-color:rgb(227 227 227 / .3);color:var(--orbyt-platino)}
+#s11 .creds li:hover .plus{background:var(--orbyt-verde-claro);border-color:var(--orbyt-verde-claro);color:var(--orbyt-azul-profundo)}
+#s11 .hint11{color:var(--brand-text-muted)}
 </style>
 </head>
 <body>
@@ -1521,7 +1529,7 @@ body.mobile #jumpback{left:16px;bottom:16px}
   </section>
 
   <!-- 12 · EQUIPO (claro) -->
-  <section class="slide light" id="s11" data-title="El equipo" data-sub="Somos de la casa, y ya lo hicimos" data-light="1" data-sec="12">
+  <section class="slide" id="s11" data-title="El equipo" data-sub="Somos de la casa, y ya lo hicimos" data-sec="12">
     <p class="kicker a" style="--i:0">El equipo</p>
     <div class="grid">
       <div>
@@ -1729,7 +1737,7 @@ const HS = [
   {x:0.80, y:1.20, s:1.00, r:4,   o:.4},   // speakers
   {x:0.85, y:-0.85,s:0.90, r:-6,  o:.4},   // marcas
   {x:0.48, y:0.04, s:0.50, r:0,   o:.3},   // versión mínima
-  {x:0.40, y:0.40, s:1.00, r:0,   o:0}     // equipo (claro)
+  {x:0.15, y:1.02, s:0.95, r:-4,  o:.55}   // equipo
 ];
 const halo = {
   a:{...HS[0]}, from:{...HS[0]}, to_:{...HS[0]}, t0:0, dur:1400,
