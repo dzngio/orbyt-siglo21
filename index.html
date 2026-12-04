@@ -120,11 +120,11 @@ body.is-light #count b{color:var(--orbyt-azul-profundo)}
 body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
 /* ---------- vista general (G) ---------- */
-#overview{position:fixed;inset:0;z-index:20;background:rgb(0 26 37 / .94);display:flex;flex-direction:column;padding:56px 64px;gap:28px;opacity:0;visibility:hidden;transition:opacity 360ms var(--ease-orbit),visibility 0s linear 360ms;backdrop-filter:blur(6px)}
+#overview{position:fixed;inset:0;z-index:20;overflow-y:auto;overscroll-behavior:contain;background:rgb(0 26 37 / .94);display:flex;flex-direction:column;padding:56px 64px;gap:28px;opacity:0;visibility:hidden;transition:opacity 360ms var(--ease-orbit),visibility 0s linear 360ms;backdrop-filter:blur(6px)}
 #overview.open{opacity:1;visibility:visible;transition:opacity 360ms var(--ease-orbit),visibility 0s}
 #overview header{display:flex;justify-content:space-between;align-items:baseline;color:var(--orbyt-platino)}
 #overview header span{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-text-muted)}
-#ovgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;flex:1;min-height:0}
+#ovgrid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(150px,auto);gap:16px;flex:none;padding-bottom:90px}
 .ov{position:relative;text-align:left;border:1px solid var(--brand-border);background:var(--brand-surface-subtle);padding:20px 22px;display:flex;flex-direction:column;justify-content:space-between;color:var(--orbyt-platino);transition:border-color var(--dur-micro),transform var(--dur-micro) var(--ease-enter);transform:translateY(10px);opacity:0}
 #overview.open .ov{transform:none;opacity:1;transition:border-color var(--dur-micro),transform 600ms var(--ease-enter) calc(var(--i)*30ms),opacity 400ms var(--ease-enter) calc(var(--i)*30ms)}
 .ov:hover,.ov.cur{border-color:var(--brand-accent)}
@@ -1129,7 +1129,7 @@ body.mobile #jumpback{left:16px;bottom:16px}
         <button data-go="s2"><i>02</i>Por qué ORBYT</button>
         <button data-go="gana"><i>03</i>Qué gana la Siglo 21</button>
         <button data-go="fecha"><i>04</i>Fecha, horarios y espacios</button>
-        <button data-go="pedido"><i>05</i>Qué pedimos y próximos pasos</button>
+        <button data-go="pasos"><i>05</i>Próximos pasos</button>
       </div>
       <div class="vrow"><span class="vlvl"><b>Nivel 2</b>Para consultar</span>
         <button data-go="dia"><i>06</i>Cómo es el día</button>
@@ -1139,6 +1139,7 @@ body.mobile #jumpback{left:16px;bottom:16px}
         <button data-go="s8"><i>10</i>Cronograma</button>
         <button data-go="speakers"><i>11</i>Speakers posibles</button>
         <button data-go="marcas"><i>12</i>Marcas, aliados y equipo</button>
+        <button data-go="pedido"><i>13</i>Qué le pedimos a la universidad</button>
       </div>
     </nav>
   </section>
@@ -1310,19 +1311,6 @@ body.mobile #jumpback{left:16px;bottom:16px}
   </section>
 
   <!-- 5 · QUÉ LE PEDIMOS A LA UNIVERSIDAD -->
-  <section class="slide" id="pedido" data-title="Qué pedimos" data-sub="8 pedidos, sin aportes económicos" data-sec="5">
-    <div class="pl-l">
-      <p class="kicker a" style="--i:0">Qué le pedimos a la universidad</p>
-      <h2 class="h1 a" style="--i:1">Lo que necesitamos de la Siglo 21.</h2>
-      <div class="zero a" style="--i:2">$0<small>de aportes económicos de la universidad.</small></div>
-      <div class="offer a" style="--i:3"><span class="cap">Lo que ofrecemos a cambio</span><p>Un evento gratuito para los asistentes, sin pedir aportes económicos a la universidad, que la posiciona como referente del diseño gráfico en Córdoba.</p><button class="xref" data-go="gana">Ver qué gana la Siglo 21 →</button></div>
-    </div>
-    <div class="pl-r">
-      <ol class="ped"><li class="a" style="--i:4"><i>01</i><div><b>Una fecha</b><span>entre semana, en la segunda quincena de mayo de 2027.</span><button class="xref" data-go="fecha">Ver detalle →</button></div></li><li class="a" style="--i:5"><i>02</i><div><b>Los espacios</b><span>con el auditorio como prioridad y el patio con el anfiteatro como segunda prioridad.</span><button class="xref" data-go="s7">Ver detalle →</button></div></li><li class="a" style="--i:6"><i>03</i><div><b>Los días de armado y desarme</b><span>acceso a los espacios el día anterior y el día posterior al evento.</span><button class="xref" data-go="fecha">Ver detalle →</button></div></li><li class="a" style="--i:7"><i>04</i><div><b>La técnica</b><span>contar con el equipo técnico de la universidad o, si no es posible, la autorización para traer un proveedor externo.</span><button class="xref" data-go="tecnica">Ver detalle →</button></div></li><li class="a" style="--i:8"><i>05</i><div><b>El aval institucional</b><span>para emitir certificados de participación y usar la marca de la universidad en la comunicación.</span></div></li><li class="a" style="--i:9"><i>06</i><div><b>El permiso para el ingreso de food trucks</b><span>al campus durante la jornada.</span></div></li><li class="a" style="--i:10"><i>07</i><div><b>Apoyo en la difusión</b><span>por los canales institucionales hacia estudiantes, egresados y docentes.</span></div></li><li class="a" style="--i:11"><i>08</i><div><b>Coordinación en logística y seguridad</b><span>nos gustaría organizar con ustedes, que conocen el campus, el acceso de asistentes externos, la limpieza y el personal de la jornada.</span></div></li></ol>
-    </div>
-  </section>
-
-  <!-- 5 · PRÓXIMOS PASOS -->
   <section class="slide" id="pasos" data-title="Próximos pasos" data-sub="Respuesta: 2ª quincena de enero de 2027" data-sec="5">
     <p class="kicker a" style="--i:0">Próximos pasos</p>
     <h2 class="h1 a" style="--i:1">Lo que sigue, si la Siglo 21 dice que sí.</h2>
@@ -1353,6 +1341,7 @@ body.mobile #jumpback{left:16px;bottom:16px}
       <button data-go="s8"><i>10</i>Cronograma</button>
       <button data-go="speakers"><i>11</i>Speakers posibles</button>
       <button data-go="marcas"><i>12</i>Marcas, aliados y equipo</button>
+      <button data-go="pedido"><i>13</i>Qué le pedimos a la universidad</button>
     </nav>
     <button class="xref back a" style="--i:4" data-go="vista">← Volver al índice general</button>
     <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
@@ -1554,6 +1543,20 @@ body.mobile #jumpback{left:16px;bottom:16px}
     <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
   </section>
 
+  <section class="slide" id="pedido" data-title="Qué pedimos" data-sub="8 pedidos, sin aportes económicos" data-sec="13">
+    <div class="pl-l">
+      <p class="kicker a" style="--i:0">Qué le pedimos a la universidad</p>
+      <h2 class="h1 a" style="--i:1">Lo que necesitamos de la Siglo 21.</h2>
+      <div class="zero a" style="--i:2">$0<small>de aportes económicos de la universidad.</small></div>
+      <div class="offer a" style="--i:3"><span class="cap">Lo que ofrecemos a cambio</span><p>Un evento gratuito para los asistentes, sin pedir aportes económicos a la universidad, que la posiciona como referente del diseño gráfico en Córdoba.</p><button class="xref" data-go="gana">Ver qué gana la Siglo 21 →</button></div>
+    </div>
+    <div class="pl-r">
+      <ol class="ped"><li class="a" style="--i:4"><i>01</i><div><b>Una fecha</b><span>entre semana, en la segunda quincena de mayo de 2027.</span><button class="xref" data-go="fecha">Ver detalle →</button></div></li><li class="a" style="--i:5"><i>02</i><div><b>Los espacios</b><span>con el auditorio como prioridad y el patio con el anfiteatro como segunda prioridad.</span><button class="xref" data-go="s7">Ver detalle →</button></div></li><li class="a" style="--i:6"><i>03</i><div><b>Los días de armado y desarme</b><span>acceso a los espacios el día anterior y el día posterior al evento.</span><button class="xref" data-go="fecha">Ver detalle →</button></div></li><li class="a" style="--i:7"><i>04</i><div><b>La técnica</b><span>contar con el equipo técnico de la universidad o, si no es posible, la autorización para traer un proveedor externo.</span><button class="xref" data-go="tecnica">Ver detalle →</button></div></li><li class="a" style="--i:8"><i>05</i><div><b>El aval institucional</b><span>para emitir certificados de participación y usar la marca de la universidad en la comunicación.</span></div></li><li class="a" style="--i:9"><i>06</i><div><b>El permiso para el ingreso de food trucks</b><span>al campus durante la jornada.</span></div></li><li class="a" style="--i:10"><i>07</i><div><b>Apoyo en la difusión</b><span>por los canales institucionales hacia estudiantes, egresados y docentes.</span></div></li><li class="a" style="--i:11"><i>08</i><div><b>Coordinación en logística y seguridad</b><span>nos gustaría organizar con ustedes, que conocen el campus, el acceso de asistentes externos, la limpieza y el personal de la jornada.</span></div></li></ol>
+    </div>
+  </section>
+
+  <!-- 5 · PRÓXIMOS PASOS -->
+
   <!-- Drawer de credenciales (slide 11) -->
   <div id="drawer" aria-hidden="true">
     <div class="bd"></div>
@@ -1725,7 +1728,6 @@ const HS = [
   {x:0.90, y:1.15, s:0.80, r:-6,  o:.45},  // fecha
   {x:-0.80,y:1.15, s:1.10, r:-4,  o:.35},  // espacios
   {x:0.85, y:1.25, s:0.90, r:4,   o:.4},   // técnica
-  {x:-0.62,y:1.22, s:0.90, r:-6,  o:.5},   // pedido
   {x:0.95, y:1.25, s:0.85, r:-4,  o:.6},   // próximos pasos
   {x:1.00, y:0.10, s:0.90, r:0,   o:.9},   // nivel 2
   {x:-0.80,y:1.20, s:1.00, r:6,   o:.35},  // cómo es el día
@@ -1737,7 +1739,8 @@ const HS = [
   {x:0.80, y:1.20, s:1.00, r:4,   o:.4},   // speakers
   {x:0.85, y:-0.85,s:0.90, r:-6,  o:.4},   // marcas
   {x:0.48, y:0.04, s:0.50, r:0,   o:.3},   // versión mínima
-  {x:0.15, y:1.02, s:0.95, r:-4,  o:.55}   // equipo
+  {x:0.15, y:1.02, s:0.95, r:-4,  o:.55},  // equipo
+  {x:-0.62,y:1.22, s:0.90, r:-6,  o:.5}    // pedido (al final)
 ];
 const halo = {
   a:{...HS[0]}, from:{...HS[0]}, to_:{...HS[0]}, t0:0, dur:1400,
