@@ -105,6 +105,7 @@ section.slide.light{color:var(--orbyt-azul-profundo)}
 .light .logo-corner{color:var(--orbyt-azul-profundo)}
 
 /* ---------- UI de navegación ---------- */
+#ui[hidden]{display:none!important}
 #ui{position:fixed;right:28px;bottom:24px;z-index:10;display:flex;align-items:center;gap:6px;font-family:var(--font-body);font-size:14px;color:var(--brand-text-muted);transition:color var(--dur-slide) var(--ease-orbit)}
 body.is-light #ui{color:rgb(0 26 37 / .7)}
 #ui .btn{width:38px;height:38px;border-radius:999px;border:1px solid currentColor;display:grid;place-items:center;opacity:.55;transition:opacity var(--dur-micro),color var(--dur-micro),border-color var(--dur-micro),transform var(--dur-micro)}
@@ -1338,7 +1339,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 </div>
 
 <!-- UI -->
-<nav id="ui" aria-label="Navegación">
+<nav id="ui" aria-label="Navegación" hidden>
   <button class="g" id="ibtn" aria-label="Volver al índice" style="margin-right:6px">Índice</button>
   <button class="btn" id="prev" aria-label="Anterior"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M9 2L4 7l5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
   <span id="count"><b>01</b> / 22</span>
@@ -1402,6 +1403,7 @@ addEventListener('keydown', e => {
   if(tg && (tg.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(tg.tagName))){ if(e.key==='Escape') tg.blur(); return; }
   if(modal.open){ if(['Escape','ArrowLeft','ArrowRight',' ','PageUp','PageDown','g','G'].includes(e.key)){ e.preventDefault(); modal.close(); } return; }
   if(e.key==='g' || e.key==='G'){ toggleOv(); return; }
+  if(e.key==='i' || e.key==='I'){ if(ovOpen) toggleOv(false); go(slides.findIndex(s => s.id === 'vista')); return; }
   if(ovOpen){ if(e.key==='Escape') toggleOv(false); return; }
   if(['ArrowRight','PageDown',' '].includes(e.key)){ e.preventDefault(); go(cur+1); }
   else if(['ArrowLeft','PageUp'].includes(e.key)){ e.preventDefault(); go(cur-1); }
