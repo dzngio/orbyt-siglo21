@@ -525,6 +525,12 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 #s1 .keys kbd{font-family:var(--font-body);font-size:13px;padding:4px 9px;border:1px solid var(--brand-border);border-radius:6px;color:var(--orbyt-platino)}
 #s1 .keys i{width:4px;height:4px;border-radius:50%;background:var(--brand-border);display:inline-block}
 /* volver desde una referencia cruzada */
+#keyhint{position:fixed;right:24px;bottom:20px;z-index:11;display:flex;align-items:center;gap:6px;padding:7px 10px;border-radius:999px;background:rgb(0 26 37 / .78);border:1px solid var(--brand-border);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#keyhint button{all:unset;cursor:pointer;display:flex;align-items:center;gap:9px;padding:4px 8px;border-radius:999px;font-family:var(--font-body);font-size:16px;color:var(--orbyt-platino);transition:color var(--dur-micro)}
+#keyhint button:hover,#keyhint button:focus-visible{color:var(--orbyt-verde-claro)}
+#keyhint kbd{font-family:var(--font-body);font-size:15px;font-weight:600;min-width:14px;text-align:center;padding:4px 10px;border:1px solid rgb(227 227 227 / .35);border-radius:7px;color:var(--orbyt-platino)}
+#keyhint i{width:4px;height:4px;border-radius:50%;background:rgb(227 227 227 / .3);display:inline-block}
+body.mobile #keyhint{display:none!important}
 #jumpback{position:fixed;left:28px;bottom:24px;z-index:12;display:flex;gap:10px;align-items:center;padding:11px 18px;border-radius:999px;background:var(--orbyt-verde-claro);color:var(--orbyt-azul-profundo);font-family:var(--font-body);font-size:14px;font-weight:500;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity 400ms var(--ease-orbit),transform 500ms var(--ease-enter)}
 #jumpback.on{opacity:1;transform:none;pointer-events:auto}
 #jumpback small{font-weight:400;opacity:.75}
@@ -1090,7 +1096,6 @@ body.mobile #jumpback{left:16px;bottom:16px}
     <p class="lema a" style="--i:3">Diseñar con <b>intención</b></p>
     <p class="psub a" style="--i:4">El primer festival de diseño gráfico de Córdoba, en el campus de la Universidad Siglo 21.</p>
     <p class="bajada a" style="--i:6">Propuesta para la Universidad Siglo 21</p>
-    <p class="keys a" style="--i:8"><kbd>→</kbd> avanzar <i></i> <kbd>I</kbd> índice <i></i> <kbd>G</kbd> vista general</p>
   </section>
 
   <!-- 1 · ORBYT EN UN VISTAZO -->
@@ -1549,7 +1554,6 @@ body.mobile #jumpback{left:16px;bottom:16px}
       <div class="dk"></div>
       <h3></h3>
       <p></p>
-      <div class="photo"><img alt=""><div class="ph"><svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#065F78" stroke-width="1.2" transform="translate(320 200) rotate(-23.5)"><ellipse rx="300" ry="120"/><ellipse rx="230" ry="92"/><ellipse rx="160" ry="64" stroke="#4AB9AD"/><ellipse rx="90" ry="36"/></g><circle cx="320" cy="200" r="5" fill="#A2C617"/></svg><span>Foto en preparación</span></div></div>
       <div class="nav"><button type="button" data-d="-1">← Anterior</button><button type="button" data-d="1">Siguiente →</button></div>
     </aside>
   </div>
@@ -1566,6 +1570,7 @@ body.mobile #jumpback{left:16px;bottom:16px}
   <button class="g" id="gbtn" aria-label="Vista general">G · Vista general</button>
 </nav>
 <div id="progress"></div>
+<div id="keyhint" aria-label="Atajos de teclado"><button type="button" data-k="next"><kbd>→</kbd> avanzar</button><i></i><button type="button" data-k="idx"><kbd>I</kbd> índice</button><i></i><button type="button" data-k="ov"><kbd>G</kbd> vista general</button></div>
 <button id="jumpback" type="button">← Volver <small id="jbto"></small></button>
 
 <div id="overview" aria-hidden="true">
@@ -1625,6 +1630,15 @@ function go(i){
 document.getElementById('prev').onclick = () => go(cur-1);
 document.getElementById('next').onclick = () => go(cur+1);
 
+document.querySelectorAll('#keyhint button').forEach(b => b.addEventListener('click', () => {
+  const k = b.dataset.k;
+  if(k==='ov'){ toggleOv(); return; }
+  if(modal.open) modal.close();
+  if(k==='idx'){ clearJump(); if(ovOpen) toggleOv(false); go(slides.findIndex(s => s.id === 'vista')); return; }
+  if(ovOpen) toggleOv(false);
+  if(jumpFrom!==null){ backJump(true); return; }
+  go(cur+1);
+}));
 addEventListener('keydown', e => {
   if(MOBILE){ if(modal.open && e.key==='Escape') modal.close(); return; }
   const tg = e.target;
@@ -2511,27 +2525,21 @@ const hooks = {};
   }
 })();
 
-/* ---- slide 11 · credenciales con evidencia (drawer) ----
-   ✏️ Fotos: poné las imágenes en ./assets/ con estos nombres. Si no existen, se ve un placeholder. */
+/* ---- slide 11 · credenciales con evidencia (drawer) ---- */
 (() => {
   const CREDS = [
-    {k:'TFG', t:'Nació en esta universidad', p:'ORBYT es la materialización del Trabajo Final de Grado de Pedro Saravia en la Licenciatura en Diseño Gráfico de la Universidad Siglo 21, presentado en 2025. Realizarlo en la universidad donde nació es parte esencial de la propuesta.', img:'./assets/tfg.jpg'},
-    {k:'×2',  t:'Dos ediciones de CTRL G', p:'Organizamos por nuestra cuenta dos ediciones de CTRL G, un evento de networking para creativos: unas 60 personas en la 1.ª edición, con entradas agotadas en una hora, y unas 150 en la 2.ª, con entrada paga. Hoy tiene una comunidad de unas 400 personas, y Red Bull ya trabajó con nosotros como partner.', img:'./assets/ctrlg.jpg'},
-    {k:'FIE', t:'Foro Internacional de Emprendedores', p:'Lideramos la comunicación y la producción del Foro Internacional de Emprendedores (FIE) de Junior Achievement.', img:'./assets/fie.jpg'},
-    {k:'★',   t:'Un estudio de branding propio', p:'Los fundadores de ORBYT tenemos un estudio de branding propio.', img:'./assets/estudio.jpg'}
+    {k:'TFG', t:'Nació en esta universidad', p:'ORBYT es la materialización del Trabajo Final de Grado de Pedro Saravia en la Licenciatura en Diseño Gráfico de la Universidad Siglo 21, presentado en 2025. Realizarlo en la universidad donde nació es parte esencial de la propuesta.'},
+    {k:'×2',  t:'Dos ediciones de CTRL G', p:'Organizamos por nuestra cuenta dos ediciones de CTRL G, un evento de networking para creativos: unas 60 personas en la 1.ª edición, con entradas agotadas en una hora, y unas 150 en la 2.ª, con entrada paga. Hoy tiene una comunidad de unas 400 personas, y Red Bull ya trabajó con nosotros como partner.'},
+    {k:'FIE', t:'Foro Internacional de Emprendedores', p:'Lideramos la comunicación y la producción del Foro Internacional de Emprendedores (FIE) de Junior Achievement.'},
+    {k:'★',   t:'Un estudio de branding propio', p:'Los fundadores de ORBYT tenemos un estudio de branding propio.'}
   ];
   const dr = document.getElementById('drawer'), panel = dr.querySelector('.panel');
   const dk = panel.querySelector('.dk'), h3 = panel.querySelector('h3'), p = panel.querySelector('p');
-  const photo = panel.querySelector('.photo'), img = photo.querySelector('img');
   let idx = 0;
   function show(i){
     idx = (i + CREDS.length) % CREDS.length;
     const c = CREDS[idx];
     dk.textContent = c.k; h3.textContent = c.t; p.textContent = c.p;
-    photo.classList.remove('has');
-    img.onload = () => photo.classList.add('has');
-    img.onerror = () => photo.classList.remove('has');
-    img.alt = c.t; img.src = c.img;
   }
   function open(i){ show(i); dr.classList.add('open'); dr.setAttribute('aria-hidden','false'); modal.open = true; setTimeout(()=>panel.querySelector('.x').focus({preventScroll:true}), 50); }
   function close(){ dr.classList.remove('open'); dr.setAttribute('aria-hidden','true'); modal.open = false; }
