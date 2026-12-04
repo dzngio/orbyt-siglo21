@@ -518,6 +518,17 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 .xref:hover{opacity:.75}
 .light .xref{color:var(--orbyt-bruma-oceanica)}
 
+/* portada */
+#s1 .psub{margin-top:22px;font-size:22px;font-weight:300;color:var(--brand-text-muted);max-width:40ch}
+#s1 .bajada{bottom:150px}
+#s1 .keys{position:absolute;left:0;right:0;bottom:var(--m);display:flex;justify-content:center;gap:14px;align-items:center;font-size:14px;color:var(--brand-text-muted)}
+#s1 .keys kbd{font-family:var(--font-body);font-size:13px;padding:4px 9px;border:1px solid var(--brand-border);border-radius:6px;color:var(--orbyt-platino)}
+#s1 .keys i{width:4px;height:4px;border-radius:50%;background:var(--brand-border);display:inline-block}
+/* volver desde una referencia cruzada */
+#jumpback{position:fixed;left:28px;bottom:24px;z-index:12;display:flex;gap:10px;align-items:center;padding:11px 18px;border-radius:999px;background:var(--orbyt-verde-claro);color:var(--orbyt-azul-profundo);font-family:var(--font-body);font-size:14px;font-weight:500;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity 400ms var(--ease-orbit),transform 500ms var(--ease-enter)}
+#jumpback.on{opacity:1;transform:none;pointer-events:auto}
+#jumpback small{font-weight:400;opacity:.75}
+
 /* 1 · vistazo */
 #vista .vhead{display:grid;grid-template-columns:300px 1fr auto;gap:56px;align-items:center}
 #vista .vhead .logo{width:300px}
@@ -874,7 +885,16 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 <div id="viewport">
 <main id="stage">
 
-  <!-- 1 · ORBYT EN UN VISTAZO (primera pantalla) -->
+  <!-- PORTADA -->
+  <section class="slide" id="s1" data-title="Portada" data-sub="Diseñar con intención">
+    <h1 class="logo a" style="--i:0" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></h1>
+    <p class="lema a" style="--i:3">Diseñar con <b>intención</b></p>
+    <p class="psub a" style="--i:4">El primer festival de diseño gráfico de Córdoba, en el campus de la Universidad Siglo 21.</p>
+    <p class="bajada a" style="--i:6">Propuesta para la Universidad Siglo 21</p>
+    <p class="keys a" style="--i:8"><kbd>→</kbd> avanzar <i></i> <kbd>I</kbd> índice <i></i> <kbd>G</kbd> vista general</p>
+  </section>
+
+  <!-- 1 · ORBYT EN UN VISTAZO -->
   <section class="slide" id="vista" data-title="ORBYT en un vistazo" data-sub="Datos clave e índice" data-sec="1">
     <header class="vhead">
       <div class="logo a" style="--i:0" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></div>
@@ -916,7 +936,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
     <div class="cols">
       <div class="left">
         <div>
-          <p class="kicker a" style="--i:0"><b>02</b> Por qué ORBYT</p>
+          <p class="kicker a" style="--i:0">Por qué ORBYT</p>
           <h2 class="h1 a" style="--i:1">En Córdoba hay talento de sobra.</h2>
           <p class="lead a" style="--i:2;margin-top:22px;max-width:34ch">Lo que falta es un lugar donde ese talento se encuentre.</p>
         </div>
@@ -951,7 +971,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 2 · MANIFIESTO -->
   <section class="slide" id="s3" data-title="Manifiesto" data-sub="Que el crecimiento pase acá" data-sec="2">
-    <p class="kicker a" style="--i:0"><b>02</b> Manifiesto</p>
+    <p class="kicker a" style="--i:0">Manifiesto</p>
     <p class="pre a" style="--i:1">Diseñamos tanto que a veces nos olvidamos de para qué. Pero nadie diseña solo del todo.</p>
     <h2 class="display big">
       <span class="a" style="--i:3">No queremos tener</span>
@@ -967,7 +987,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
   <section class="slide" id="s4" data-title="El concepto" data-sub="Diseñar con intención · 3 pilares" data-sec="2">
     <div class="top">
       <div>
-        <p class="kicker a" style="--i:0"><b>02</b> El concepto</p>
+        <p class="kicker a" style="--i:0">El concepto</p>
         <h2 class="h1 a" style="--i:1">Diseñar con <span class="verde">intención</span></h2>
         <p class="lead a" style="--i:2;max-width:34ch">Un día para volver a preguntarnos para qué diseñamos, y hacerlo juntos.</p>
         <div class="stamp a" style="--i:3"><b>Festival, no congreso.</b> Un tono más cercano a un festival que a un congreso académico.</div>
@@ -984,7 +1004,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 2 · ORIGEN Y OBJETIVOS -->
   <section class="slide" id="objetivos" data-title="Origen y objetivos" data-sub="Un Trabajo Final de Grado de la casa" data-sec="2">
-    <p class="kicker a" style="--i:0"><b>02</b> Origen y objetivos</p>
+    <p class="kicker a" style="--i:0">Origen y objetivos</p>
     <div class="ogrid">
       <div>
         <h2 class="h1 a" style="--i:1">Nació en esta universidad.</h2>
@@ -1001,7 +1021,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 3 · QUÉ GANA LA SIGLO 21 -->
   <section class="slide" id="gana" data-title="Qué gana la Siglo 21" data-sub="8 beneficios para la universidad" data-sec="3">
-    <p class="kicker a" style="--i:0"><b>03</b> Qué gana la Universidad Siglo 21</p>
+    <p class="kicker a" style="--i:0">Qué gana la Universidad Siglo 21</p>
     <h2 class="h1 a" style="--i:1">Lo que gana la Siglo 21.</h2>
     <div class="ggrid"><article class="gc a" style="--i:3"><i>01</i><h4>Posicionamiento</h4><p>Ser la sede del primer festival de diseño gráfico de Córdoba y quedar asociada a la disciplina en la ciudad.</p></article><article class="gc a" style="--i:4"><i>02</i><h4>Futuros estudiantes en el campus</h4><p>Estudiantes de otras instituciones y jóvenes interesados en el diseño conocen la universidad desde adentro.</p></article><article class="gc a" style="--i:5"><i>03</i><h4>Vínculo con sus egresados</h4><p>Un motivo concreto para que vuelvan al campus, se reencuentren y participen como asistentes, speakers o revisores de portfolios.</p></article><article class="gc a" style="--i:6"><i>04</i><h4>Alumnos conectados con la industria</h4><p>Sus estudiantes acceden a referentes, estudios y agencias sin salir de la universidad.</p></article><article class="gc a" style="--i:7"><i>05</i><h4>Un proyecto de la casa hecho realidad</h4><p>Un Trabajo Final de Grado de la Licenciatura en Diseño Gráfico que se convierte en un evento real.</p></article><article class="gc a" style="--i:8"><i>06</i><h4>Visibilidad y contenido</h4><p>Las fotos del día, el podcast grabado y la difusión de speakers y marcas amplían el alcance de la universidad en redes.</p></article><article class="gc a" style="--i:9"><i>07</i><h4>Un informe posterior al evento</h4><p>Cantidad de asistentes, perfiles, instituciones de origen y nivel de satisfacción, con datos de la inscripción, la acreditación y una encuesta en el cierre.</p></article><article class="gc a hl" style="--i:10"><i>08</i><h4>Sin aportes económicos</h4><p>El evento se sostiene con aportes y canjes de marcas y aliados, y tiene una versión mínima que se realiza aunque esos aportes sean menores.</p><button class="xref" data-go="sostiene">Ver cómo se sostiene →</button></article></div>
     <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
@@ -1009,7 +1029,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 4 · FECHA Y HORARIOS -->
   <section class="slide" id="fecha" data-title="Fecha y horarios" data-sub="Miércoles 19 de mayo de 2027 (tentativa)" data-sec="4">
-    <p class="kicker a" style="--i:0"><b>04</b> Fecha, horarios y espacios</p>
+    <p class="kicker a" style="--i:0">Fecha, horarios y espacios</p>
     <div class="fgrid">
       <div>
         <p class="cap a" style="--i:1">Fecha tentativa</p>
@@ -1037,7 +1057,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 4 · ESPACIOS (campus) -->
   <section class="slide" id="s7" data-title="Espacios" data-sub="El auditorio es la prioridad" data-sec="4">
-    <p class="kicker a" style="--i:0"><b>04</b> Espacios</p>
+    <p class="kicker a" style="--i:0">Espacios</p>
     <h2 class="h1 a" style="--i:1">El auditorio es la prioridad.</h2>
     <p class="lead a" style="--i:2">Ahí sucede la grilla principal. El resto de los espacios permite las actividades en paralelo.</p>
     <div id="campus" class="a" style="--i:2" aria-hidden="true"><div class="labels"></div><svg class="iso" aria-hidden="true"></svg></div>
@@ -1051,7 +1071,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 4 · CÓMO SE ADAPTA, TÉCNICA Y PERMISOS -->
   <section class="slide" id="tecnica" data-title="Formato y técnica" data-sub="Cómo se adapta a los espacios" data-sec="4">
-    <p class="kicker a" style="--i:0"><b>04</b> Espacios y técnica</p>
+    <p class="kicker a" style="--i:0">Espacios y técnica</p>
     <h2 class="h1 a" style="--i:1">El formato se adapta a los espacios.</h2>
     <div class="tgrid">
       <div class="tblock a" style="--i:2">
@@ -1080,7 +1100,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
   <!-- 5 · QUÉ LE PEDIMOS A LA UNIVERSIDAD -->
   <section class="slide" id="pedido" data-title="Qué pedimos" data-sub="8 pedidos, sin aportes económicos" data-sec="5">
     <div class="pl-l">
-      <p class="kicker a" style="--i:0"><b>05</b> Qué le pedimos a la universidad</p>
+      <p class="kicker a" style="--i:0">Qué le pedimos a la universidad</p>
       <h2 class="h1 a" style="--i:1">Lo que necesitamos de la Siglo 21.</h2>
       <div class="zero a" style="--i:2">$0<small>de aportes económicos de la universidad.</small></div>
       <div class="offer a" style="--i:3"><span class="cap">Lo que ofrecemos a cambio</span><p>Un evento gratuito para los asistentes, sin pedir aportes económicos a la universidad, que la posiciona como referente del diseño gráfico en Córdoba.</p><button class="xref" data-go="gana">Ver qué gana la Siglo 21 →</button></div>
@@ -1092,7 +1112,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 5 · PRÓXIMOS PASOS -->
   <section class="slide" id="pasos" data-title="Próximos pasos" data-sub="Respuesta: 2ª quincena de enero de 2027" data-sec="5">
-    <p class="kicker a" style="--i:0"><b>05</b> Próximos pasos</p>
+    <p class="kicker a" style="--i:0">Próximos pasos</p>
     <h2 class="h1 a" style="--i:1">Lo que sigue, si la Siglo 21 dice que sí.</h2>
     <div class="steps">
       <div class="st a" style="--i:2"><i>01</i><b>Confirmar la sede y definir la fecha en conjunto.</b><span class="dl">Necesitaríamos una respuesta, como máximo, en la <em>segunda quincena de enero de 2027</em>, para tener tiempo de cerrar speakers, marcas y comunicación.</span></div>
@@ -1128,7 +1148,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 6 · CÓMO ES EL DÍA -->
   <section class="slide" id="dia" data-title="Cómo es el día" data-sub="Dos capas que conviven" data-sec="6">
-    <p class="kicker a" style="--i:0"><b>06</b> Cómo es el día</p>
+    <p class="kicker a" style="--i:0">Cómo es el día</p>
     <h2 class="h1 a" style="--i:1">Dos capas que conviven.</h2>
     <div class="dgrid">
       <div>
@@ -1149,7 +1169,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 7 · ACTIVIDADES -->
   <section class="slide" id="actividades" data-title="Actividades" data-sub="Cada una con su objetivo" data-sec="7">
-    <p class="kicker a" style="--i:0"><b>07</b> Actividades</p>
+    <p class="kicker a" style="--i:0">Actividades</p>
     <h2 class="h1 a" style="--i:1">Cada actividad, con su objetivo.</h2>
     <p class="lead a" style="--i:2">Un público al que impacta y una forma de participar.</p>
     <div class="actabs a" style="--i:3" role="tablist"></div>
@@ -1160,7 +1180,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 8 · QUÉ SE LLEVA CADA ASISTENTE -->
   <section class="slide" id="s9" data-title="Qué se lleva cada asistente" data-sub="6 cosas concretas" data-sec="8">
-    <p class="kicker a" style="--i:0"><b>08</b> Qué se lleva cada asistente</p>
+    <p class="kicker a" style="--i:0">Qué se lleva cada asistente</p>
     <h2 class="h1 a" style="--i:1">Nadie se va con las manos vacías.</h2>
     <div class="take">
       <div class="tk hero a" style="--i:3"><span class="n">01</span><div><div class="hrs">8:30<br>18:30</div><p style="margin-top:18px">Una jornada completa de formación e inspiración.</p></div></div>
@@ -1198,7 +1218,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
   <section class="slide" id="s6" data-title="Público" data-sub="A quién impacta y por qué" data-sec="9">
     <div class="grid">
       <div>
-        <p class="kicker a" style="--i:0"><b>09</b> Público y convocatoria</p>
+        <p class="kicker a" style="--i:0">Público y convocatoria</p>
         <h2 class="h1 a" style="--i:1">A quién impacta, y por qué.</h2>
         <div class="tabs a" style="--i:2" role="tablist"></div>
         <div id="gain" class="a" style="--i:3"></div>
@@ -1212,7 +1232,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 9 · PROYECCIÓN Y CONVOCATORIA -->
   <section class="slide" id="convocatoria" data-title="Convocatoria" data-sub="Entre 300 y 500 asistentes" data-sec="9">
-    <p class="kicker a" style="--i:0"><b>09</b> Público y convocatoria</p>
+    <p class="kicker a" style="--i:0">Público y convocatoria</p>
     <div class="cvgrid">
       <div>
         <h2 class="h1 a" style="--i:1">Entre <span class="verde">300 y 500</span> asistentes.</h2>
@@ -1237,7 +1257,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 10 · CRONOGRAMA -->
   <section class="slide" id="s8" data-title="Cronograma" data-sub="Grilla tentativa de 8:30 a 18:30" data-sec="10">
-    <p class="kicker a" style="--i:0"><b>10</b> Cronograma</p>
+    <p class="kicker a" style="--i:0">Cronograma</p>
     <h2 class="h1 a" style="--i:1">Diez horas que <span class="verde">cuentan</span>.</h2>
     <p class="lead a" style="--i:2">Grilla tentativa: se ajusta según los espacios y los speakers que se confirmen.</p>
     <div class="pillars8 a" style="--i:3">
@@ -1257,7 +1277,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 11 · SPEAKERS POSIBLES -->
   <section class="slide" id="speakers" data-title="Speakers posibles" data-sub="Referentes por temática" data-sec="11">
-    <p class="kicker a" style="--i:0"><b>11</b> Speakers posibles</p>
+    <p class="kicker a" style="--i:0">Speakers posibles</p>
     <h2 class="h1 a" style="--i:1">Referentes que nos gustaría convocar.</h2>
     <p class="spnote a" style="--i:2"><b>Todavía no están confirmados</b> y no se van a cubrir todas las temáticas: la grilla final depende de su disponibilidad.</p>
     <div class="spgrid">
@@ -1269,7 +1289,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 12 · MARCAS Y ALIADOS -->
   <section class="slide" id="marcas" data-title="Marcas y aliados" data-sub="Cómo se sostiene el evento" data-sec="12">
-    <p class="kicker a" style="--i:0"><b>12</b> Marcas, aliados y equipo</p>
+    <p class="kicker a" style="--i:0">Marcas, aliados y equipo</p>
     <h2 class="h1 a" style="--i:1">Cómo se sostiene el evento.</h2>
     <p class="mtext a" style="--i:2">Como la entrada es gratuita, el evento se sostiene con aportes y canjes de marcas y aliados, sin pedirle fondos a la universidad. En esta etapa buscamos la aprobación del evento: <b>los acuerdos con marcas se cierran una vez confirmada la fecha.</b></p>
     <div class="mgrid"><article class="mc a" style="--i:3"><h4>Red Bull</h4><span class="est ok">Ya trabajó con nosotros como partner de CTRL G</span><span class="cap">Aporte posible</span><p>Bebidas, activación de marca, apoyo en música y networking</p></article><article class="mc a" style="--i:4"><h4>Bezza<small>Billetera virtual de Bancor</small></h4><span class="est mid">Le presentamos la idea y mostró interés</span><span class="cap">Aporte posible</span><p>Aporte económico, beneficios para asistentes, presencia de marca</p></article><article class="mc a" style="--i:5"><h4>Municipalidad de Córdoba</h4><span class="est mid">En contacto</span><span class="cap">Aporte posible</span><p>Aporte económico, declaración de interés, difusión</p></article><article class="mc a" style="--i:6"><h4>Adobe</h4><span class="est todo">A contactar</span><span class="cap">Aporte posible</span><p>Licencias o premios para los ORBYT Awards, presencia en talleres</p></article></div>
@@ -1283,7 +1303,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 12 · EL MISMO VALOR, CON MÁS O MENOS RECURSOS -->
   <section class="slide" id="sostiene" data-title="Versión mínima" data-sub="El mismo valor, con más o menos recursos" data-sec="12">
-    <p class="kicker a" style="--i:0"><b>12</b> Marcas, aliados y equipo</p>
+    <p class="kicker a" style="--i:0">Marcas, aliados y equipo</p>
     <div class="sgrid">
       <div>
         <h2 class="h1 a" style="--i:1">El mismo valor, con más o menos recursos.</h2>
@@ -1298,7 +1318,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
   <!-- 12 · EQUIPO (claro) -->
   <section class="slide light" id="s11" data-title="El equipo" data-sub="Somos de la casa, y ya lo hicimos" data-light="1" data-sec="12">
-    <p class="kicker a" style="--i:0"><b>12</b> El equipo</p>
+    <p class="kicker a" style="--i:0">El equipo</p>
     <div class="grid">
       <div>
         <h2 class="h1 a" style="--i:1">Somos de la casa, y ya lo hicimos.</h2>
@@ -1347,6 +1367,7 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
   <button class="g" id="gbtn" aria-label="Vista general">G · Vista general</button>
 </nav>
 <div id="progress"></div>
+<button id="jumpback" type="button">← Volver <small id="jbto"></small></button>
 
 <div id="overview" aria-hidden="true">
   <header><div class="logo" style="width:150px"><svg><use href="#orbyt-isologo"/></svg></div><span>Elegí una slide · G o Esc para cerrar</span></header>
@@ -1403,8 +1424,10 @@ addEventListener('keydown', e => {
   if(tg && (tg.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(tg.tagName))){ if(e.key==='Escape') tg.blur(); return; }
   if(modal.open){ if(['Escape','ArrowLeft','ArrowRight',' ','PageUp','PageDown','g','G'].includes(e.key)){ e.preventDefault(); modal.close(); } return; }
   if(e.key==='g' || e.key==='G'){ toggleOv(); return; }
-  if(e.key==='i' || e.key==='I'){ if(ovOpen) toggleOv(false); go(slides.findIndex(s => s.id === 'vista')); return; }
+  if(e.key==='i' || e.key==='I'){ clearJump(); if(ovOpen) toggleOv(false); go(slides.findIndex(s => s.id === 'vista')); return; }
   if(ovOpen){ if(e.key==='Escape') toggleOv(false); return; }
+  if(jumpFrom!==null && ['ArrowRight','PageDown',' '].includes(e.key)){ e.preventDefault(); backJump(true); return; }
+  if(jumpFrom!==null && ['ArrowLeft','PageUp','Backspace'].includes(e.key)){ e.preventDefault(); backJump(false); return; }
   if(['ArrowRight','PageDown',' '].includes(e.key)){ e.preventDefault(); go(cur+1); }
   else if(['ArrowLeft','PageUp'].includes(e.key)){ e.preventDefault(); go(cur-1); }
   else if(e.key==='Home') go(0);
@@ -1421,7 +1444,7 @@ slides.forEach((s,k)=>{
   const b = document.createElement('button');
   b.className='ov'; b.style.setProperty('--i',k);
   b.innerHTML = `<span class="n">${String(k+1).padStart(2,'0')}</span><span><span class="t">${s.dataset.title}</span><span class="s" style="display:block">${s.dataset.sub||''}</span></span>`;
-  b.onclick = () => { toggleOv(false); go(k); };
+  b.onclick = () => { toggleOv(false); clearJump(); go(k); };
   ovgrid.appendChild(b);
 });
 function toggleOv(force){
@@ -1463,6 +1486,7 @@ addEventListener('resize', resizeBg); resizeBg();
 
 // estados por slide: x,y (fracción del viewport desde el centro), escala, rotación extra (°), opacidad
 const HS = [
+  {x:0,    y:0.02, s:1.00, r:0,   o:1},    // portada
   {x:0.20, y:1.45, s:1.10, r:0,   o:.5},   // vistazo
   {x:0.80, y:1.05, s:0.80, r:8,   o:.6},   // problema
   {x:0.20, y:1.15, s:1.10, r:-6,  o:.6},   // manifiesto
@@ -2315,12 +2339,23 @@ const hooks = {};
 })();
 
 /* ============ v3 · navegación interna (índice y referencias cruzadas) ============ */
+// Las referencias cruzadas (.xref) no te sacan del recorrido: muestran "← Volver" y las flechas retoman desde donde estabas.
+const jb = document.getElementById('jumpback'), jbto = document.getElementById('jbto');
+let jumpFrom = null;
+function clearJump(){ jumpFrom = null; jb.classList.remove('on'); }
+function backJump(next){ const f = jumpFrom; clearJump(); go(f + (next?1:0)); }
 document.addEventListener('click', e => {
   const b = e.target.closest && e.target.closest('[data-go]');
   if(!b) return;
   const k = slides.findIndex(s => s.id === b.dataset.go);
-  if(k >= 0){ e.stopPropagation(); go(k); }
+  if(k < 0) return;
+  e.stopPropagation();
+  if(b.classList.contains('xref') && !b.classList.contains('back')){
+    const from = cur; go(k); jumpFrom = from;
+    jbto.textContent = 'a ' + slides[from].dataset.title; jb.classList.add('on');
+  } else { clearJump(); go(k); }
 });
+jb.onclick = () => backJump(false);
 document.getElementById('ibtn').onclick = () => go(slides.findIndex(s => s.id === 'vista'));
 
 /* ---- 4 · calendario de mayo de 2027 ---- */
