@@ -1576,7 +1576,6 @@ body.mobile #jumpback{left:16px;bottom:16px}
 
 <!-- UI -->
 <nav id="ui" aria-label="Navegación" hidden>
-  <button class="g" id="ibtn" aria-label="Volver al índice" style="margin-right:6px">Índice</button>
   <button class="btn" id="prev" aria-label="Anterior"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M9 2L4 7l5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
   <span id="count"><b>01</b> / 22</span>
   <button class="btn" id="next" aria-label="Siguiente"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M5 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
@@ -2584,7 +2583,6 @@ document.addEventListener('click', e => {
   } else { clearJump(); go(k); }
 });
 jb.onclick = () => backJump(false);
-document.getElementById('ibtn').onclick = () => go(slides.findIndex(s => s.id === 'vista'));
 
 /* ---- 4 · calendario de mayo de 2027 ---- */
 (() => {
