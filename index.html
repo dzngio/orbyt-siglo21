@@ -512,6 +512,339 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
 #s10 .ask .rt{flex-direction:row!important;gap:8px;align-items:center}
 
+/* ================= v3 · estructura del documento final ================= */
+.xref{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-accent);border-bottom:1px solid currentColor;padding-bottom:2px;transition:opacity var(--dur-micro)}
+.xref:hover{opacity:.75}
+.light .xref{color:var(--orbyt-bruma-oceanica)}
+
+/* 1 · vistazo */
+#vista .vhead{display:grid;grid-template-columns:300px 1fr auto;gap:56px;align-items:center}
+#vista .vhead .logo{width:300px}
+#vista .vlema{font-family:var(--font-display);font-size:30px;line-height:1.2;max-width:30ch;color:var(--brand-text-muted)}
+#vista .vlema b{color:var(--brand-accent);font-weight:800}
+#vista .vkick{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--brand-text-muted);text-align:right;line-height:1.6}
+#vista .vcards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.vc{background:var(--brand-surface-subtle);border:1px solid var(--brand-border);padding:22px 24px;min-height:228px;transition:border-color var(--dur-micro)}
+.vc:hover{border-color:var(--brand-accent)}
+.vc .cap{display:block;color:var(--brand-accent);margin-bottom:12px}
+.vc p{font-size:16.5px;line-height:1.45;font-weight:300}
+.vc p b{font-weight:500;color:var(--orbyt-platino)}
+.vc .vbig{font-family:var(--font-display);font-weight:800;font-size:58px;line-height:1;letter-spacing:-.02em;color:var(--brand-accent);margin-bottom:6px}
+#vista .vindex{position:absolute;left:var(--m);right:var(--m);bottom:86px;display:flex;flex-direction:column;gap:10px}
+.vrow{display:flex;gap:8px;align-items:stretch}
+.vlvl{width:150px;flex:none;display:flex;flex-direction:column;justify-content:center;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-text-muted)}
+.vlvl b{font-family:var(--font-display);font-size:18px;letter-spacing:0;text-transform:none;color:var(--orbyt-platino);font-weight:800}
+.vrow button,.n2idx button{flex:1;display:flex;gap:12px;align-items:center;text-align:left;padding:13px 16px;border:1px solid var(--brand-border);border-radius:999px;font-size:15px;color:var(--orbyt-platino);transition:all var(--dur-micro) var(--ease-orbit)}
+.vrow button i,.n2idx button i{font-style:normal;font-family:var(--font-display);font-weight:800;font-size:13px;color:var(--brand-accent)}
+.vrow button:hover,.n2idx button:hover{border-color:var(--brand-accent);background:var(--brand-surface-subtle);transform:translateY(-2px)}
+
+/* 2 · problema (ajustes) */
+#s2 .h1{font-size:68px;margin-top:30px}
+#s2 .fact .big{font-size:34px}
+#s2 .fact p{font-size:17px;margin:10px 0 16px}
+#s2 .fnote{font-size:13px;color:var(--brand-text-muted);margin-top:10px}
+
+/* 2 · origen y objetivos */
+.ogrid{display:grid;grid-template-columns:780px 1fr;gap:110px;margin-top:34px}
+#objetivos .h1{font-size:64px}
+.otext{font-size:21px;line-height:1.55;font-weight:300;color:var(--brand-text-muted);margin-top:26px;max-width:42ch}
+.otext b{color:var(--orbyt-platino);font-weight:500}
+.ogen{margin-top:40px;border-left:3px solid var(--brand-accent);padding-left:24px}
+.ogen .cap{display:block;margin-bottom:10px;color:var(--brand-accent)}
+.ogen p{font-family:var(--font-display);font-size:24px;line-height:1.3}
+.olist{list-style:none;border-top:1px solid var(--brand-border)}
+.olist li{display:grid;grid-template-columns:56px 1fr;padding:20px 0;border-bottom:1px solid var(--brand-border);align-items:baseline}
+.olist i{font-style:normal;font-family:var(--font-display);font-weight:800;color:var(--brand-accent);font-size:16px}
+.olist span{font-size:20px;line-height:1.45}
+
+/* 3 · qué gana */
+#gana .h1{font-size:64px;margin-top:34px}
+.ggrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.gc{background:var(--brand-surface-subtle);border:1px solid var(--brand-border);padding:26px 26px 24px;min-height:300px;display:flex;flex-direction:column;transition:border-color var(--dur-micro),transform var(--dur-micro) var(--ease-enter)}
+.gc:hover{border-color:var(--brand-accent);transform:translateY(-3px)}
+.gc i{font-style:normal;font-family:var(--font-display);font-weight:800;font-size:15px;color:var(--brand-accent)}
+.gc h4{font-family:var(--font-display);font-weight:800;font-size:25px;line-height:1.12;margin:16px 0 12px;letter-spacing:-.01em}
+.gc p{font-size:16.5px;line-height:1.45;font-weight:300;color:var(--brand-text-muted)}
+.gc .xref{margin-top:auto;align-self:flex-start}
+.gc.hl{border-color:var(--brand-accent)}
+
+/* 4 · fecha */
+.fgrid{display:grid;grid-template-columns:820px 1fr;gap:100px;margin-top:40px}
+.fdate{font-family:var(--font-display);font-weight:800;font-size:92px;line-height:.98;letter-spacing:-.02em;margin-top:14px}
+.fhour{font-family:var(--font-display);font-size:28px;margin-top:22px}
+.fhour b{color:var(--brand-accent)}
+.flist{list-style:none;margin-top:34px;border-top:1px solid var(--brand-border)}
+.flist li{font-size:18px;line-height:1.5;font-weight:300;color:var(--brand-text-muted);padding:16px 0;border-bottom:1px solid var(--brand-border)}
+.flist li b{color:var(--orbyt-platino);font-weight:500}
+.cal{align-self:start;margin-top:110px}
+.calhead{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:18px}
+.calhead b{font-family:var(--font-display);font-weight:800;font-size:32px}
+.calhead span{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-text-muted)}
+.calgrid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.calgrid .dw{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-text-muted);text-align:center;padding-bottom:6px}
+.calgrid .d{position:relative;height:74px;border:1px solid var(--brand-border);padding:8px 10px;font-family:var(--font-display);font-size:20px;color:var(--brand-text-muted);transition:transform 400ms var(--ease-enter)}
+.calgrid .d small{position:absolute;left:10px;bottom:7px;font-family:var(--font-body);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+.calgrid .d.empty{border-color:transparent}
+.calgrid .d.sun{opacity:.45}
+.calgrid .d.rg{background:rgb(74 185 173 / .14);border-color:rgb(74 185 173 / .45);color:var(--orbyt-platino)}
+.calgrid .d.am{border-color:var(--orbyt-platino);color:var(--orbyt-platino)}
+.calgrid .d.am small{color:var(--orbyt-platino)}
+.calgrid .d.fe{background:none;border-style:dashed;border-color:rgb(227 227 227 / .35);color:rgb(227 227 227 / .5)}
+.calgrid .d.fe small{color:rgb(227 227 227 / .6)}
+.calgrid .d.ev{background:var(--orbyt-verde-claro);border-color:var(--orbyt-verde-claro);color:var(--orbyt-azul-profundo);font-weight:800}
+.calgrid .d.ev small{color:var(--orbyt-azul-profundo);font-weight:600}
+.slide.active .calgrid .d.ev{animation:evp 2.6s var(--ease-orbit) infinite}
+@keyframes evp{0%,100%{box-shadow:0 0 0 0 rgb(162 198 23 / .55)}60%{box-shadow:0 0 0 14px rgb(162 198 23 / 0)}}
+.callegend{display:flex;gap:22px;margin-top:18px;font-size:13px;color:var(--brand-text-muted);flex-wrap:wrap}
+.callegend span{display:flex;gap:8px;align-items:center}
+.lg{width:14px;height:14px;display:inline-block;border:1px solid}
+.lg.ev{background:var(--orbyt-verde-claro);border-color:var(--orbyt-verde-claro)}
+.lg.am{border-color:var(--orbyt-platino)}
+.lg.rg{background:rgb(74 185 173 / .14);border-color:rgb(74 185 173 / .45)}
+.lg.fe{border-style:dashed;border-color:rgb(227 227 227 / .35)}
+
+/* 4 · espacios (campus) */
+#s7 .h1{font-size:56px;margin-top:30px;max-width:15ch}
+#s7 .lead{font-size:20px;margin-top:14px;max-width:38ch}
+#s7 .wrap{top:380px}
+.splist{display:flex;flex-direction:column;border-top:1px solid var(--brand-border)}
+.spi{display:grid;grid-template-columns:1fr auto;align-items:baseline;text-align:left;padding:10px 0;border-bottom:1px solid var(--brand-border);color:var(--brand-text-muted);transition:color var(--dur-micro),padding var(--dur-base) var(--ease-enter)}
+.spi b{font-family:var(--font-display);font-weight:400;font-size:21px}
+.spi span{font-size:13px;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.spi em{font-style:normal;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-accent);margin-left:10px}
+.spi:hover{color:var(--orbyt-platino)}
+.spi.on{color:var(--orbyt-platino);padding-left:12px}
+.spi.on b{font-weight:800}
+.spi.on span{color:var(--brand-accent)}
+.spdet{margin-top:18px;min-height:96px}
+.spdet .cap{display:block;margin-bottom:6px}
+.spdet p{font-size:17px;line-height:1.45}
+.spdet .loc{margin-top:8px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-accent-2)}
+
+/* 4 · técnica */
+#tecnica .h1{font-size:60px;margin-top:34px}
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:48px 72px;margin-top:64px}
+.tblock{border-top:1px solid var(--brand-border);padding-top:18px}
+.tblock .cap{display:block;color:var(--brand-accent);margin-bottom:12px}
+.tblock p{font-size:19.5px;line-height:1.5;font-weight:300;color:var(--brand-text-muted)}
+.tblock p.tnote{margin-top:12px;color:var(--orbyt-platino);font-weight:400}
+.ttog{display:inline-flex;border:1px solid var(--brand-border);border-radius:999px;padding:4px;margin-bottom:14px}
+.ttog button,.stog button{padding:8px 16px;border-radius:999px;font-size:14px;color:var(--brand-text-muted);transition:all var(--dur-base) var(--ease-orbit)}
+.ttog button.on,.stog button.on{background:var(--brand-accent);color:var(--orbyt-azul-profundo);font-weight:500}
+.lanes{display:flex;flex-direction:column;gap:6px}
+.lane{display:grid;grid-template-columns:110px 1fr;gap:10px;align-items:center;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--brand-text-muted);transition:opacity 500ms var(--ease-orbit)}
+.lane .bar{position:relative;height:30px;background:rgb(227 227 227 / .05)}
+.lane .seg{position:absolute;top:0;bottom:0;transition:all 700ms var(--ease-enter)}
+.lane.off{opacity:.2}
+.tcap{margin-top:10px!important;font-size:15px!important}
+
+/* 5 · pedido */
+#pedido{padding:0}
+#pedido .pl-l{position:absolute;left:0;top:0;bottom:0;width:820px;padding:var(--m)}
+#pedido .pl-r{position:absolute;right:0;top:0;bottom:0;width:1100px;padding:70px var(--m) 70px 80px;background:var(--orbyt-platino);color:var(--orbyt-azul-profundo)}
+#pedido .h1{font-size:60px;margin-top:34px}
+#pedido .zero{font-family:var(--font-display);font-weight:800;font-size:112px;color:var(--brand-accent);line-height:.9;letter-spacing:-.03em;margin-top:40px}
+#pedido .zero small{display:block;font-family:var(--font-body);font-weight:300;font-size:21px;color:var(--brand-text-muted);letter-spacing:0;margin-top:12px}
+#pedido .offer{position:absolute;left:var(--m);right:70px;bottom:var(--m);border-left:3px solid var(--brand-accent);padding-left:22px}
+#pedido .offer .cap{display:block;margin-bottom:8px;color:var(--brand-accent)}
+#pedido .offer p{font-family:var(--font-display);font-size:22px;line-height:1.3;margin-bottom:12px}
+.ped{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.ped li{display:grid;grid-template-columns:46px 1fr;padding:20px 14px;margin:0 -14px;border-bottom:1px solid rgb(0 26 37 / .16);transition:background var(--dur-micro)}
+.ped li:hover{background:var(--orbyt-white)}
+.ped i{font-style:normal;font-family:var(--font-display);font-weight:800;font-size:16px;color:var(--orbyt-bruma-oceanica)}
+.ped b{display:block;font-family:var(--font-display);font-weight:800;font-size:22px;line-height:1.15}
+.ped span{display:block;font-size:16px;line-height:1.45;color:rgb(0 26 37 / .75);margin-top:6px}
+.ped .xref{margin-top:8px;color:var(--orbyt-bruma-oceanica)}
+
+/* 5 · próximos pasos */
+#pasos .h1{font-size:60px;margin-top:34px}
+.steps{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:28px;margin-top:70px;position:relative;z-index:1}
+.st{padding-top:46px;position:relative}
+.st::before{content:"";position:absolute;left:0;top:10px;width:22px;height:22px;border-radius:50%;background:var(--orbyt-azul-profundo);border:2px solid var(--orbyt-cian-fuerte)}
+.st.end::before{background:var(--brand-accent);border-color:var(--brand-accent)}
+.st i{font-style:normal;font-family:var(--font-display);font-weight:800;font-size:15px;color:var(--brand-accent);display:block;margin-bottom:10px}
+.st b{display:block;font-family:var(--font-display);font-size:23px;line-height:1.22;font-weight:400}
+.st.end b{font-weight:800;color:var(--brand-accent)}
+.st span{display:block;font-size:16px;line-height:1.45;color:var(--brand-text-muted);margin-top:10px}
+.st .dl em{font-style:normal;color:var(--orbyt-platino);font-weight:500;border-bottom:2px solid var(--brand-accent)}
+.stline{position:absolute;left:var(--m);right:var(--m);top:331px;width:1720px;height:40px}
+.stline path{stroke:var(--orbyt-cian-fuerte);stroke-width:1.5;stroke-dasharray:4 8;fill:none}
+.slide.active .stline path{animation:dash 2.4s linear infinite}
+#pasos .close{position:absolute;left:var(--m);bottom:290px;font-family:var(--font-display);font-weight:800;font-size:56px;line-height:1.05;letter-spacing:-.02em;max-width:22ch}
+#pasos .contact{position:absolute;right:var(--m);bottom:var(--m);font-size:18px;color:var(--brand-text-muted);text-align:right}
+#pasos .contact .cap{display:block;margin-bottom:6px}
+#pasos .pos4{position:absolute;left:var(--m);bottom:var(--m);width:240px}
+
+/* nivel 2 */
+#nivel2{display:flex;flex-direction:column;justify-content:center}
+#nivel2 .n2{font-size:110px;margin-top:30px}
+#nivel2 .lead{margin-top:30px;max-width:46ch}
+.n2idx{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:56px;max-width:1500px}
+#nivel2 .back{align-self:flex-start;margin-top:40px}
+
+/* 6 · cómo es el día */
+#dia .h1{font-size:60px;margin-top:34px}
+.dgrid{display:grid;grid-template-columns:900px 1fr;gap:80px;margin-top:36px}
+#layersvg{width:900px;height:330px;overflow:visible}
+#layersvg .ln{font-family:var(--font-body);font-size:12px;letter-spacing:.12em;text-transform:uppercase;fill:rgb(227 227 227 / .65)}
+#layersvg .lt{font-family:var(--font-display);font-size:14px;fill:var(--orbyt-azul-profundo);font-weight:800}
+#layersvg .lt2{font-family:var(--font-body);font-size:12.5px;fill:var(--orbyt-platino)}
+#layersvg .hr{font-family:var(--font-body);font-size:12px;fill:rgb(227 227 227 / .55)}
+.dnotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.dn{border-top:1px solid var(--brand-border);padding-top:14px}
+.dn .cap{display:block;color:var(--brand-accent);margin-bottom:8px}
+.dn p{font-size:15.5px;line-height:1.45;font-weight:300;color:var(--brand-text-muted)}
+.fmts .cap{display:block;margin-bottom:12px}
+.fmts dl{border-top:1px solid var(--brand-border)}
+.fmts dl div{padding:15px 0;border-bottom:1px solid var(--brand-border)}
+.fmts dt{font-family:var(--font-display);font-weight:800;font-size:21px}
+.fmts dd{font-size:16px;line-height:1.45;color:var(--brand-text-muted);margin-top:5px;font-weight:300}
+
+/* 7 · actividades */
+#actividades .h1{font-size:60px;margin-top:34px}
+#actividades .lead{font-size:22px;margin-top:10px}
+.actabs{display:flex;gap:0;margin-top:30px;border-bottom:1px solid var(--brand-border);width:1720px}
+.actab{flex:1;text-align:left;padding:0 0 16px;position:relative;color:var(--brand-text-muted);transition:color var(--dur-micro)}
+.actab b{font-family:var(--font-display);font-size:26px;font-weight:400;display:block}
+.actab span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-top:6px;display:block}
+.actab::after{content:"";position:absolute;left:0;bottom:-1px;height:3px;width:0;background:var(--brand-accent);transition:width 600ms var(--ease-enter)}
+.actab:hover{color:var(--orbyt-platino)}
+.actab.on{color:var(--orbyt-platino)}
+.actab.on b{font-weight:800}
+.actab.on::after{width:100%}
+.acgrid{position:absolute;left:var(--m);top:470px;width:960px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.acc{text-align:left;background:var(--brand-surface-subtle);border:1px solid var(--brand-border);padding:18px 22px;min-height:146px;opacity:0;transform:translate(var(--enter-x),var(--enter-y));animation:fin 700ms var(--ease-enter) forwards;animation-delay:calc(var(--i)*60ms);transition:border-color var(--dur-micro)}
+.acc:hover{border-color:var(--orbyt-cian-fuerte)}
+.acc.on{border-color:var(--brand-accent);background:rgb(162 198 23 / .08)}
+.acc b{display:block;font-family:var(--font-display);font-weight:800;font-size:22px;line-height:1.15}
+.acc p{font-size:15px;line-height:1.45;color:var(--brand-text-muted);margin-top:8px;font-weight:300}
+.acdet{position:absolute;right:var(--m);top:470px;width:680px}
+.acdet h4{font-family:var(--font-display);font-weight:800;font-size:36px;line-height:1.05;color:var(--brand-accent);letter-spacing:-.01em}
+.acdet .d{font-size:18px;line-height:1.5;margin-top:12px;font-weight:300}
+.acdet dl{margin-top:20px;border-top:1px solid var(--brand-border)}
+.acdet dt{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-text-muted);padding-top:16px}
+.acdet dd{font-family:var(--font-display);font-size:21px;line-height:1.3;padding:8px 0 16px;border-bottom:1px solid var(--brand-border)}
+
+/* 8 · qué se lleva (6 tarjetas) */
+#s9 .take{grid-template-columns:1.15fr 1fr 1fr 1fr 1fr 1fr;gap:14px}
+#s9 .tk{min-height:470px;padding:24px 22px}
+#s9 .tk h4{font-size:24px}
+#s9 .tk.hero .hrs{font-size:66px}
+
+/* 9 · público (reutiliza la órbita) */
+#s6 .gpanel .who{font-size:34px}
+#s6 .gpanel p{font-family:var(--font-display);font-size:26px;line-height:1.32;border-top:1px solid var(--brand-border);padding-top:22px}
+#orbsvg .core text.big{font-family:var(--font-display);font-weight:800}
+
+/* 9 · convocatoria */
+.cvgrid{display:grid;grid-template-columns:860px 1fr;gap:100px;margin-top:34px}
+.cvgrid > div:last-child{padding-top:110px}
+#convocatoria .h1{font-size:60px}
+.cvt{font-size:19px;line-height:1.5;font-weight:300;color:var(--brand-text-muted);margin-top:18px;max-width:52ch}
+#ctrlgsvg{width:860px;height:300px;overflow:visible}
+#ctrlgsvg .bl{font-family:var(--font-body);font-size:13px;fill:rgb(227 227 227 / .7)}
+#ctrlgsvg .bv{font-family:var(--font-display);font-weight:800;font-size:22px;fill:var(--orbyt-platino)}
+#ctrlgsvg .bn{font-family:var(--font-body);font-size:12px;fill:rgb(227 227 227 / .55)}
+#ctrlgsvg rect.b{transition:width 900ms var(--ease-enter)}
+.cvn{font-size:15.5px;line-height:1.5;color:var(--brand-text-muted);margin-top:14px;font-weight:300;max-width:62ch}
+.cvn b{color:var(--orbyt-platino);font-weight:500}
+.cvlist{list-style:none;border-top:1px solid var(--brand-border)}
+.cvlist li{display:grid;grid-template-columns:44px 1fr;padding:12px 0;border-bottom:1px solid var(--brand-border)}
+.cvlist i{font-style:normal;font-family:var(--font-display);font-weight:800;font-size:14px;color:var(--brand-accent)}
+.cvlist b{font-family:var(--font-display);font-size:19px;font-weight:800}
+.cvlist span{display:block;font-size:15px;line-height:1.4;color:var(--brand-text-muted);margin-top:3px}
+.tline{margin-top:24px}
+.tline .cap{display:block;margin-bottom:10px}
+.tline div{display:grid;grid-template-columns:22px 1fr;align-items:baseline;padding:5px 0}
+.tline i{width:10px;height:10px;border-radius:50%;background:var(--orbyt-cian-fuerte);display:block}
+.tline p{font-size:15px;line-height:1.4;color:var(--brand-text-muted)}
+.tline p b{color:var(--orbyt-platino);font-weight:500}
+
+/* 10 · cronograma (ajustes) */
+#s8 .lead{font-size:21px;max-width:30ch}
+#s8 .pillars8{top:500px}
+#flist li{padding:6px 0;grid-template-columns:16px 96px 1fr auto;gap:10px}
+#flist li .tm{font-size:13px;color:var(--brand-text-muted);font-variant-numeric:tabular-nums}
+#flist li b{font-size:16.5px;line-height:1.25}
+#flist li small{font-size:12.5px!important;margin-top:1px!important}
+#s8 .fname{font-size:32px!important}
+#s8 .fsub{margin:6px 0 12px!important}
+#s8 .ftabs{margin-bottom:16px!important}
+#flist li em{color:var(--brand-text-muted)!important;font-size:10.5px}
+#s8 .agenda{width:560px;top:230px}
+#s8 .allday{font-size:13.5px;line-height:1.45;margin-top:14px}
+#cronsvg{left:450px!important;top:270px!important;width:640px!important;height:695px!important}
+#s8 .pillars8{width:300px!important}
+#s8 .pl b{font-size:19px}
+
+/* 11 · speakers */
+#speakers .h1{font-size:60px;margin-top:34px}
+.spnote{font-size:18px;margin-top:16px;color:var(--brand-text-muted);max-width:70ch}
+.spnote b{color:var(--orbyt-platino);font-weight:500}
+.spgrid{display:grid;grid-template-columns:620px 1fr;gap:80px;margin-top:40px}
+.sptabs{display:flex;flex-direction:column;border-top:1px solid var(--brand-border)}
+.spt{display:grid;grid-template-columns:1fr auto;text-align:left;padding:12px 0;border-bottom:1px solid var(--brand-border);color:var(--brand-text-muted);transition:all var(--dur-micro)}
+.spt b{font-family:var(--font-display);font-size:21px;font-weight:400}
+.spt span{font-size:13px}
+.spt:hover{color:var(--orbyt-platino)}
+.spt.on{color:var(--orbyt-platino);padding-left:12px}
+.spt.on b{font-weight:800}
+.spt.on span{color:var(--brand-accent)}
+.sppanel .cap{display:block;margin-bottom:8px}
+.sppanel h3{font-family:var(--font-display);font-weight:800;font-size:44px;color:var(--brand-accent);letter-spacing:-.01em}
+.spnames{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.spnames span{font-family:var(--font-display);font-size:26px;padding:14px 24px;border:1px solid var(--brand-border);border-radius:999px;opacity:0;transform:translate(var(--enter-x),var(--enter-y));animation:fin 700ms var(--ease-enter) forwards;animation-delay:calc(var(--i)*70ms)}
+.spnames span small{font-family:var(--font-body);font-size:15px;color:var(--brand-text-muted);margin-left:8px}
+.sppanel .tag{margin-top:30px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--brand-accent-2)}
+
+/* 12 · marcas */
+#marcas .h1{font-size:60px;margin-top:34px}
+.mtext{font-size:19px;line-height:1.5;font-weight:300;color:var(--brand-text-muted);margin-top:16px;max-width:80ch}
+.mtext b{color:var(--orbyt-platino);font-weight:500}
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.mc{background:var(--brand-surface-subtle);border:1px solid var(--brand-border);padding:24px;min-height:260px}
+.mc h4{font-family:var(--font-display);font-weight:800;font-size:28px;line-height:1.1}
+.mc h4 small{display:block;font-family:var(--font-body);font-weight:300;font-size:14px;color:var(--brand-text-muted);margin-top:6px}
+.est{display:inline-block;margin:14px 0 18px;padding:6px 12px;border-radius:999px;font-size:12.5px;line-height:1.3;border:1px solid var(--brand-border)}
+.est.ok{background:var(--brand-accent);color:var(--orbyt-azul-profundo);border-color:var(--brand-accent);font-weight:500}
+.est.mid{border-color:var(--orbyt-cian-fuerte);color:var(--orbyt-cian-fuerte)}
+.est.todo{color:var(--brand-text-muted)}
+.mc .cap{display:block;margin-bottom:6px}
+.mc p{font-size:16px;line-height:1.45}
+.mfoot{display:grid;grid-template-columns:1fr 1.4fr 1.4fr;gap:40px;position:absolute;left:var(--m);right:var(--m);bottom:var(--m)}
+.mfoot .cap{display:block;margin-bottom:8px;color:var(--brand-accent)}
+.mfoot p{font-size:16px;line-height:1.45;color:var(--brand-text-muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:6px 12px;border:1px solid var(--brand-border);border-radius:999px;font-size:14px;color:var(--orbyt-platino)}
+
+/* 12 · sostenibilidad */
+.sgrid{display:grid;grid-template-columns:880px 1fr;gap:60px;margin-top:34px}
+#sostiene .h1{font-size:60px}
+.stext{font-size:19px;line-height:1.5;font-weight:300;color:var(--brand-text-muted);margin-top:20px}
+.stext b{color:var(--orbyt-platino);font-weight:500}
+.stog{display:inline-flex;border:1px solid var(--brand-border);border-radius:999px;padding:4px;margin-top:32px}
+.slist{list-style:none;margin-top:22px;border-top:1px solid var(--brand-border)}
+.slist li{padding:11px 0;border-bottom:1px solid var(--brand-border);font-size:18px;display:grid;grid-template-columns:24px 1fr;align-items:baseline;opacity:0;animation:fin 600ms var(--ease-enter) forwards;animation-delay:calc(var(--i)*50ms);transform:translate(var(--enter-x),var(--enter-y))}
+.slist li i{width:10px;height:10px;border-radius:50%;display:block}
+#sossvg{width:780px;height:780px;margin-top:-20px;overflow:visible}
+#sossvg .ring{fill:none;transition:stroke 500ms var(--ease-orbit),opacity 500ms}
+#sossvg .lbl{font-family:var(--font-body);font-size:13px;letter-spacing:.06em;fill:var(--orbyt-platino);transition:opacity 500ms}
+#sossvg .ctr{font-family:var(--font-display);font-weight:800;font-size:26px;fill:var(--orbyt-azul-profundo)}
+
+/* 12 · equipo (claro) */
+#s11 .grid{grid-template-columns:800px 1fr;gap:110px;margin-top:34px}
+#s11 .h1{font-size:60px}
+.tstats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}
+.tstats b{display:block;font-family:var(--font-display);font-weight:800;font-size:72px;line-height:1;color:var(--orbyt-bruma-oceanica);letter-spacing:-.03em}
+.tstats span{display:block;font-size:15px;line-height:1.4;color:rgb(0 26 37 / .75);margin-top:8px}
+.team{list-style:none;margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:0 36px;border-top:1px solid rgb(0 26 37 / .18)}
+.team li{padding:13px 0;border-bottom:1px solid rgb(0 26 37 / .18)}
+.team b{display:block;font-family:var(--font-display);font-weight:800;font-size:20px}
+.team span{display:block;font-size:14.5px;color:rgb(0 26 37 / .7);margin-top:3px}
+.team li.more b{color:var(--orbyt-bruma-oceanica)}
+#s11 .creds{margin-top:110px}
+#s11 .hint11{margin-top:24px}
+
 @media (prefers-reduced-motion:reduce){
   .a,.slide.active .a{transform:none!important;transition-duration:200ms!important}
   .grain{animation:none}
@@ -540,21 +873,51 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 <div id="viewport">
 <main id="stage">
 
-  <!-- 01 · PORTADA -->
-  <section class="slide" id="s1" data-title="Portada" data-sub="Diseñar con intención">
-    <h1 class="logo a" style="--i:0" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></h1>
-    <p class="lema a" style="--i:3">Diseñar con <b>intención</b></p>
-    <p class="bajada a" style="--i:6">Propuesta de Alianza Institucional <i></i> Universidad Siglo 21</p>
+  <!-- 1 · ORBYT EN UN VISTAZO (primera pantalla) -->
+  <section class="slide" id="vista" data-title="ORBYT en un vistazo" data-sub="Datos clave e índice" data-sec="1">
+    <header class="vhead">
+      <div class="logo a" style="--i:0" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></div>
+      <div class="vlema a" style="--i:1"><b>Diseñar con intención.</b> El primer festival de diseño gráfico de Córdoba, en el campus de la Universidad Siglo 21.</div>
+      <p class="vkick a" style="--i:2">Propuesta para la<br>Universidad Siglo 21</p>
+    </header>
+    <div class="vcards">
+      <article class="vc a" style="--i:3"><span class="cap">Qué es</span><p>Un festival de diseño gráfico de un día completo: conferencias, talleres, revisión de portfolios, dinámicas participativas y networking. <b>Gratuito, con inscripción previa.</b></p></article>
+      <article class="vc a" style="--i:4"><span class="cap">Cuándo</span><p>Un solo día entre semana, en la semana 10 u 11 del calendario académico. <b>Fecha tentativa: miércoles 19 de mayo de 2027, de 8:30 a 18:30.</b> Más un día antes para el armado y uno después para el desarme.</p></article>
+      <article class="vc a" style="--i:5"><span class="cap">Dónde</span><p>Campus de la Universidad Siglo 21, con el <b>auditorio como espacio principal.</b></p></article>
+      <article class="vc a" style="--i:6"><span class="cap">Para quién</span><p>Estudiantes, egresados y profesionales del diseño gráfico de Córdoba.</p></article>
+      <article class="vc a" style="--i:7"><span class="cap">Cuánta gente</span><p class="vbig">300 – 500</p><p>asistentes en esta primera edición.</p></article>
+      <article class="vc a" style="--i:8"><span class="cap">Qué gana la Siglo 21</span><p>Ser la sede del primer festival de diseño gráfico de la ciudad, acercar futuros estudiantes al campus y conectar a sus alumnos y egresados con la industria.</p></article>
+      <article class="vc a" style="--i:9"><span class="cap">Qué pedimos</span><p>Una fecha, los espacios (con un día de armado y uno de desarme), la técnica, el aval institucional y apoyo en la difusión. <b>Sin aportes económicos de la universidad.</b></p></article>
+      <article class="vc a" style="--i:10"><span class="cap">Quiénes lo organizan</span><p>Un equipo de egresados recientes de la Siglo 21. ORBYT nació como Trabajo Final de Grado en la Licenciatura en Diseño Gráfico de la universidad.</p></article>
+    </div>
+    <nav class="vindex a" style="--i:11" aria-label="Índice">
+      <div class="vrow"><span class="vlvl"><b>Nivel 1</b>Para decidir</span>
+        <button data-go="vista"><i>01</i>ORBYT en un vistazo</button>
+        <button data-go="s2"><i>02</i>Por qué ORBYT</button>
+        <button data-go="gana"><i>03</i>Qué gana la Siglo 21</button>
+        <button data-go="fecha"><i>04</i>Fecha, horarios y espacios</button>
+        <button data-go="pedido"><i>05</i>Qué pedimos y próximos pasos</button>
+      </div>
+      <div class="vrow"><span class="vlvl"><b>Nivel 2</b>Para consultar</span>
+        <button data-go="dia"><i>06</i>Cómo es el día</button>
+        <button data-go="actividades"><i>07</i>Actividades</button>
+        <button data-go="s9"><i>08</i>Qué se lleva cada asistente</button>
+        <button data-go="s6"><i>09</i>Público y convocatoria</button>
+        <button data-go="s8"><i>10</i>Cronograma</button>
+        <button data-go="speakers"><i>11</i>Speakers posibles</button>
+        <button data-go="marcas"><i>12</i>Marcas, aliados y equipo</button>
+      </div>
+    </nav>
   </section>
 
-  <!-- 02 · EL PROBLEMA -->
-  <section class="slide" id="s2" data-title="El problema" data-sub="Córdoba no tiene su festival">
+  <!-- 2 · POR QUÉ ORBYT: EL PROBLEMA -->
+  <section class="slide" id="s2" data-title="Por qué ORBYT" data-sub="El problema en Córdoba" data-sec="2">
     <div class="cols">
       <div class="left">
         <div>
-          <p class="kicker a" style="--i:0"><b>02</b> El problema en Córdoba</p>
+          <p class="kicker a" style="--i:0"><b>02</b> Por qué ORBYT</p>
           <h2 class="h1 a" style="--i:1">En Córdoba hay talento de sobra.</h2>
-          <p class="lead a" style="--i:2;margin-top:26px;max-width:32ch">Lo que falta es un lugar donde ese talento se encuentre.</p>
+          <p class="lead a" style="--i:2;margin-top:22px;max-width:34ch">Lo que falta es un lugar donde ese talento se encuentre.</p>
         </div>
         <div class="mctl a" style="--i:3">
           <div class="mtoggle" role="tablist" aria-label="Escenario">
@@ -565,11 +928,12 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
           <p class="mcap" id="mcap"></p>
         </div>
         <div class="facts">
-          <div class="fact a" style="--i:4"><div class="big">2ª</div><p>ciudad del país en cantidad de universitarios, con una comunidad de diseño enorme.</p></div>
-          <div class="fact a" style="--i:5"><div class="big c">Ningún</div><p>evento masivo propio de la disciplina.</p></div>
-          <div class="fact a" style="--i:6"><div class="big c">BA · MDQ</div><p>Para escuchar a referentes, mostrar su trabajo o hacer contactos, hoy hay que viajar, con el costo que eso implica.</p></div>
-          <div class="fact a" style="--i:7"><div class="big">En riesgo</div><p>los eventos de diseño de la ciudad que dependían del Estado.</p></div>
+          <div class="fact a" style="--i:4"><div class="big">Sin evento propio</div><p>No existe en Córdoba un evento masivo del diseño gráfico, aunque es una de las ciudades con más universitarios del país.</p></div>
+          <div class="fact a" style="--i:5"><div class="big c">En riesgo</div><p>El Festival de Diseño Córdoba y la Bienal Córdoba Ciudad Diseño dependían del Estado y hoy ven amenazada su continuidad.*</p></div>
+          <div class="fact a" style="--i:6"><div class="big c">En soledad</div><p>El trabajo freelance y remoto deja a muchos diseñadores sin espacios para intercambiar, actualizarse y conocer colegas.</p></div>
+          <div class="fact a" style="--i:7"><div class="big">Desconectados</div><p>Faltan instancias para que quienes se forman muestren su trabajo, reciban devoluciones y conozcan a los estudios que contratan.</p></div>
         </div>
+        <p class="fnote a" style="--i:8">* Según la investigación del Trabajo Final de Grado que dio origen a ORBYT.</p>
       </div>
       <div class="mapcol a" style="--i:3">
         <svg id="mapsvg" viewBox="-60 -10 560 900" aria-hidden="true">
@@ -584,9 +948,9 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
     <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
   </section>
 
-  <!-- 03 · MANIFIESTO -->
-  <section class="slide" id="s3" data-title="Manifiesto" data-sub="Que el crecimiento pase acá">
-    <p class="kicker a" style="--i:0"><b>03</b> Manifiesto</p>
+  <!-- 2 · MANIFIESTO -->
+  <section class="slide" id="s3" data-title="Manifiesto" data-sub="Que el crecimiento pase acá" data-sec="2">
+    <p class="kicker a" style="--i:0"><b>02</b> Manifiesto</p>
     <p class="pre a" style="--i:1">Diseñamos tanto que a veces nos olvidamos de para qué. Pero nadie diseña solo del todo.</p>
     <h2 class="display big">
       <span class="a" style="--i:3">No queremos tener</span>
@@ -598,129 +962,208 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
     <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
   </section>
 
-  <!-- 04 · CONCEPTO -->
-  <section class="slide" id="s4" data-title="Concepto" data-sub="Los 3 pilares">
+  <!-- 2 · CONCEPTO Y PILARES -->
+  <section class="slide" id="s4" data-title="El concepto" data-sub="Diseñar con intención · 3 pilares" data-sec="2">
     <div class="top">
       <div>
-        <p class="kicker a" style="--i:0"><b>04</b> Concepto central</p>
+        <p class="kicker a" style="--i:0"><b>02</b> El concepto</p>
         <h2 class="h1 a" style="--i:1">Diseñar con <span class="verde">intención</span></h2>
-        <p class="lead a" style="--i:2;max-width:34ch">Un día para volver a preguntarnos para qué diseñamos, y hacerlo juntos. Cuerpos en su propia trayectoria, dentro de un mismo sistema.</p>
-        <div class="stamp a" style="--i:3"><b>Festival, no congreso.</b> Cercano, participativo y con humor, sin perder profundidad.</div>
+        <p class="lead a" style="--i:2;max-width:34ch">Un día para volver a preguntarnos para qué diseñamos, y hacerlo juntos.</p>
+        <div class="stamp a" style="--i:3"><b>Festival, no congreso.</b> Un tono más cercano a un festival que a un congreso académico.</div>
       </div>
       <canvas id="sys" class="a" style="--i:2" aria-hidden="true"></canvas>
     </div>
     <div class="pillars">
-      <div class="pillar a" data-ring="0" style="--i:5"><span class="n">01</span><h3>Con sentido</h3><p>El diseño como disciplina que transforma y comunica, no solo como fábrica de piezas para redes.</p></div>
-      <div class="pillar a" data-ring="1" style="--i:6"><span class="n">02</span><h3>En órbita</h3><p>Romper con la soledad del freelance. El intercambio entre colegas también es parte del oficio.</p></div>
-      <div class="pillar a" data-ring="2" style="--i:7"><span class="n">03</span><h3>Que el momento cuente</h3><p>Recuperar la sorpresa y el disfrute. Cada actividad deja algo hecho, dicho o compartido.</p></div>
+      <div class="pillar a" data-ring="0" style="--i:5"><span class="n">01</span><h3>Con sentido</h3><p>El diseño como herramienta que transforma y comunica.</p></div>
+      <div class="pillar a" data-ring="1" style="--i:6"><span class="n">02</span><h3>En órbita</h3><p>Romper con la soledad del trabajo freelance y encontrarse con colegas.</p></div>
+      <div class="pillar a" data-ring="2" style="--i:7"><span class="n">03</span><h3>Que el momento cuente</h3><p>Recuperar la sorpresa y el disfrute de compartir el oficio.</p></div>
     </div>
     <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
   </section>
 
-  <!-- 05 · LA PROPUESTA -->
-  <section class="slide" id="s5" data-title="La propuesta" data-sub="Sede del primer festival">
-    <p class="kicker a" style="--i:0"><b>05</b> La propuesta para Siglo 21</p>
-    <h2 class="display a" style="--i:1">Ser la sede del <span class="verde">primer festival</span> de diseño gráfico de Córdoba.</h2>
-    <div class="row">
-      <div class="item a" style="--i:4"><span class="cap">Qué</span><p>Un festival dedicado exclusivamente al diseño gráfico.</p></div>
-      <div class="item a" style="--i:5"><span class="cap">Dónde</span><p>En el campus de la Universidad Siglo 21.</p></div>
-      <div class="item a" style="--i:6"><span class="cap">Quiénes</span><p>Organizado por egresados de la casa.</p></div>
-    </div>
-    <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
-  </section>
-
-  <!-- 06 · QUÉ GANA CADA PARTE -->
-  <section class="slide" id="s6" data-title="Qué gana cada parte" data-sub="5 perfiles, un mismo sistema">
-    <div class="grid">
+  <!-- 2 · ORIGEN Y OBJETIVOS -->
+  <section class="slide" id="objetivos" data-title="Origen y objetivos" data-sub="Un Trabajo Final de Grado de la casa" data-sec="2">
+    <p class="kicker a" style="--i:0"><b>02</b> Origen y objetivos</p>
+    <div class="ogrid">
       <div>
-        <p class="kicker a" style="--i:0"><b>06</b> Qué gana cada parte</p>
-        <h2 class="h1 a" style="--i:1">Cada uno en su órbita. Todos en el mismo sistema.</h2>
-        <div class="tabs a" style="--i:2" role="tablist"></div>
-        <div id="gain" class="a" style="--i:3"></div>
+        <h2 class="h1 a" style="--i:1">Nació en esta universidad.</h2>
+        <p class="otext a" style="--i:2">ORBYT nació como <b>Trabajo Final de Grado de Pedro Saravia</b> en la Licenciatura en Diseño Gráfico de la Universidad Siglo 21 (presentado en 2025). Hoy un equipo de egresados de la casa trabaja para convertirlo en un evento real, y realizarlo en la universidad donde nació es parte esencial de la propuesta.</p>
+        <div class="ogen a" style="--i:3"><span class="cap">Objetivo general</span><p>Crear en Córdoba un espacio de encuentro, formación e inspiración para la comunidad del diseño gráfico, que conecte a estudiantes, egresados, profesionales y referentes del sector en una jornada participativa en la Universidad Siglo 21.</p></div>
       </div>
-      <div class="a" style="--i:2">
-        <svg id="orbsvg" viewBox="0 0 900 880" aria-hidden="true"></svg>
+      <div>
+        <span class="cap a" style="--i:3;display:block;margin-bottom:14px">Objetivos específicos</span>
+        <ol class="olist"><li class="a" style="--i:4"><i>01</i><span>Acercar a referentes nacionales y locales del diseño a la comunidad cordobesa, sin que haga falta viajar a otra ciudad.</span></li><li class="a" style="--i:5"><i>02</i><span>Generar instancias concretas de networking entre estudiantes, egresados, profesionales, estudios y agencias.</span></li><li class="a" style="--i:6"><i>03</i><span>Ofrecer formación práctica a través de talleres y devoluciones personalizadas sobre portfolios y proyectos.</span></li><li class="a" style="--i:7"><i>04</i><span>Visibilizar el trabajo de diseñadores emergentes locales.</span></li><li class="a" style="--i:8"><i>05</i><span>Posicionar a la Universidad Siglo 21 como punto de referencia del diseño gráfico en Córdoba.</span></li><li class="a" style="--i:9"><i>06</i><span>Sentar las bases de un evento anual que crezca en próximas ediciones.</span></li></ol>
       </div>
     </div>
     <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
   </section>
 
-  <!-- 07 · LA EXPERIENCIA: ESPACIOS -->
-  <section class="slide" id="s7" data-title="La experiencia" data-sub="Cada espacio, sus actividades">
-    <p class="kicker a" style="--i:0"><b>07</b> La experiencia del día</p>
-    <h2 class="h1 a" style="--i:1">Cada espacio, una experiencia.</h2>
+  <!-- 3 · QUÉ GANA LA SIGLO 21 -->
+  <section class="slide" id="gana" data-title="Qué gana la Siglo 21" data-sub="8 beneficios para la universidad" data-sec="3">
+    <p class="kicker a" style="--i:0"><b>03</b> Qué gana la Universidad Siglo 21</p>
+    <h2 class="h1 a" style="--i:1">Lo que gana la Siglo 21.</h2>
+    <div class="ggrid"><article class="gc a" style="--i:3"><i>01</i><h4>Posicionamiento</h4><p>Ser la sede del primer festival de diseño gráfico de Córdoba y quedar asociada a la disciplina en la ciudad.</p></article><article class="gc a" style="--i:4"><i>02</i><h4>Futuros estudiantes en el campus</h4><p>Estudiantes de otras instituciones y jóvenes interesados en el diseño conocen la universidad desde adentro.</p></article><article class="gc a" style="--i:5"><i>03</i><h4>Vínculo con sus egresados</h4><p>Un motivo concreto para que vuelvan al campus, se reencuentren y participen como asistentes, speakers o revisores de portfolios.</p></article><article class="gc a" style="--i:6"><i>04</i><h4>Alumnos conectados con la industria</h4><p>Sus estudiantes acceden a referentes, estudios y agencias sin salir de la universidad.</p></article><article class="gc a" style="--i:7"><i>05</i><h4>Un proyecto de la casa hecho realidad</h4><p>Un Trabajo Final de Grado de la Licenciatura en Diseño Gráfico que se convierte en un evento real.</p></article><article class="gc a" style="--i:8"><i>06</i><h4>Visibilidad y contenido</h4><p>Las fotos del día, el podcast grabado y la difusión de speakers y marcas amplían el alcance de la universidad en redes.</p></article><article class="gc a" style="--i:9"><i>07</i><h4>Un informe posterior al evento</h4><p>Cantidad de asistentes, perfiles, instituciones de origen y nivel de satisfacción, con datos de la inscripción, la acreditación y una encuesta en el cierre.</p></article><article class="gc a hl" style="--i:10"><i>08</i><h4>Sin aportes económicos</h4><p>El evento se sostiene con aportes y canjes de marcas y aliados, y tiene una versión mínima que se realiza aunque esos aportes sean menores.</p><button class="xref" data-go="sostiene">Ver cómo se sostiene →</button></article></div>
+    <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
+  </section>
+
+  <!-- 4 · FECHA Y HORARIOS -->
+  <section class="slide" id="fecha" data-title="Fecha y horarios" data-sub="Miércoles 19 de mayo de 2027 (tentativa)" data-sec="4">
+    <p class="kicker a" style="--i:0"><b>04</b> Fecha, horarios y espacios</p>
+    <div class="fgrid">
+      <div>
+        <p class="cap a" style="--i:1">Fecha tentativa</p>
+        <h2 class="fdate a" style="--i:2">Miércoles<br><span class="verde">19 de mayo</span><br>de 2027</h2>
+        <p class="fhour a" style="--i:3"><b>8:30 a 18:30</b> · una jornada completa</p>
+        <ul class="flist">
+          <li class="a" style="--i:4"><b>Un solo día, entre semana.</b> En la semana 10 u 11 del calendario académico (del 17 al 29 de mayo): lejos de los parciales y con el cuatrimestre en marcha.</li>
+          <li class="a" style="--i:5"><b>Armado y desarme.</b> Según la escala final, el día anterior completo para el armado y el día posterior para el desarme, con horario extendido hasta la noche. Instalar sonido, pantallas e instalaciones lleva tiempo y no se puede hacer la misma mañana.</li>
+          <li class="a" style="--i:6"><b>A tener en cuenta.</b> Que el armado y el desarme no caigan en domingo ni en el feriado del 25 de mayo. La fecha final se define en conjunto con la universidad.</li>
+        </ul>
+      </div>
+      <div class="cal a" style="--i:3">
+        <div class="calhead"><b>Mayo 2027</b><span>Semanas 10 y 11 del calendario académico</span></div>
+        <div class="calgrid" id="calgrid"></div>
+        <div class="callegend">
+          <span><i class="lg ev"></i>Evento (tentativo)</span>
+          <span><i class="lg am"></i>Armado y desarme</span>
+          <span><i class="lg rg"></i>Semanas 10 y 11</span>
+          <span><i class="lg fe"></i>Feriado</span>
+        </div>
+      </div>
+    </div>
+    <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
+  </section>
+
+  <!-- 4 · ESPACIOS (campus) -->
+  <section class="slide" id="s7" data-title="Espacios" data-sub="El auditorio es la prioridad" data-sec="4">
+    <p class="kicker a" style="--i:0"><b>04</b> Espacios</p>
+    <h2 class="h1 a" style="--i:1">El auditorio es la prioridad.</h2>
+    <p class="lead a" style="--i:2">Ahí sucede la grilla principal. El resto de los espacios permite las actividades en paralelo.</p>
     <div id="campus" class="a" style="--i:2" aria-hidden="true"><div class="labels"></div><svg class="iso" aria-hidden="true"></svg></div>
     <div class="wrap">
-      <div class="spaces a" style="--i:3" role="tablist">
-        <button class="sp on" data-s="0"><span class="n">01</span><span class="t">Auditorio</span><span class="c">4 actividades</span></button>
-        <button class="sp" data-s="1"><span class="n">02</span><span class="t">Anfiteatro</span><span class="c">2 actividades</span></button>
-        <button class="sp" data-s="2"><span class="n">03</span><span class="t">Aulas · Edificio Arcor</span><span class="c">4 actividades</span></button>
-        <button class="sp" data-s="3"><span class="n">04</span><span class="t">Patio central</span><span class="c">5 actividades</span></button>
-      </div>
-      <div id="acts" class="a" style="--i:4">
-        <div class="agroup on" data-s="0">
-          <p class="lede">Donde todo el festival se junta. Sin nada en paralelo.</p>
-          <div class="act" style="--i:0"><div><b>Conferencias magistrales</b><span>Una a la mañana y otra antes del cierre.</span></div><i>Con sentido</i></div>
-          <div class="act" style="--i:1"><div><b>Debate</b><span>Dos posturas opuestas. El público pregunta y vota.</span></div><i>Con sentido</i></div>
-          <div class="act" style="--i:2"><div><b>ORBYT Podcast</b><span>Entrevista en vivo, descontracturada.</span></div><i>Con sentido</i></div>
-          <div class="act" style="--i:3"><div><b>ORBYT Awards</b><span>Premios con humor, en dos entregas.</span></div><i>Que el momento cuente</i></div>
-        </div>
-        <div class="agroup" data-s="1">
-          <p class="lede">El teatro griego al aire libre, para charlas abiertas y para encontrarse.</p>
-          <div class="act" style="--i:0"><div><b>Charlas temáticas</b><span>45 minutos sobre procesos reales del oficio.</span></div><i>Con sentido</i></div>
-          <div class="act" style="--i:1"><div><b>Networking</b><span>Cuatro momentos con música en vivo o DJ.</span></div><i>En órbita</i></div>
-        </div>
-        <div class="agroup" data-s="2">
-          <p class="lede">Dos o tres aulas del Edificio Arcor para talleres y rondas con cupo.</p>
-          <div class="act" style="--i:0"><div><b>Workshops</b><span>Hora y media. Cada uno se va con algo hecho.</span></div><i>Que el momento cuente</i></div>
-          <div class="act" style="--i:1"><div><b>Rondas íntimas</b><span>~20 personas con un referente, como un café.</span></div><i>En órbita</i></div>
-          <div class="act" style="--i:2"><div><b>Revisión de portfolios</b><span>Estudios y agencias de Córdoba, en vivo.</span></div><i>Con sentido</i></div>
-          <div class="act" style="--i:3"><div><b>Co-diseño en vivo</b><span>Equipos mixtos resuelven un problema real.</span></div><i>En órbita</i></div>
-        </div>
-        <div class="agroup" data-s="3">
-          <p class="lede">El parque entre Experimenta, el Auditorio y el Comedor: se llega, se come, se imprime, se juega.</p>
-          <div class="act" style="--i:0"><div><b>Acreditación</b><span>Gafete, tríptico y pin de color por área.</span></div><i>En órbita</i></div>
-          <div class="act" style="--i:1"><div><b>Impresión en vivo</b><span>Estación de serigrafía para llevarse una pieza.</span></div><i>Que el momento cuente</i></div>
-          <div class="act" style="--i:2"><div><b>Food trucks y vasos intervenidos</b><span>Almuerzo y merienda, con fibrones en mano.</span></div><i>Que el momento cuente</i></div>
-          <div class="act" style="--i:3"><div><b>Mural “¿Para qué diseñamos?”</b><span>Muestra de pósters que crece durante el día.</span></div><i>Que el momento cuente</i></div>
-          <div class="act" style="--i:4"><div><b>Juegos al aire libre</b><span>Ingenio y diseño para romper el hielo.</span></div><i>Que el momento cuente</i></div>
-        </div>
-      </div>
+      <div class="splist a" style="--i:3" role="tablist"></div>
+      <div class="spdet a" style="--i:4" id="spdet"></div>
     </div>
-    <p class="cap note a" style="--i:6">Maqueta esquemática del campus · distribución inicial adaptable</p>
+    <p class="cap note a" style="--i:6">Maqueta esquemática del campus · capacidades a definir en conjunto</p>
     <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
   </section>
 
-  <!-- 08 · UN DÍA EN ÓRBITA: CRONOGRAMA ORBITAL -->
-  <section class="slide" id="s8" data-title="Un día en órbita" data-sub="Cronograma orbital 8:30–18:30">
-    <p class="kicker a" style="--i:0"><b>08</b> Un día en órbita</p>
-    <h2 class="h1 a" style="--i:1">Diez horas que <span class="verde">cuentan</span>.</h2>
-    <p class="lead a" style="--i:2">Charlas, talleres y encuentros que se alternan para que nadie se quede quieto ni solo.</p>
-    <div class="pillars8 a" style="--i:3">
-      <span class="cap">Pilares en esta franja</span>
-      <button class="pl" data-p="0"><i></i><b>Con sentido</b><em>0</em><span class="bar"><span></span></span></button>
-      <button class="pl" data-p="1"><i></i><b>En órbita</b><em>0</em><span class="bar"><span></span></span></button>
-      <button class="pl" data-p="2"><i></i><b>Que el momento cuente</b><em>0</em><span class="bar"><span></span></span></button>
+  <!-- 4 · CÓMO SE ADAPTA, TÉCNICA Y PERMISOS -->
+  <section class="slide" id="tecnica" data-title="Formato y técnica" data-sub="Cómo se adapta a los espacios" data-sec="4">
+    <p class="kicker a" style="--i:0"><b>04</b> Espacios y técnica</p>
+    <h2 class="h1 a" style="--i:1">El formato se adapta a los espacios.</h2>
+    <div class="tgrid">
+      <div class="tblock a" style="--i:2">
+        <span class="cap">Cómo se distribuye el público</span>
+        <p>El auditorio no necesita alojar a todos los asistentes a la vez: mientras ahí sigue la grilla principal, las aulas y el patio ofrecen otras actividades, y cada asistente arma su recorrido. Solo las dos conferencias magistrales y el cierre buscan reunir al público en el auditorio. Si se consigue un sponsor, nos gustaría sumar pantallas fuera del auditorio para seguir lo que pasa adentro.</p>
+      </div>
+      <div class="tblock a" style="--i:3">
+        <span class="cap">Dos escenarios posibles</span>
+        <div class="ttog" role="tablist"><button class="on" data-v="full">Auditorio, aulas y patio</button><button data-v="solo">Solo el auditorio</button></div>
+        <div class="lanes" id="lanes"></div>
+        <p class="tcap" id="tcap"></p>
+      </div>
+      <div class="tblock a" style="--i:4">
+        <span class="cap">Técnica y equipamiento</span>
+        <p>Necesitamos sonido y proyección en el auditorio, y mesas y sillas para talleres y rondas. Nos gustaría saber si podemos contar con el equipo técnico de la universidad (equipos y personal) y con quién coordinarlo. Si no es posible, pedimos autorización para traer un proveedor técnico externo; por ejemplo, BM Producciones (Mariano Benazar), que ya trabajó con la Siglo 21.</p>
+      </div>
+      <div class="tblock a" style="--i:5">
+        <span class="cap">Permisos y alternativa ante lluvia</span>
+        <p>También necesitamos autorización para food trucks, música e impresión en vivo. Si hay otros espacios cubiertos disponibles (por ejemplo, la biblioteca), servirían como alternativa ante lluvia para las actividades del patio.</p>
+        <p class="tnote">La capacidad de cada espacio y la cantidad final de asistentes se definen en conjunto con la universidad.</p>
+      </div>
     </div>
-    <svg id="cronsvg" class="a" style="--i:2" viewBox="0 0 700 760" aria-hidden="true"></svg>
-    <div class="agenda a" style="--i:4">
-      <div class="ftabs" role="tablist"></div>
-      <div class="fname" id="fname"></div>
-      <div class="fsub" id="fsub"></div>
-      <ul id="flist"></ul>
-      <p class="allday">Todo el día: <b>Mural “¿Para qué diseñamos?”</b> · <b>Impresión en vivo</b></p>
-    </div>
-    <p class="cap note a" style="--i:5">Cronograma a consensuar · duración de franjas ilustrativa</p>
     <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
   </section>
 
-  <!-- 09 · QUÉ SE LLEVA CADA ASISTENTE -->
-  <section class="slide" id="s9" data-title="Qué se lleva cada asistente" data-sub="5 cosas concretas">
-    <p class="kicker a" style="--i:0"><b>09</b> Qué se lleva cada asistente</p>
+  <!-- 5 · QUÉ LE PEDIMOS A LA UNIVERSIDAD -->
+  <section class="slide" id="pedido" data-title="Qué pedimos" data-sub="8 pedidos, sin aportes económicos" data-sec="5">
+    <div class="pl-l">
+      <p class="kicker a" style="--i:0"><b>05</b> Qué le pedimos a la universidad</p>
+      <h2 class="h1 a" style="--i:1">Lo que necesitamos de la Siglo 21.</h2>
+      <div class="zero a" style="--i:2">$0<small>de aportes económicos de la universidad.</small></div>
+      <div class="offer a" style="--i:3"><span class="cap">Lo que ofrecemos a cambio</span><p>Un evento gratuito para los asistentes, sin pedir aportes económicos a la universidad, que la posiciona como referente del diseño gráfico en Córdoba.</p><button class="xref" data-go="gana">Ver qué gana la Siglo 21 →</button></div>
+    </div>
+    <div class="pl-r">
+      <ol class="ped"><li class="a" style="--i:4"><i>01</i><div><b>Una fecha</b><span>entre semana, en la segunda quincena de mayo de 2027.</span><button class="xref" data-go="fecha">Ver detalle →</button></div></li><li class="a" style="--i:5"><i>02</i><div><b>Los espacios</b><span>con el auditorio como prioridad y el patio con el anfiteatro como segunda prioridad.</span><button class="xref" data-go="s7">Ver detalle →</button></div></li><li class="a" style="--i:6"><i>03</i><div><b>Los días de armado y desarme</b><span>acceso a los espacios el día anterior y el día posterior al evento.</span><button class="xref" data-go="fecha">Ver detalle →</button></div></li><li class="a" style="--i:7"><i>04</i><div><b>La técnica</b><span>contar con el equipo técnico de la universidad o, si no es posible, la autorización para traer un proveedor externo.</span><button class="xref" data-go="tecnica">Ver detalle →</button></div></li><li class="a" style="--i:8"><i>05</i><div><b>El aval institucional</b><span>para emitir certificados de participación y usar la marca de la universidad en la comunicación.</span></div></li><li class="a" style="--i:9"><i>06</i><div><b>El permiso para el ingreso de food trucks</b><span>al campus durante la jornada.</span></div></li><li class="a" style="--i:10"><i>07</i><div><b>Apoyo en la difusión</b><span>por los canales institucionales hacia estudiantes, egresados y docentes.</span></div></li><li class="a" style="--i:11"><i>08</i><div><b>Coordinación en logística y seguridad</b><span>nos gustaría organizar con ustedes, que conocen el campus, el acceso de asistentes externos, la limpieza y el personal de la jornada.</span></div></li></ol>
+    </div>
+  </section>
+
+  <!-- 5 · PRÓXIMOS PASOS -->
+  <section class="slide" id="pasos" data-title="Próximos pasos" data-sub="Respuesta: 2ª quincena de enero de 2027" data-sec="5">
+    <p class="kicker a" style="--i:0"><b>05</b> Próximos pasos</p>
+    <h2 class="h1 a" style="--i:1">Lo que sigue, si la Siglo 21 dice que sí.</h2>
+    <div class="steps">
+      <div class="st a" style="--i:2"><i>01</i><b>Confirmar la sede y definir la fecha en conjunto.</b><span class="dl">Necesitaríamos una respuesta, como máximo, en la <em>segunda quincena de enero de 2027</em>, para tener tiempo de cerrar speakers, marcas y comunicación.</span></div>
+      <div class="st a" style="--i:3"><i>02</i><b>Reunión de coordinación de espacios y logística.</b></div>
+      <div class="st a" style="--i:4"><i>03</i><b>Con la fecha confirmada, cerrar los acuerdos con marcas y speakers, y lanzar la comunicación.</b></div>
+      <div class="st end a" style="--i:5"><i>★</i><b>Miércoles 19 de mayo de 2027</b><span>Fecha tentativa del festival</span></div>
+    </div>
+    <svg class="stline a" style="--i:2" viewBox="0 0 1720 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 H1720" /></svg>
+    <h3 class="close a" style="--i:7">Venimos a diseñar con intención. <span class="verde">Y a que el momento cuente.</span></h3>
+    <!-- ============ ✏️ CONTACTO: editá solo esta línea ============ -->
+    <p class="contact a" style="--i:8"><span class="cap">Contacto</span> [COMPLETAR CONTACTO]</p>
+    <!-- ============================================================ -->
+    <div class="logo pos4 a" style="--i:9" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></div>
+  </section>
+
+  <!-- NIVEL 2 · DIVISOR -->
+  <section class="slide" id="nivel2" data-title="Nivel 2" data-sub="El detalle para consultar">
+    <p class="kicker a" style="--i:0"><b>Nivel 2</b> El detalle para consultar</p>
+    <h2 class="display n2 a" style="--i:1">Para quien quiera<br><span class="verde">profundizar.</span></h2>
+    <p class="lead a" style="--i:2">Las secciones 1 a 5 son lo esencial para decidir. Desde acá, el detalle de cómo funciona el festival.</p>
+    <nav class="n2idx a" style="--i:3" aria-label="Índice del nivel 2">
+      <button data-go="dia"><i>06</i>Cómo es el día</button>
+      <button data-go="actividades"><i>07</i>Actividades</button>
+      <button data-go="s9"><i>08</i>Qué se lleva cada asistente</button>
+      <button data-go="s6"><i>09</i>Público y convocatoria</button>
+      <button data-go="s8"><i>10</i>Cronograma</button>
+      <button data-go="speakers"><i>11</i>Speakers posibles</button>
+      <button data-go="marcas"><i>12</i>Marcas, aliados y equipo</button>
+    </nav>
+    <button class="xref back a" style="--i:4" data-go="vista">← Volver al índice general</button>
+    <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
+  </section>
+
+  <!-- 6 · CÓMO ES EL DÍA -->
+  <section class="slide" id="dia" data-title="Cómo es el día" data-sub="Dos capas que conviven" data-sec="6">
+    <p class="kicker a" style="--i:0"><b>06</b> Cómo es el día</p>
+    <h2 class="h1 a" style="--i:1">Dos capas que conviven.</h2>
+    <div class="dgrid">
+      <div>
+        <svg id="layersvg" class="a" style="--i:2" viewBox="0 0 900 330" aria-hidden="true"></svg>
+        <div class="dnotes">
+          <div class="dn a" style="--i:4"><span class="cap">Un presentador invitado</span><p>Con experiencia en este tipo de eventos, conduce la jornada: presenta a los speakers, anuncia lo que viene en cada espacio y guía al público entre actividades, para que nadie se pierda.</p></div>
+          <div class="dn a" style="--i:5"><span class="cap">4 momentos de networking</span><p>Con música en vivo o DJ: media mañana, almuerzo, merienda y despedida.</p></div>
+          <div class="dn a" style="--i:6"><span class="cap">Instalaciones todo el día</span><p>Photo spot, muestra de pósters y mural colectivo: disponibles todo el día, no ocupan horario.</p></div>
+        </div>
+      </div>
+      <div class="fmts a" style="--i:3">
+        <span class="cap">Los formatos, en una línea</span>
+        <dl><div><dt>Ronda íntima</dt><dd>Un referente se sienta a charlar con unas 20 personas, sin presentación, de igual a igual, como tomando un café.</dd></div><div><dt>Revisión de portfolios</dt><dd>Dueños de estudios y agencias dan devoluciones en vivo sobre proyectos que se postulan antes del evento.</dd></div><div><dt>Co-diseño en vivo</dt><dd>Equipos mixtos de estudiantes y profesionales resuelven en una hora un problema real del rubro.</dd></div><div><dt>ORBYT Podcast</dt><dd>Una entrevista en vivo sobre el escenario, con formato de podcast.</dd></div><div><dt>ORBYT Awards</dt><dd>Premios simbólicos y con humor que reconocen a quienes se animaron a participar.</dd></div><div><dt>Pines por área</dt><dd>En la acreditación cada asistente recibe un pin de color según su área de interés, que sirve como excusa para empezar a hablar con otros.</dd></div></dl>
+      </div>
+    </div>
+    <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
+  </section>
+
+  <!-- 7 · ACTIVIDADES -->
+  <section class="slide" id="actividades" data-title="Actividades" data-sub="Cada una con su objetivo" data-sec="7">
+    <p class="kicker a" style="--i:0"><b>07</b> Actividades</p>
+    <h2 class="h1 a" style="--i:1">Cada actividad, con su objetivo.</h2>
+    <p class="lead a" style="--i:2">Un público al que impacta y una forma de participar.</p>
+    <div class="actabs a" style="--i:3" role="tablist"></div>
+    <div class="acgrid a" style="--i:4" id="acgrid"></div>
+    <div class="acdet a" style="--i:5" id="acdet"></div>
+    <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
+  </section>
+
+  <!-- 8 · QUÉ SE LLEVA CADA ASISTENTE -->
+  <section class="slide" id="s9" data-title="Qué se lleva cada asistente" data-sub="6 cosas concretas" data-sec="8">
+    <p class="kicker a" style="--i:0"><b>08</b> Qué se lleva cada asistente</p>
     <h2 class="h1 a" style="--i:1">Nadie se va con las manos vacías.</h2>
     <div class="take">
-      <div class="tk hero a" style="--i:3"><span class="n">01</span><div><div class="hrs">8:30<br>18:30</div><p style="margin-top:18px">Un día completo de charlas, talleres y actividades.</p></div></div>
-      <div class="tk a" style="--i:4"><span class="n">02</span><div><h4>Certificado</h4><p>De participación, avalado por la Universidad Siglo 21.</p></div></div>
+      <div class="tk hero a" style="--i:3"><span class="n">01</span><div><div class="hrs">8:30<br>18:30</div><p style="margin-top:18px">Una jornada completa de formación e inspiración.</p></div></div>
+      <div class="tk a" style="--i:4"><span class="n">02</span><div><h4>Certificado de participación</h4><p>Avalado por la Universidad Siglo 21.</p></div></div>
       <div class="tk a" style="--i:5"><span class="n">03</span><div class="ia"><button class="badge" id="badge" type="button" aria-label="Mostrar acceso con clave"><svg viewBox="0 0 150 200">
           <path d="M60 0 L75 34 L90 0" fill="none" stroke="#4AB9AD" stroke-width="2.5"/>
           <g class="card">
@@ -742,72 +1185,140 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
             <text class="hint" x="75" y="178" text-anchor="middle">Tocá el gafete</text>
             <g class="res"><text x="75" y="176" text-anchor="middle">Plantillas · Texturas · Plugins</text></g>
           </g>
-        </svg></button></div><div><h4>Banco de recursos</h4><p>Plantillas, texturas y plugins. La contraseña está en su gafete.</p></div></div>
-      <div class="tk a" style="--i:6"><span class="n">04</span><div><h4>Algo hecho con sus manos</h4><p>Un vaso intervenido, una serigrafía, su póster en la muestra.</p></div></div>
-      <div class="tk a" style="--i:7"><span class="n">05</span><div class="ia"><div class="pinsbox" id="pinsbox"></div></div><div><h4>Contactos nuevos</h4><p>Facilitados por pines de colores según el área de interés.</p></div></div>
+        </svg></button></div><div><h4>Banco de recursos</h4><p>Plantillas, texturas y plugins de diseño, con una contraseña impresa en el gafete de la acreditación.</p></div></div>
+      <div class="tk a" style="--i:6"><span class="n">04</span><div><h4>Algo hecho con sus manos</h4><p>La pieza de serigrafía, el vaso intervenido o lo producido en un workshop.</p></div></div>
+      <div class="tk a" style="--i:7"><span class="n">05</span><div class="ia"><div class="pinsbox" id="pinsbox"></div></div><div><h4>Contactos nuevos</h4><p>Con colegas, estudios y referentes. Los pines por área ayudan a romper el hielo.</p></div></div>
+      <div class="tk a" style="--i:8"><span class="n">06</span><div><h4>La copia impresa del mural colectivo</h4><p>“Después de ORBYT me llevo…”: se fotografía y se imprime para entregarla en la despedida.</p></div></div>
     </div>
     <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
   </section>
 
-  <!-- 10 · CÓMO FUNCIONA SIN PRESUPUESTO -->
-  <section class="slide" id="s10" data-title="Sin presupuesto" data-sub="Cómo se financia y qué pedimos">
-    <div class="l">
-      <p class="kicker a" style="--i:0"><b>10</b> Cómo funciona sin presupuesto</p>
-      <h2 class="h1 a" style="--i:1">No le pedimos fondos a la universidad.</h2>
-      <div class="zero a" style="--i:2">$0<small>de presupuesto de la Siglo 21.</small></div>
-      <svg id="flowsvg" class="a" style="--i:4" viewBox="0 0 780 420" aria-hidden="true"></svg>
-    </div>
-    <div class="r">
-      <p class="kicker a" style="--i:2"><b>El pedido</b> Lo que necesitamos de la Siglo 21</p>
-      <h3 class="a" style="--i:3">Espacios, un aval y una fecha.</h3>
-      <ul class="ask">
-        <li class="a" style="--i:5" data-k="auditorio"><svg viewBox="0 0 26 26"><circle class="o" cx="13" cy="13" r="12"/><path class="ck" d="M7 13.5l4 4 8-9"/></svg><span>Auditorio y anfiteatro<span class="note" contenteditable="true" spellcheck="false"></span></span><span class="rt"><em class="tag">Acordado</em><button class="nb" type="button">+ Nota</button></span></li>
-        <li class="a" style="--i:6" data-k="patio"><svg viewBox="0 0 26 26"><circle class="o" cx="13" cy="13" r="12"/><path class="ck" d="M7 13.5l4 4 8-9"/></svg><span>Patio central<span class="note" contenteditable="true" spellcheck="false"></span></span><span class="rt"><em class="tag">Acordado</em><button class="nb" type="button">+ Nota</button></span></li>
-        <li class="a" style="--i:7" data-k="aulas"><svg viewBox="0 0 26 26"><circle class="o" cx="13" cy="13" r="12"/><path class="ck" d="M7 13.5l4 4 8-9"/></svg><span>Dos o tres aulas<small>Para talleres y rondas</small><span class="note" contenteditable="true" spellcheck="false"></span></span><span class="rt"><em class="tag">Acordado</em><button class="nb" type="button">+ Nota</button></span></li>
-        <li class="a" style="--i:8" data-k="aval"><svg viewBox="0 0 26 26"><circle class="o" cx="13" cy="13" r="12"/><path class="ck" d="M7 13.5l4 4 8-9"/></svg><span>Aval institucional para el certificado<span class="note" contenteditable="true" spellcheck="false"></span></span><span class="rt"><em class="tag">Acordado</em><button class="nb" type="button">+ Nota</button></span></li>
-        <li class="a" style="--i:9" data-k="foodtrucks"><svg viewBox="0 0 26 26"><circle class="o" cx="13" cy="13" r="12"/><path class="ck" d="M7 13.5l4 4 8-9"/></svg><span>Permiso de ingreso de food trucks<span class="note" contenteditable="true" spellcheck="false"></span></span><span class="rt"><em class="tag">Acordado</em><button class="nb" type="button">+ Nota</button></span></li>
-        <li class="a" style="--i:10" data-k="fecha"><svg viewBox="0 0 26 26"><circle class="o" cx="13" cy="13" r="12"/><path class="ck" d="M7 13.5l4 4 8-9"/></svg><span>Una fecha<small>Fecha a definir en conjunto</small><span class="note" contenteditable="true" spellcheck="false"></span></span><span class="rt"><em class="tag">Acordado</em><button class="nb" type="button">+ Nota</button></span></li>
-      </ul>
-      <div class="tools a" style="--i:11"><span>Tocá un ítem para marcarlo como acordado</span><button type="button" id="askreset">Limpiar marcas</button></div>
-    </div>
-  </section>
-
-  <!-- 11 · POR QUÉ NOSOTROS (claro) -->
-  <section class="slide light" id="s11" data-title="Por qué nosotros" data-sub="Egresados de la casa" data-light="1">
-    <p class="kicker a" style="--i:0"><b>11</b> Por qué nosotros</p>
+  <!-- 9 · PÚBLICO -->
+  <section class="slide" id="s6" data-title="Público" data-sub="A quién impacta y por qué" data-sec="9">
     <div class="grid">
       <div>
-        <h2 class="h1 a" style="--i:1">Somos de la casa. Y ya lo hicimos.</h2>
-        <p class="lead a" style="--i:2">Un equipo organizado por áreas, como contenidos y comunicación, para llevarlo a la realidad.</p>
-        <p class="hint11 a" style="--i:7">Tocá cada credencial para ver la evidencia</p>
+        <p class="kicker a" style="--i:0"><b>09</b> Público y convocatoria</p>
+        <h2 class="h1 a" style="--i:1">A quién impacta, y por qué.</h2>
+        <div class="tabs a" style="--i:2" role="tablist"></div>
+        <div id="gain" class="a" style="--i:3"></div>
       </div>
-      <ul class="creds">
-        <li class="a" style="--i:3" data-c="0" tabindex="0" role="button"><span class="k">S21</span><div><b>Egresados de la Siglo 21</b><span>Con un estudio de branding propio.</span></div><span class="plus">+</span></li>
-        <li class="a" style="--i:4" data-c="1" tabindex="0" role="button"><span class="k">FIE</span><div><b>Foro Internacional de Emprendedores</b><span>Lideramos su comunicación y producción para Junior Achievement.</span></div><span class="plus">+</span></li>
-        <li class="a" style="--i:5" data-c="2" tabindex="0" role="button"><span class="k">×2</span><div><b>Dos ediciones de CTRL G</b><span>Nuestro evento de networking para creativos, muy bien recibido por la comunidad.</span></div><span class="plus">+</span></li>
-        <li class="a" style="--i:6" data-c="3" tabindex="0" role="button"><span class="k">TFG</span><div><b>Nació en esta universidad</b><span>ORBYT fue un Trabajo Final de Grado de la Licenciatura en Diseño Gráfico.</span></div><span class="plus">+</span></li>
-      </ul>
+      <div class="a" style="--i:2">
+        <svg id="orbsvg" viewBox="0 0 900 880" aria-hidden="true"></svg>
+      </div>
     </div>
     <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
   </section>
 
-  <!-- 12 · CIERRE -->
-  <section class="slide" id="s12" data-title="Cierre" data-sub="Próximos pasos">
-    <p class="kicker a" style="--i:0"><b>12</b> Próximos pasos</p>
-    <h2 class="display quote">
-      <span class="a" style="--i:1">Venimos a diseñar</span>
-      <span class="a" style="--i:2">con intención.</span>
-      <span class="a verde" style="--i:4">Y a que el</span>
-      <span class="a verde" style="--i:5">momento cuente.</span>
-    </h2>
-    <div class="next">
-      <div class="a" style="--i:7"><span class="n">01</span><b>Definir la fecha</b><em class="ok">En conjunto</em></div>
-      <div class="a" style="--i:8"><span class="n">02</span><b>Reunión de coordinación</b><em class="ok">A coordinar</em></div>
-      <!-- ============ ✏️ CONTACTO: editá solo esta línea ============ -->
-      <div class="a" style="--i:9"><span class="n">03</span><b>Contacto</b><em>[COMPLETAR CONTACTO]</em></div>
-      <!-- ============================================================ -->
+  <!-- 9 · PROYECCIÓN Y CONVOCATORIA -->
+  <section class="slide" id="convocatoria" data-title="Convocatoria" data-sub="Entre 300 y 500 asistentes" data-sec="9">
+    <p class="kicker a" style="--i:0"><b>09</b> Público y convocatoria</p>
+    <div class="cvgrid">
+      <div>
+        <h2 class="h1 a" style="--i:1">Entre <span class="verde">300 y 500</span> asistentes.</h2>
+        <p class="cvt a" style="--i:2">En esta primera edición, con entrada gratuita e inscripción previa, que permite conocer la cantidad real antes del evento y ajustar espacios y materiales.</p>
+        <span class="cap a" style="--i:3;display:block;margin:26px 0 10px">En qué se apoya la proyección</span>
+        <svg id="ctrlgsvg" class="a" style="--i:3" viewBox="0 0 860 300" aria-hidden="true"></svg>
+        <p class="cvn a" style="--i:4"><b>CTRL G</b> es el evento de networking para creativos que organizamos. A la proyección se suman la comunidad de la universidad (estudiantes de Diseño Gráfico, egresados y docentes) y el alcance de speakers, estudios y marcas aliadas.</p>
+      </div>
+      <div>
+        <span class="cap a" style="--i:2;display:block;margin-bottom:12px">Cómo convocamos</span>
+        <ol class="cvlist"><li class="a" style="--i:3"><i>01</i><div><b>Inscripción online gratuita</b><span>desde la web y las redes de ORBYT. Workshops, rondas íntimas y revisión de portfolios tienen inscripción aparte, con cupo.</span></div></li><li class="a" style="--i:4"><i>02</i><div><b>Redes sociales de ORBYT</b><span>con una campaña que anuncia speakers y actividades de a poco.</span></div></li><li class="a" style="--i:5"><i>03</i><div><b>Canales de la universidad</b><span>mails, redes institucionales, cartelería en el campus y difusión entre docentes.</span></div></li><li class="a" style="--i:6"><i>04</i><div><b>Red de egresados de la Siglo 21</b><span>a través del área de egresados.</span></div></li><li class="a" style="--i:7"><i>05</i><div><b>Comunidad propia</b><span>los asistentes y la comunidad de CTRL G.</span></div></li><li class="a" style="--i:8"><i>06</i><div><b>Speakers, estudios y marcas aliadas</b><span>y otras instituciones educativas de diseño de Córdoba, invitadas a difundir entre sus estudiantes.</span></div></li></ol>
+        <div class="tline a" style="--i:9">
+          <span class="cap">Tiempos de la comunicación</span>
+          <div><i></i><p><b>Lanzamiento</b> apenas se confirmen la fecha y el lugar.</p></div>
+          <div><i></i><p><b>Anuncio de speakers y actividades</b> durante los meses previos.</p></div>
+          <div><i></i><p><b>Apertura de la inscripción</b> con anticipación, para conocer la cantidad real de asistentes.</p></div>
+        </div>
+      </div>
     </div>
-    <div class="logo a" style="--i:10" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></div>
+    <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
+  </section>
+
+  <!-- 10 · CRONOGRAMA -->
+  <section class="slide" id="s8" data-title="Cronograma" data-sub="Grilla tentativa de 8:30 a 18:30" data-sec="10">
+    <p class="kicker a" style="--i:0"><b>10</b> Cronograma</p>
+    <h2 class="h1 a" style="--i:1">Diez horas que <span class="verde">cuentan</span>.</h2>
+    <p class="lead a" style="--i:2">Grilla tentativa: se ajusta según los espacios y los speakers que se confirmen.</p>
+    <div class="pillars8 a" style="--i:3">
+      <span class="cap">Tipo de actividad en esta franja</span>
+      <div id="cats"></div>
+    </div>
+    <svg id="cronsvg" class="a" style="--i:2" viewBox="0 0 700 760" aria-hidden="true"></svg>
+    <div class="agenda a" style="--i:4">
+      <div class="ftabs" role="tablist"></div>
+      <div class="fname" id="fname"></div>
+      <div class="fsub" id="fsub"></div>
+      <ul id="flist"></ul>
+      <p class="allday"><b>Todo el día:</b> ORBYT Photo Spot y muestra de pósters (patio central, 8:30 a 18:30) · mural colectivo (hall de acceso, 8:30 a 17:30)</p>
+    </div>
+    <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
+  </section>
+
+  <!-- 11 · SPEAKERS POSIBLES -->
+  <section class="slide" id="speakers" data-title="Speakers posibles" data-sub="Referentes por temática" data-sec="11">
+    <p class="kicker a" style="--i:0"><b>11</b> Speakers posibles</p>
+    <h2 class="h1 a" style="--i:1">Referentes que nos gustaría convocar.</h2>
+    <p class="spnote a" style="--i:2"><b>Todavía no están confirmados</b> y no se van a cubrir todas las temáticas: la grilla final depende de su disponibilidad.</p>
+    <div class="spgrid">
+      <div class="sptabs a" style="--i:3" role="tablist"></div>
+      <div class="sppanel a" style="--i:4" id="sppanel"></div>
+    </div>
+    <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
+  </section>
+
+  <!-- 12 · MARCAS Y ALIADOS -->
+  <section class="slide" id="marcas" data-title="Marcas y aliados" data-sub="Cómo se sostiene el evento" data-sec="12">
+    <p class="kicker a" style="--i:0"><b>12</b> Marcas, aliados y equipo</p>
+    <h2 class="h1 a" style="--i:1">Cómo se sostiene el evento.</h2>
+    <p class="mtext a" style="--i:2">Como la entrada es gratuita, el evento se sostiene con aportes y canjes de marcas y aliados, sin pedirle fondos a la universidad. En esta etapa buscamos la aprobación del evento: <b>los acuerdos con marcas se cierran una vez confirmada la fecha.</b></p>
+    <div class="mgrid"><article class="mc a" style="--i:3"><h4>Red Bull</h4><span class="est ok">Ya trabajó con nosotros como partner de CTRL G</span><span class="cap">Aporte posible</span><p>Bebidas, activación de marca, apoyo en música y networking</p></article><article class="mc a" style="--i:4"><h4>Bezza<small>Billetera virtual de Bancor</small></h4><span class="est mid">Le presentamos la idea y mostró interés</span><span class="cap">Aporte posible</span><p>Aporte económico, beneficios para asistentes, presencia de marca</p></article><article class="mc a" style="--i:5"><h4>Municipalidad de Córdoba</h4><span class="est mid">En contacto</span><span class="cap">Aporte posible</span><p>Aporte económico, declaración de interés, difusión</p></article><article class="mc a" style="--i:6"><h4>Adobe</h4><span class="est todo">A contactar</span><span class="cap">Aporte posible</span><p>Licencias o premios para los ORBYT Awards, presencia en talleres</p></article></div>
+    <div class="mfoot">
+      <div class="a" style="--i:8"><span class="cap">Además</span><p>Tenemos contactos con otras marcas y comercios que ya colaboraron con nuestros eventos.</p></div>
+      <div class="a" style="--i:9"><span class="cap">Otros rubros a sumar</span><p class="chips"><span>Librerías artísticas y papeleras</span><span>Imprentas y gráficas</span><span>Talleres de serigrafía</span><span>Marcas de tecnología</span><span>Bebidas sin alcohol</span></p></div>
+      <div class="a" style="--i:10"><span class="cap">A cambio reciben</span><p>Presencia de marca en la comunicación y en el campus, mención en el escenario, espacios de activación y contacto directo con una comunidad creativa y joven.</p></div>
+    </div>
+    <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
+  </section>
+
+  <!-- 12 · EL MISMO VALOR, CON MÁS O MENOS RECURSOS -->
+  <section class="slide" id="sostiene" data-title="Versión mínima" data-sub="El mismo valor, con más o menos recursos" data-sec="12">
+    <p class="kicker a" style="--i:0"><b>12</b> Marcas, aliados y equipo</p>
+    <div class="sgrid">
+      <div>
+        <h2 class="h1 a" style="--i:1">El mismo valor, con más o menos recursos.</h2>
+        <p class="stext a" style="--i:2">Lo que ORBYT busca aportar es siempre lo mismo: <b>conectar a diseñadores con diseñadores y acercar la disciplina a quienes la estudian y la ejercen.</b> Más aportes no cambian ese objetivo: suman herramientas para cumplirlo mejor. Incluso en su versión mínima, el evento cumple ese objetivo.</p>
+        <div class="stog a" style="--i:3" role="tablist"><button class="on" data-v="min">Lo mínimo para realizarlo</button><button data-v="max">Lo que suma con más aportes</button></div>
+        <ul class="slist a" style="--i:4" id="slist"></ul>
+      </div>
+      <svg id="sossvg" class="a" style="--i:2" viewBox="0 0 820 820" aria-hidden="true"></svg>
+    </div>
+    <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
+  </section>
+
+  <!-- 12 · EQUIPO (claro) -->
+  <section class="slide light" id="s11" data-title="El equipo" data-sub="Somos de la casa, y ya lo hicimos" data-light="1" data-sec="12">
+    <p class="kicker a" style="--i:0"><b>12</b> El equipo</p>
+    <div class="grid">
+      <div>
+        <h2 class="h1 a" style="--i:1">Somos de la casa, y ya lo hicimos.</h2>
+        <div class="tstats">
+          <div class="a" style="--i:2"><b>17</b><span>personas en el equipo</span></div>
+          <div class="a" style="--i:3"><b>4</b><span>áreas: contenidos, comunicación, producción y relaciones públicas</span></div>
+          <div class="a" style="--i:4"><b>8</b><span>egresadas de la Universidad Siglo 21</span></div>
+        </div>
+        <ul class="team a" style="--i:5"><li><b>Thiago Pujol</b><span>Founder, Director General</span></li><li><b>Pedro Saravia</b><span>Founder, Contenidos</span></li><li><b>Santino Varela</b><span>Founder, Director de Comunicación</span></li><li><b>Micaela Krause</b><span>Directora de Contenidos</span></li><li><b>Kiara Mellano</b><span>Directora de Producción</span></li><li><b>Lucas Silva</b><span>Director de Relaciones Públicas</span></li><li class="more"><b>+ 11</b><span>personas en las cuatro áreas</span></li></ul>
+      </div>
+      <div>
+        <ul class="creds">
+          <li class="a" style="--i:3" data-c="0" tabindex="0" role="button"><span class="k">TFG</span><div><b>Nació en esta universidad</b><span>Trabajo Final de Grado de Pedro Saravia en la Licenciatura en Diseño Gráfico.</span></div><span class="plus">+</span></li>
+          <li class="a" style="--i:4" data-c="1" tabindex="0" role="button"><span class="k">×2</span><div><b>Dos ediciones de CTRL G</b><span>Un evento de networking para creativos, con unas 60 y unas 150 personas.</span></div><span class="plus">+</span></li>
+          <li class="a" style="--i:5" data-c="2" tabindex="0" role="button"><span class="k">FIE</span><div><b>Foro Internacional de Emprendedores</b><span>Lideramos su comunicación y producción, para Junior Achievement.</span></div><span class="plus">+</span></li>
+          <li class="a" style="--i:6" data-c="3" tabindex="0" role="button"><span class="k">★</span><div><b>Un estudio de branding propio</b><span>Los fundadores tenemos un estudio de branding.</span></div><span class="plus">+</span></li>
+        </ul>
+        <p class="hint11 a" style="--i:7">Tocá cada credencial para ver el detalle</p>
+      </div>
+    </div>
+    <a class="logo logo-corner" aria-label="ORBYT"><svg><use href="#orbyt-isologo"/></svg></a>
   </section>
 
   <!-- Drawer de credenciales (slide 11) -->
@@ -828,8 +1339,9 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 
 <!-- UI -->
 <nav id="ui" aria-label="Navegación">
+  <button class="g" id="ibtn" aria-label="Volver al índice" style="margin-right:6px">Índice</button>
   <button class="btn" id="prev" aria-label="Anterior"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M9 2L4 7l5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-  <span id="count"><b>01</b> / 12</span>
+  <span id="count"><b>01</b> / 22</span>
   <button class="btn" id="next" aria-label="Siguiente"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M5 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
   <button class="g" id="gbtn" aria-label="Vista general">G · Vista general</button>
 </nav>
@@ -949,18 +1461,28 @@ addEventListener('resize', resizeBg); resizeBg();
 
 // estados por slide: x,y (fracción del viewport desde el centro), escala, rotación extra (°), opacidad
 const HS = [
-  {x:0,    y:0.02, s:1.00, r:0,   o:1},    // 01 portada
-  {x:0.80, y:1.05, s:0.80, r:8,   o:.6},   // 02
-  {x:0.20, y:1.15, s:1.10, r:-6,  o:.6},   // 03
-  {x:0.25, y:-0.08,s:0.48, r:4,   o:.4},   // 04
-  {x:0.78, y:0.15, s:0.85, r:-8,  o:.9},   // 05
-  {x:0.42, y:0.05, s:0.86, r:6,   o:.4},   // 06
-  {x:-0.80,y:1.15, s:1.10, r:-4,  o:.35},  // 07
-  {x:-0.10,y:1.30, s:1.15, r:2,   o:.35},  // 08
-  {x:-0.30,y:-0.62,s:1.00, r:8,   o:.45},  // 09
-  {x:-0.62,y:1.22, s:0.90, r:-6,  o:.5},   // 10
-  {x:0.40, y:0.40, s:1.00, r:0,   o:0},    // 11 (claro)
-  {x:0.78, y:-0.55,s:0.80, r:-4,  o:.95}   // 12
+  {x:0.20, y:1.45, s:1.10, r:0,   o:.5},   // vistazo
+  {x:0.80, y:1.05, s:0.80, r:8,   o:.6},   // problema
+  {x:0.20, y:1.15, s:1.10, r:-6,  o:.6},   // manifiesto
+  {x:0.25, y:-0.08,s:0.48, r:4,   o:.4},   // concepto
+  {x:-0.70,y:1.20, s:0.90, r:-4,  o:.4},   // origen y objetivos
+  {x:0.80, y:1.25, s:1.00, r:6,   o:.4},   // qué gana
+  {x:0.90, y:1.15, s:0.80, r:-6,  o:.45},  // fecha
+  {x:-0.80,y:1.15, s:1.10, r:-4,  o:.35},  // espacios
+  {x:0.85, y:1.25, s:0.90, r:4,   o:.4},   // técnica
+  {x:-0.62,y:1.22, s:0.90, r:-6,  o:.5},   // pedido
+  {x:0.95, y:1.25, s:0.85, r:-4,  o:.6},   // próximos pasos
+  {x:1.00, y:0.10, s:0.90, r:0,   o:.9},   // nivel 2
+  {x:-0.80,y:1.20, s:1.00, r:6,   o:.35},  // cómo es el día
+  {x:0.85, y:-0.85,s:0.90, r:-4,  o:.35},  // actividades
+  {x:0.90, y:-1.05,s:1.00, r:8,   o:.4},   // qué se lleva
+  {x:0.42, y:0.05, s:0.86, r:6,   o:.4},   // público
+  {x:-0.75,y:1.25, s:1.00, r:-6,  o:.35},  // convocatoria
+  {x:-0.10,y:1.30, s:1.15, r:2,   o:.35},  // cronograma
+  {x:0.80, y:1.20, s:1.00, r:4,   o:.4},   // speakers
+  {x:0.85, y:-0.85,s:0.90, r:-6,  o:.4},   // marcas
+  {x:0.48, y:0.04, s:0.50, r:0,   o:.3},   // versión mínima
+  {x:0.40, y:0.40, s:1.00, r:0,   o:0}     // equipo (claro)
 ];
 const halo = {
   a:{...HS[0]}, from:{...HS[0]}, to_:{...HS[0]}, t0:0, dur:1400,
@@ -1083,28 +1605,18 @@ const hooks = {};
 /* ---- PIEZA 3 · perfiles en órbita alrededor de la Siglo 21 (slide 06) ---- */
 (() => {
   const data = [
-    {who:'Universidad Siglo 21', short:'Siglo 21',
-      get:'Posicionarse como el lugar donde pasa el diseño en Córdoba, visibilidad frente a futuros estudiantes y vínculo con estudios y agencias de la ciudad.',
-      how:'Evento en el campus, marca de la universidad en toda la comunicación y certificado avalado por la institución.'},
-    {who:'Estudiantes de la Siglo 21', short:'Estudiantes',
-      get:'Contacto directo con referentes y con quienes contratan, devoluciones sobre su portfolio y experiencia práctica en talleres.',
-      how:'Revisión de portfolios, rondas íntimas con cupo y workshops con inscripción.'},
-    {who:'Diseñadores profesionales', short:'Profesionales',
-      get:'Actualización, comunidad y un espacio para salir del aislamiento del trabajo freelance.',
-      how:'Charlas de nivel, debates, dinámicas grupales y cuatro momentos de networking.'},
-    {who:'Speakers y estudios invitados', short:'Speakers y estudios',
-      get:'Visibilidad frente a la comunidad y acceso a talento joven.',
-      how:'Lugar destacado en la grilla y en la comunicación del evento.'},
-    {who:'Sponsors', short:'Sponsors',
-      get:'Llegada directa a un público creativo y joven, difícil de alcanzar por otros medios.',
-      how:'Presencia de marca en piezas, espacios y entregables, a cambio de canjes o aportes.'}
+    {who:'Estudiantes de Diseño Gráfico de la Siglo 21', short:'Estudiantes de la Siglo 21', why:'Acceden a referentes, devoluciones profesionales y contactos con estudios sin salir de su universidad.'},
+    {who:'Egresados de la Siglo 21', short:'Egresados', why:'Vuelven al campus, se reencuentran con su comunidad y pueden participar como asistentes, speakers o revisores de portfolios.'},
+    {who:'Estudiantes de otras universidades e institutos de Córdoba', short:'Otras instituciones', why:'Tienen un evento de referencia sin viajar, y conocen la Siglo 21 desde adentro.'},
+    {who:'Diseñadores profesionales, freelancers, estudios y agencias', short:'Profesionales y estudios', why:'Se actualizan, se conectan con colegas y conocen a la próxima generación de diseñadores.'},
+    {who:'Docentes y referentes', short:'Docentes y referentes', why:'Comparten su experiencia y fortalecen la comunidad de la disciplina en la ciudad.'}
   ];
   const tabs = document.querySelector('#s6 .tabs'), gain = document.getElementById('gain');
   data.forEach((d,k)=>{
     const t = document.createElement('button'); t.className='tab'; t.textContent=d.short; t.dataset.k=k; t.setAttribute('role','tab');
     t.onclick = () => sel(k); tabs.appendChild(t);
     const p = document.createElement('div'); p.className='gpanel'; p.dataset.k=k;
-    p.innerHTML = `<div class="who">${d.who}</div><dl><dt>Qué se lleva</dt><dd>${d.get}</dd><dt>Cómo lo garantizamos</dt><dd>${d.how}</dd></dl>`;
+    p.innerHTML = `<div class="who">${d.who}</div><p>${d.why}</p>`;
     gain.appendChild(p);
   });
   const svg = document.getElementById('orbsvg'), NS='http://www.w3.org/2000/svg';
@@ -1119,7 +1631,7 @@ const hooks = {};
   svg.appendChild(link);
   // núcleo
   const core = document.createElementNS(NS,'g'); core.setAttribute('class','core'); core.setAttribute('transform',`translate(${CX} ${CY})`);
-  core.innerHTML = `<circle r="78" fill="${C.platino}"/><text text-anchor="middle" y="-4" font-size="26">Siglo</text><text text-anchor="middle" y="26" font-size="26">21</text>`;
+  core.innerHTML = `<circle r="86" fill="${C.platino}"/><text text-anchor="middle" y="4" font-size="30" class="big">300–500</text><text text-anchor="middle" y="32" font-size="15" style="font-weight:400">asistentes</text>`;
   svg.appendChild(core);
   const nodes = data.map((d,k)=>{
     const g = document.createElementNS(NS,'g'); g.setAttribute('class','node'); g.dataset.k=k;
@@ -1166,31 +1678,48 @@ const hooks = {};
 /* ---- PIEZA 5 · maqueta 3D del campus con espacios y actividades (slide 07) ---- */
 (() => {
   const box = document.getElementById('campus'), lab = box.querySelector('.labels');
-  const btns = [...document.querySelectorAll('#s7 .sp')], groups = [...document.querySelectorAll('#s7 .agroup')];
   const CW = 1120, CH = 920;
   // Campus Siglo 21 (De los Latinos 8555): disposición según fotos aéreas de referencia
   // x: oeste→este · z: norte→sur (unidades de la maqueta)
   const SP = [
     {name:'Auditorio',              at:[12,13,-27],  focus:[5,0,-27],   ring:12},
     {name:'Anfiteatro',             at:[-40,5,-29],  focus:[-40,0,-28], ring:11},
-    {name:'Aulas · Edificio Arcor', at:[-25,13,11], focus:[-19,0,7.5], ring:14},
+    {name:'Edificio Arcor',         at:[-25,13,11], focus:[-19,0,7.5], ring:14, ctx:true},
     {name:'Patio central',          at:[-4,2,-16],   focus:[5,0,-11],   ring:13}
   ];
-  const CTXL = [ {name:'Experimenta', at:[7.5,31,-3], dx:-70}, {name:'Comedor', at:[-16,8,-24]}, {name:'EDN', at:[-43,10,-6]} ];
+  const CTXL = [ {name:'Experimenta', at:[7.5,31,-3], dx:-70}, {name:'Comedor', at:[-16,8,-24]} ];
   const WALK = [ {x0:-34,x1:34,z:-1.5}, {x0:-40,x1:34,z:16} ];
-  let cur = 0, auto = true, autoT = null, api = null, run = false, loading = null;
-  const labels = SP.map((s,i)=>{ const d=document.createElement('div'); d.className='clabel'; d.innerHTML=`<span>${s.name}</span>`; d.onclick=()=>select(i,true); lab.appendChild(d); return d; });
+  let cur = 0, auto = true, autoT = null, api = null, run = false, loading = null, curSp = 0;
+  const labels = SP.map((s,i)=>{ const d=document.createElement('div'); d.className = s.ctx ? 'clabel ctx' : 'clabel'; d.innerHTML=`<span>${s.name}</span>`; if(!s.ctx) d.onclick=()=>pickM(i); lab.appendChild(d); return d; });
   const ctxLabels = CTXL.map(s=>{ const d=document.createElement('div'); d.className='clabel ctx'; d.innerHTML=`<span>${s.name}</span>`; lab.appendChild(d); return d; });
+  // espacios del documento (sección 4) · m = índice en la maqueta (-1: ubicación a coordinar)
+  const SPACES = [
+    {n:'Auditorio', u:'Conferencias, charlas, podcast, debate, revisión de portfolios, Preguntas en órbita y cierre.', h:'8:30 – 18:30', m:0, p:'Prioridad'},
+    {n:'Anfiteatro', u:'Almuerzo, primera entrega de ORBYT Awards, música en vivo y despedida.', h:'12:30 – 18:30', m:1},
+    {n:'Patio central', u:'Food trucks, networking, muestra de pósters, photo spot e impresión en vivo.', h:'8:30 – 18:30', m:3},
+    {n:'Hall de acceso', u:'Acreditación y mural colectivo.', h:'8:30 – 18:30', m:-1},
+    {n:'Aula A', u:'Workshops.', h:'11:00 – 15:30', m:-1},
+    {n:'Aula B', u:'Rondas íntimas y co-diseño en vivo.', h:'11:00 – 15:45', m:-1},
+    {n:'Aula C', u:'Tercer workshop o ronda en paralelo, o espacio de respaldo si un cupo se llena.', h:'11:00 – 16:30', m:-1},
+    {n:'Sala para speakers', u:'Recepción de invitados, espera y prueba de presentaciones.', h:'8:30 – 18:30', m:-1},
+    {n:'Sala de staff y depósito', u:'Guardado de materiales, merch y equipos; base del equipo organizador.', h:'7:30 – 19:30', m:-1}
+  ];
+  const splist = document.querySelector('#s7 .splist'), spdet = document.getElementById('spdet');
+  const btns = SPACES.map((s,k)=>{ const b=document.createElement('button'); b.className='spi'; b.innerHTML=`<b>${s.n}${s.p?`<em>${s.p}</em>`:''}</b><span>${s.h}</span>`; b.onclick=()=>pick(k,true); b.onmouseenter=()=>pick(k,true); splist.appendChild(b); return b; });
+  function pick(k, user){
+    curSp = k; const s = SPACES[k];
+    btns.forEach((b,j)=>b.classList.toggle('on',j===k));
+    spdet.innerHTML = `<span class="cap">${s.n} · ${s.h}</span><p>${s.u}</p>${s.m<0?'<p class="loc">Ubicación a coordinar con la universidad</p>':''}`;
+    select(s.m, user);
+  }
+  function pickM(i){ const k = SPACES.findIndex(s=>s.m===i); if(k>=0) pick(k,true); }
   function select(i, user){
     cur = i;
-    btns.forEach((b,k)=>b.classList.toggle('on',k===i));
-    groups.forEach((g,k)=>g.classList.toggle('on',k===i));
-    labels.forEach((l,k)=>{ l.classList.toggle('on',k===i); l.classList.toggle('dim',k!==i); });
+    labels.forEach((l,k)=>{ if(SP[k].ctx) return; l.classList.toggle('on',k===i); l.classList.toggle('dim',i>=0 && k!==i); });
     api?.select(i);
     isoSelect(i);
     if(user){ auto=false; clearInterval(autoT); }
   }
-  btns.forEach(b=>b.onclick=()=>select(+b.dataset.s,true));
 
   // ===== planta isométrica en SVG puro: se ve siempre primero y queda si no hay conexión/WebGL =====
   const iso = box.querySelector('svg.iso'), NSI = 'http://www.w3.org/2000/svg';
@@ -1214,7 +1743,7 @@ const hooks = {};
       poly([[x0,y1,z0],[x1,y1,z0],[x1,y1,z1],[x0,y1,z1]], ctx?'ctx-top':'f-top', p);
     };
     const ground = (cx,cz,rx,rz,cls,p,n=48) => poly(Array.from({length:n},(_,i)=>{const a=i/n*Math.PI*2; return [cx+Math.cos(a)*rx,0,cz+Math.sin(a)*rz];}), cls, p);
-    const grp = i => { const g = mk('g',{class:'isp','data-s':i}); g.addEventListener('click',()=>select(i,true)); isoG[i]=g; return g; };
+    const grp = i => { const g = mk('g',{class:'isp','data-s':i}); if(!SP[i].ctx) g.addEventListener('click',()=>pickM(i)); else g.style.pointerEvents='none'; isoG[i]=g; return g; };
 
     // ---- Campus Siglo 21 · disposición según fotos aéreas (x: oeste→este · z: norte→sur) ----
     // base, calle y senderos
@@ -1293,8 +1822,9 @@ const hooks = {};
     // etiquetas
     SP.forEach((s,i)=>{
       const [x,y] = pr(...s.at);
+      if(s.ctx){ const t = mk('text',{x:x.toFixed(1), y:(y-10).toFixed(1), 'text-anchor':'middle', class:'ictx'}); t.textContent = s.name; return; }
       const g = mk('g',{class:'ilabel', transform:`translate(${x.toFixed(1)} ${(y-8).toFixed(1)})`});
-      g.addEventListener('click',()=>select(i,true));
+      g.addEventListener('click',()=>pickM(i));
       const w = s.name.length*9.2 + 28;
       mk('line',{x1:0,y1:0,x2:0,y2:-30},g);
       mk('rect',{x:-w/2,y:-64,width:w,height:34,rx:17},g);
@@ -1315,7 +1845,8 @@ const hooks = {};
   })();
   function isoSelect(i){
     isoG.forEach((g,k)=>g.classList.toggle('on',k===i));
-    isoL.forEach((g,k)=>g.classList.toggle('on',k===i));
+    isoL.forEach((g,k)=>g && g.classList.toggle('on',k===i));
+    if(i<0){ isoPulse.forEach(e=>{ e.setAttribute('rx',0); e.setAttribute('ry',0); }); return; }
     const s = SP[i], [cx,cy] = pr(s.focus[0],0,s.focus[2]);
     isoPulse.forEach(e=>{ e.setAttribute('cx',cx.toFixed(1)); e.setAttribute('cy',cy.toFixed(1)); e.setAttribute('rx',(s.ring*K).toFixed(1)); e.setAttribute('ry',(s.ring*K*0.55).toFixed(1)); });
   }
@@ -1446,11 +1977,13 @@ const hooks = {};
     function paint(i){
       mats.forEach((m,k)=>{ m.color.copy(k===i ? cAcc : cB[k]); if(k===3){ m.opacity = k===i ? .62 : .45; } });
       accent.forEach((arr,k)=>arr.forEach(m=>m.material.color.copy(k===i && k!==3 ? cAcc : cPlat)));
+      ring.visible = ring2.visible = i>=0;
+      if(i<0) return;
       const f = SP[i].focus; ring.position.x = ring2.position.x = f[0]; ring.position.z = ring2.position.z = f[2];
       ring.userData.r = ring2.userData.r = SP[i].ring;
     }
-    api = { select(i){ paint(i); Tt.set(...SP[i].focus); Tt.z += 4; Rt = 165; } };
-    paint(cur); Tt.set(...SP[cur].focus); Tt.z += 4; Rt = 165;
+    api = { select(i){ paint(i); if(i<0){ Tt.set(-8,0,-7); Rt = 200; return; } Tt.set(...SP[i].focus); Tt.z += 4; Rt = 165; } };
+    api.select(cur);
 
     const tmp = new THREE.Vector3();
     let lt = performance.now();
@@ -1482,12 +2015,12 @@ const hooks = {};
 
   hooks.s7 = {
     enter(){
-      select(cur);
+      pick(curSp);
       run = true;
       isoRun = true; isoT = performance.now(); requestAnimationFrame(isoLoop);
       (loading ||= init()).then(()=>{ if(run){ api.start(); requestAnimationFrame(()=>box.classList.add('three-on')); } }).catch(()=>{ box.classList.remove('three-on'); });
       clearInterval(autoT);
-      if(auto) autoT = setInterval(()=>select((cur+1)%SP.length), 6500);
+      if(auto) autoT = setInterval(()=>pick((curSp+1)%SPACES.length), 6500);
     },
     leave(){ run = false; isoRun = false; clearInterval(autoT); }
   };
@@ -1502,8 +2035,8 @@ const hooks = {};
   const tg = document.querySelector('#s2 .mtoggle'), knob = tg.querySelector('.knob'), tbtns = [...tg.querySelectorAll('button')];
   const P = {cba:[198.4,265.3], ba:[310.7,343.3], mdq:[326.8,426.7]};
   const TXT = {
-    hoy:   'Hoy, para crecer hay que irse.<small>Para escuchar referentes, mostrar el trabajo o hacer contactos, el talento cordobés viaja a Buenos Aires o Mar del Plata.</small>',
-    orbyt: 'Con ORBYT, el crecimiento pasa acá.<small>Córdoba se vuelve un nodo propio: el talento se encuentra, se queda y gravita alrededor de su ciudad.</small>'
+    hoy:   'Hoy, los eventos de referencia están lejos.<small>Están en Buenos Aires o en Mar del Plata (como Trimarchi). Viajar implica un costo que muchos estudiantes y profesionales no pueden afrontar.</small>',
+    orbyt: 'Con ORBYT, el encuentro pasa en Córdoba.<small>Referentes nacionales y locales llegan a la comunidad cordobesa, sin que haga falta viajar a otra ciudad.</small>'
   };
   const el = (t, a={}, p) => { const e = document.createElementNS(NS, t); for(const k in a) e.setAttribute(k, a[k]); if(p) p.appendChild(e); return e; };
 
@@ -1582,85 +2115,92 @@ const hooks = {};
   setMode('hoy');
 })();
 
-/* ---- PIEZA 4 · cronograma orbital por franjas (slide 08) ---- */
+/* ---- PIEZA 4 · cronograma orbital por franjas (grilla tentativa del documento) ---- */
 (() => {
-  const PIL = [ {n:'Con sentido', c:C.verde}, {n:'En órbita', c:C.cian}, {n:'Que el momento cuente', c:C.platino} ];
-  // p = pilar (0 Con sentido · 1 En órbita · 2 Que el momento cuente)
+  // tipo de actividad: 0 Aprender · 1 Conversar · 2 Conectar · 3 Participar · 4 General
+  const CAT = [ {n:'Aprender', c:C.verde}, {n:'Conversar', c:C.cian}, {n:'Conectar', c:C.platino}, {n:'Participar', c:C.bruma, s:C.cian}, {n:'General', c:'rgba(227,227,227,.35)'} ];
   const F = [
-    {n:'Mañana',   s:'Desde las 8:30 · apertura y primeras charlas', a:[
-      {t:'Acreditación', d:'Gafete, tríptico y pin de color', p:1},
-      {t:'Conferencia magistral', d:'Todo el festival en el auditorio', p:0},
-      {t:'Networking de media mañana', d:'Música en vivo o DJ', p:1},
-      {t:'Charlas temáticas', d:'45 minutos, en paralelo', p:0},
-      {t:'Revisión de portfolios', d:'Devoluciones honestas en vivo', p:0},
-      {t:'Rondas íntimas', d:'~20 personas con un referente', p:1},
-      {t:'Workshops', d:'Con cupo e inscripción previa', p:2}
+    {n:'Mañana', a:'8:30', b:'12:30', s:'Acreditación, apertura y primera conferencia', r:[
+      ['08:30','09:15','Acreditación','Hall de acceso',4],
+      ['09:15','09:30','Apertura del evento','Auditorio',4],
+      ['09:30','10:30','Conferencia magistral 1','Auditorio',0],
+      ['10:30','11:00','Networking 1: break con música','Patio central',2],
+      ['11:00','11:45','Charla: branding e identidad visual','Auditorio',0],
+      ['11:00','11:45','Ronda íntima 1 (por ejemplo, señalética)','Aula B',1],
+      ['11:00','12:30','Workshop 1 (por ejemplo, tipografía o motion graphics)','Aula A',0],
+      ['11:00','17:00','Impresión en vivo (serigrafía)','Patio central',3],
+      ['11:45','12:30','ORBYT Podcast: diseño en la música','Auditorio',1],
+      ['11:45','12:30','Ronda íntima 2 (por ejemplo, relación diseñador-cliente)','Aula B',1]
     ]},
-    {n:'Mediodía', s:'Almuerzo y primera entrega de premios', a:[
-      {t:'Almuerzo en food trucks', d:'Segundo momento de networking', p:1},
-      {t:'Vasos intervenidos', d:'Fibrones en mano mientras se come', p:2},
-      {t:'ORBYT Awards · 1ª entrega', d:'Después del almuerzo', p:2}
+    {n:'Mediodía', a:'12:30', b:'14:00', s:'Almuerzo y primera entrega de premios', r:[
+      ['12:30','14:00','Almuerzo + Networking 2, con food trucks y vasos intervenidos','Anfiteatro y patio central',2],
+      ['13:30','14:00','ORBYT Awards: primera entrega','Anfiteatro',3]
     ]},
-    {n:'Tarde',    s:'Debate, co-diseño y juegos', a:[
-      {t:'Debate', d:'Dos posturas, el público vota', p:0},
-      {t:'ORBYT Podcast', d:'Entrevista en vivo', p:0},
-      {t:'Co-diseño en vivo', d:'Equipos mixtos, por turnos', p:1},
-      {t:'Juegos al aire libre', d:'Ingenio y diseño en el patio', p:2},
-      {t:'Merienda', d:'Tercer momento de networking', p:1}
+    {n:'Tarde', a:'14:00', b:'17:00', s:'Portfolios, co-diseño, debate y merienda', r:[
+      ['14:00','15:00','Revisión de portfolios y proyectos','Auditorio',0],
+      ['14:00','15:00','Co-diseño en vivo','Aula B',2],
+      ['14:00','15:30','Workshop 2 (por ejemplo, packaging o ilustración)','Aula A',0],
+      ['15:00','15:45','Debate: ¿hace falta marca personal para conseguir trabajo?','Auditorio',1],
+      ['15:00','15:45','Ronda íntima 3 (por ejemplo, diseño interdisciplinario)','Aula B',1],
+      ['15:45','16:30','Charla: IA en el diseño gráfico','Auditorio',0],
+      ['16:30','17:00','Networking 3: merienda con música','Patio central',2],
+      ['16:30','17:00','Preguntas en órbita','Auditorio',1]
     ]},
-    {n:'Cierre',   s:'Hasta las 18:30 · conferencia y despedida', a:[
-      {t:'Conferencia magistral', d:'Antes del cierre', p:0},
-      {t:'Presentación del co-diseño', d:'Los equipos muestran resultados', p:1},
-      {t:'ORBYT Awards · 2ª entrega', d:'Premios con humor', p:2},
-      {t:'Despedida', d:'Cuarto momento de networking', p:1}
+    {n:'Cierre', a:'17:00', b:'18:30', s:'Conferencia de cierre, premios y despedida', r:[
+      ['17:00','18:00','Conferencia magistral 2','Auditorio',0],
+      ['18:00','18:15','Cierre, resultados del co-diseño y ORBYT Awards finales','Auditorio',3],
+      ['18:15','18:30','Networking 4: despedida con música y entrega de la copia del mural','Anfiteatro',2]
     ]}
   ];
+  const hm = s => { const [h,m]=s.split(':').map(Number); return h*60+m; };
+  const T0 = hm('8:30'), T1 = hm('18:30');
   const svg = document.getElementById('cronsvg'), NS='http://www.w3.org/2000/svg';
-  const el = (t, a={}, p) => { const e = document.createElementNS(NS, t); for(const k in a) e.setAttribute(k, a[k]); if(p) p.appendChild(e); return e; };
+  const el = (t, a={}, p=svg) => { const e = document.createElementNS(NS, t); for(const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
   const CX=350, CY=380, R=245, RI=190;
+  const ang = m => -Math.PI/2 + (m - T0)/(T1 - T0)*Math.PI*2;
   const pt = (a, r) => [CX + Math.cos(a)*r, CY + Math.sin(a)*r];
   const arc = (a0, a1, r) => { const [x0,y0]=pt(a0,r), [x1,y1]=pt(a1,r); return `M${x0.toFixed(1)} ${y0.toFixed(1)} A${r} ${r} 0 ${a1-a0>Math.PI?1:0} 1 ${x1.toFixed(1)} ${y1.toFixed(1)}`; };
-  el('ellipse', {class:'track', cx:CX, cy:CY, rx:RI, ry:90, transform:`rotate(-23.5 ${CX} ${CY})`}, svg);
-  el('circle', {class:'track', cx:CX, cy:CY, r:R+48}, svg);
-  const segs = [], lbls = [];
-  const gap = 2.6*Math.PI/180, q = Math.PI/2;
+  el('ellipse', {class:'track', cx:CX, cy:CY, rx:RI, ry:90, transform:`rotate(-23.5 ${CX} ${CY})`});
+  el('circle', {class:'track', cx:CX, cy:CY, r:R+48});
+  const gap = 1.4*Math.PI/180, segs = [], lbls = [];
   F.forEach((f,i) => {
-    const a0 = -Math.PI/2 + i*q + gap, a1 = -Math.PI/2 + (i+1)*q - gap;
-    const s = el('path', {d: arc(a0,a1,R), class:'seg'}, svg);
+    const a0 = ang(hm(f.a)) + gap, a1 = ang(hm(f.b)) - gap;
+    const s = el('path', {d: arc(a0,a1,R), class:'seg'});
     s.addEventListener('mouseenter', () => setF(i)); s.addEventListener('click', () => setF(i));
     segs.push(s);
-    const am = (a0+a1)/2, [lx,ly] = pt(am, R+80);
-    const t = el('text', {x:lx.toFixed(1), y:(ly+7).toFixed(1), 'text-anchor': Math.cos(am)>0.2? 'start' : Math.cos(am)<-0.2? 'end' : 'middle', class:'seglbl'}, svg);
+    const am = (a0+a1)/2, [lx,ly] = pt(am, R+70);
+    const t = el('text', {x:lx.toFixed(1), y:(ly+7).toFixed(1), 'text-anchor': Math.cos(am)>0.2? 'start' : Math.cos(am)<-0.2? 'end' : 'middle', class:'seglbl'});
     t.textContent = f.n; t.addEventListener('mouseenter', () => setF(i)); t.addEventListener('click', () => setF(i));
     lbls.push(t);
+    if(i>0){ const ab = ang(hm(f.a)), [hx,hy] = pt(ab, R+40); const ht = el('text', {x:hx.toFixed(1), y:(hy+5).toFixed(1), 'text-anchor': Math.cos(ab)>0.2?'start':Math.cos(ab)<-0.2?'end':'middle', class:'hr', style:'font-size:15px;fill:rgba(227,227,227,.7)'}); ht.textContent = f.a; }
   });
-  // marcas de inicio y fin (el día como una órbita completa)
-  el('line', {x1:CX, y1:CY-R-34, x2:CX, y2:CY-R+34, stroke:C.verde, 'stroke-width':2}, svg);
-  const h0 = el('text', {x:CX+12, y:CY-R-46, class:'hr'}, svg); h0.textContent = '8:30';
-  const h1 = el('text', {x:CX-12, y:CY-R-46, class:'hr', 'text-anchor':'end'}, svg); h1.textContent = '18:30';
-  const sun = el('circle', {r:7, fill:C.verde}, svg);
-  const bodyG = el('g', {class:'body'}, svg);
-  const cn = el('text', {x:CX, y:CY+6, 'text-anchor':'middle', class:'ctr-n'}, svg);
-  const cs = el('text', {x:CX, y:CY+38, 'text-anchor':'middle', class:'ctr-s'}, svg);
+  el('line', {x1:CX, y1:CY-R-34, x2:CX, y2:CY-R+34, stroke:C.verde, 'stroke-width':2});
+  const h0 = el('text', {x:CX+12, y:CY-R-46, class:'hr'}); h0.textContent = '8:30';
+  const h1 = el('text', {x:CX-12, y:CY-R-46, class:'hr', 'text-anchor':'end'}); h1.textContent = '18:30';
+  const sun = el('circle', {r:7, fill:C.verde});
+  const bodyG = el('g', {class:'body'});
+  const cn = el('text', {x:CX, y:CY-2, 'text-anchor':'middle', class:'ctr-n'});
+  const cs = el('text', {x:CX, y:CY+30, 'text-anchor':'middle', class:'ctr-s'});
+  const ch = el('text', {x:CX, y:CY+54, 'text-anchor':'middle', class:'ctr-s'});
 
   const tabs = document.querySelector('#s8 .ftabs');
   const ftabs = F.map((f,i) => { const b = document.createElement('button'); b.className='ft'; b.textContent=f.n; b.onclick=()=>setF(i); b.onmouseenter=()=>setF(i); tabs.appendChild(b); return b; });
   const fname = document.getElementById('fname'), fsub = document.getElementById('fsub'), flist = document.getElementById('flist');
-  const pls = [...document.querySelectorAll('#s8 .pl')];
+  const cats = document.getElementById('cats');
+  const pls = CAT.map((c,k) => { const b = document.createElement('button'); b.className='pl'; b.dataset.p=k; b.innerHTML = `<i style="background:${c.c};${c.s?`box-shadow:inset 0 0 0 2px ${c.s}`:''}"></i><b>${c.n}</b><em style="color:${k===3?C.cian:c.c}">0</em><span class="bar"><span style="background:${k===3?C.cian:c.c}"></span></span>`; cats.appendChild(b); return b; });
   let cur = -1, hp = -1, dots = [], run = false, rot = 0, lt = 0;
-
   function setF(i){
     if(i===cur) return; cur = i;
     const f = F[i];
     segs.forEach((s,k)=>s.classList.toggle('on',k===i)); lbls.forEach((s,k)=>s.classList.toggle('on',k===i)); ftabs.forEach((s,k)=>s.classList.toggle('on',k===i));
-    fname.textContent = f.n; fsub.textContent = f.s;
-    flist.innerHTML = f.a.map((a,k)=>`<li data-p="${a.p}" style="--i:${k}"><i style="background:${PIL[a.p].c}"></i><div><b>${a.t}</b><small>${a.d}</small></div><em style="color:${PIL[a.p].c}">${PIL[a.p].n}</em></li>`).join('');
-    cn.textContent = f.n; cs.textContent = `${f.a.length} actividades`;
-    const counts = [0,0,0]; f.a.forEach(a=>counts[a.p]++);
+    fname.textContent = `${f.n} · ${f.a} a ${f.b}`; fsub.textContent = f.s;
+    flist.innerHTML = f.r.map((r,k)=>`<li data-p="${r[4]}" style="--i:${k}"><i style="background:${CAT[r[4]].c};${CAT[r[4]].s?`box-shadow:inset 0 0 0 2px ${CAT[r[4]].s}`:''}"></i><span class="tm">${r[0]} – ${r[1]}</span><div><b>${r[2]}</b><small>${r[3]}</small></div><em>${CAT[r[4]].n}</em></li>`).join('');
+    cn.textContent = f.n; cs.textContent = `${f.r.length} ${f.r.length===1?'actividad':'actividades'}`; ch.textContent = `${f.a} – ${f.b}`;
+    const counts = CAT.map(()=>0); f.r.forEach(r=>counts[r[4]]++);
     const mx = Math.max(...counts);
     pls.forEach((p,k)=>{ p.querySelector('em').textContent = counts[k]; p.querySelector('.bar span').style.width = (counts[k]/Math.max(mx,1)*100)+'%'; p.classList.toggle('zero', counts[k]===0); });
     bodyG.innerHTML = '';
-    dots = f.a.map((a,k)=>({e: el('circle', {r:9, fill:PIL[a.p].c}, bodyG), a: k/f.a.length*Math.PI*2, p:a.p}));
+    dots = f.r.map((r,k)=>({e: el('circle', {r:8, fill:CAT[r[4]].c, stroke:CAT[r[4]].s||'none', 'stroke-width':2}, bodyG), a: k/f.r.length*Math.PI*2, p:r[4]}));
     applyHp();
   }
   function applyHp(){
@@ -1738,91 +2278,14 @@ const hooks = {};
   }
 })();
 
-/* ---- PIEZA 7 · flujo económico (slide 10) + pedido interactivo ---- */
-(() => {
-  const svg = document.getElementById('flowsvg'), NS='http://www.w3.org/2000/svg';
-  const el = (t, a={}, p=svg) => { const e = document.createElementNS(NS, t); for(const k in a) e.setAttribute(k, a[k]); p.appendChild(e); return e; };
-  const SRC = [
-    {id:'propia', n:'01', t:'Recaudación propia', s:'Fondos propios del festival', y:28},
-    {id:'canjes', n:'02', t:'Canjes con sponsors', s:'Acuerdos de visibilidad', y:160},
-    {id:'food',   n:'03', t:'Food trucks', s:'Almuerzo y merienda', y:292}
-  ];
-  const DST = ['Speakers','Impresión','Merch','Música','Comida'].map((t,i)=>({id:t, t, y: 8 + i*78}));
-  const LK = [
-    ['canjes','Speakers','canje'],['canjes','Impresión','canje'],['canjes','Merch','canje'],['canjes','Música','canje'],
-    ['propia','Speakers','propia'],['propia','Impresión','propia'],['propia','Merch','propia'],['propia','Música','propia'],
-    ['food','Comida','food']
-  ];
-  const SW = 270, SH = 92, DX = 570, DW = 210, DH = 56;
-  const lg = el('g');
-  const nodes = {};
-  SRC.forEach(s => {
-    const g = el('g', {class:'src', 'data-id':s.id, transform:`translate(0 ${s.y})`});
-    el('rect', {width:SW, height:SH}, g);
-    const n = el('text', {x:20, y:30, class:'n'}, g); n.textContent = s.n;
-    const t = el('text', {x:20, y:56, class:'t'}, g); t.textContent = s.t;
-    const sb = el('text', {x:20, y:77, class:'s'}, g); sb.textContent = s.s;
-    nodes[s.id] = {g, x: SW, y: s.y + SH/2};
-  });
-  DST.forEach(d => {
-    const g = el('g', {class:'dst', 'data-id':d.id, transform:`translate(${DX} ${d.y})`});
-    el('rect', {width:DW, height:DH}, g);
-    const t = el('text', {x:20, y:35, class:'t'}, g); t.textContent = d.t;
-    nodes[d.id] = {g, x: DX, y: d.y + DH/2};
-  });
-  const links = LK.map(([a,b,k]) => {
-    const A = nodes[a], B = nodes[b], mx = (A.x+B.x)/2;
-    const p = el('path', {class:'lk '+k, d:`M${A.x} ${A.y} C${mx} ${A.y} ${mx} ${B.y} ${B.x} ${B.y}`}, lg);
-    return {a, b, p};
-  });
-  const legend = el('g', {class:'legend', transform:'translate(0 412)'});
-  [['canje',C.cian,'Canje'],['propia',C.platino,'Aporte propio'],['food',C.verde,'Food trucks']].forEach(([k,c,t],i) => {
-    el('line', {x1:i*170, y1:-4, x2:i*170+26, y2:-4, stroke:c, 'stroke-width':2, 'stroke-dasharray': k==='propia'? '2 5' : '5 6', opacity: k==='propia'? .6 : 1}, legend);
-    const tx = el('text', {x:i*170+36, y:0}, legend); tx.textContent = t;
-  });
-  function focus(id){
-    if(!id){ svg.classList.remove('focus'); Object.values(nodes).forEach(n=>n.g.classList.remove('hi')); links.forEach(l=>l.p.classList.remove('hi')); return; }
-    svg.classList.add('focus');
-    const hit = new Set([id]);
-    links.forEach(l => { const on = l.a===id || l.b===id; l.p.classList.toggle('hi', on); if(on){ hit.add(l.a); hit.add(l.b); } });
-    Object.entries(nodes).forEach(([k,n]) => n.g.classList.toggle('hi', hit.has(k)));
-  }
-  Object.entries(nodes).forEach(([k,n]) => { n.g.addEventListener('mouseenter', () => focus(k)); n.g.addEventListener('mouseleave', () => focus(null)); });
-
-  // pedido: marcar / anotar en vivo (se guarda en este navegador)
-  const KEY = 'orbyt-s21-pedido';
-  let state = {};
-  try{ state = JSON.parse(localStorage.getItem(KEY) || '{}'); }catch(e){ state = {}; }
-  const save = () => { try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} };
-  const items = [...document.querySelectorAll('#s10 .ask li')];
-  items.forEach(li => {
-    const k = li.dataset.k, note = li.querySelector('.note'), nb = li.querySelector('.nb');
-    const s = state[k] || {};
-    li.classList.toggle('done', !!s.done);
-    if(s.note){ note.textContent = s.note; li.classList.add('has-note'); }
-    li.addEventListener('click', e => {
-      if(e.target.closest('.note') || e.target.closest('.nb')) return;
-      const st = state[k] = state[k] || {}; st.done = !st.done; li.classList.toggle('done', st.done); save();
-    });
-    nb.addEventListener('click', e => { e.stopPropagation(); li.classList.add('editing'); note.focus({preventScroll:true}); });
-    note.addEventListener('input', () => { const st = state[k] = state[k] || {}; st.note = note.textContent.trim(); li.classList.toggle('has-note', !!st.note); save(); });
-    note.addEventListener('blur', () => li.classList.remove('editing'));
-    note.addEventListener('keydown', e => { if(e.key==='Enter'){ e.preventDefault(); note.blur(); } });
-  });
-  document.getElementById('askreset').onclick = () => {
-    state = {}; save();
-    items.forEach(li => { li.classList.remove('done','has-note','editing'); li.querySelector('.note').textContent = ''; });
-  };
-})();
-
 /* ---- slide 11 · credenciales con evidencia (drawer) ----
    ✏️ Fotos: poné las imágenes en ./assets/ con estos nombres. Si no existen, se ve un placeholder. */
 (() => {
   const CREDS = [
-    {k:'S21', t:'Egresados de la Siglo 21', p:'Somos egresados de la Siglo 21 y tenemos un estudio de branding propio.', img:'./assets/s21.jpg'},
+    {k:'TFG', t:'Nació en esta universidad', p:'ORBYT es la materialización del Trabajo Final de Grado de Pedro Saravia en la Licenciatura en Diseño Gráfico de la Universidad Siglo 21, presentado en 2025. Realizarlo en la universidad donde nació es parte esencial de la propuesta.', img:'./assets/tfg.jpg'},
+    {k:'×2',  t:'Dos ediciones de CTRL G', p:'Organizamos por nuestra cuenta dos ediciones de CTRL G, un evento de networking para creativos: unas 60 personas en la 1.ª edición, con entradas agotadas en una hora, y unas 150 en la 2.ª, con entrada paga. Hoy tiene una comunidad de unas 400 personas, y Red Bull ya trabajó con nosotros como partner.', img:'./assets/ctrlg.jpg'},
     {k:'FIE', t:'Foro Internacional de Emprendedores', p:'Lideramos la comunicación y la producción del Foro Internacional de Emprendedores (FIE) de Junior Achievement.', img:'./assets/fie.jpg'},
-    {k:'×2',  t:'Dos ediciones de CTRL G', p:'Ya realizamos dos ediciones de CTRL G, nuestro evento de networking para creativos, muy bien recibidas por la comunidad.', img:'./assets/ctrlg.jpg'},
-    {k:'TFG', t:'Nació en esta universidad', p:'ORBYT nació como Trabajo Final de Grado en la Licenciatura en Diseño Gráfico de la Siglo 21, y hoy cuenta con un equipo organizado por áreas para llevarlo a la realidad.', img:'./assets/tfg.jpg'}
+    {k:'★',   t:'Un estudio de branding propio', p:'Los fundadores de ORBYT tenemos un estudio de branding propio.', img:'./assets/estudio.jpg'}
   ];
   const dr = document.getElementById('drawer'), panel = dr.querySelector('.panel');
   const dk = panel.querySelector('.dk'), h3 = panel.querySelector('h3'), p = panel.querySelector('p');
@@ -1847,6 +2310,223 @@ const hooks = {};
   dr.querySelector('.bd').onclick = close;
   panel.querySelector('.x').onclick = close;
   panel.querySelectorAll('.nav button').forEach(b => b.onclick = () => show(idx + +b.dataset.d));
+})();
+
+/* ============ v3 · navegación interna (índice y referencias cruzadas) ============ */
+document.addEventListener('click', e => {
+  const b = e.target.closest && e.target.closest('[data-go]');
+  if(!b) return;
+  const k = slides.findIndex(s => s.id === b.dataset.go);
+  if(k >= 0){ e.stopPropagation(); go(k); }
+});
+document.getElementById('ibtn').onclick = () => go(slides.findIndex(s => s.id === 'vista'));
+
+/* ---- 4 · calendario de mayo de 2027 ---- */
+(() => {
+  const g = document.getElementById('calgrid');
+  ['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'].forEach(d => { const e = document.createElement('div'); e.className='dw'; e.textContent=d; g.appendChild(e); });
+  const first = (new Date(2027,4,1).getDay()+6)%7; // lunes = 0
+  for(let i=0;i<first;i++){ const e=document.createElement('div'); e.className='d empty'; g.appendChild(e); }
+  for(let d=1; d<=31; d++){
+    const e = document.createElement('div'); e.className = 'd';
+    const wd = (first + d - 1) % 7;
+    let tag = '';
+    if(wd===6) e.classList.add('sun');
+    if(d>=17 && d<=29) e.classList.add('rg');
+    if(d===18){ e.classList.add('am'); tag='Armado'; }
+    if(d===20){ e.classList.add('am'); tag='Desarme'; }
+    if(d===25){ e.classList.add('fe'); tag='Feriado'; }
+    if(d===19){ e.classList.add('ev'); tag='ORBYT'; }
+    e.innerHTML = `${d}${tag?`<small>${tag}</small>`:''}`;
+    g.appendChild(e);
+  }
+})();
+
+/* ---- 4 · dos escenarios: con todos los espacios o solo el auditorio ---- */
+(() => {
+  const box = document.getElementById('lanes'), cap = document.getElementById('tcap');
+  const T0 = 8.5*60, T1 = 18.5*60, P = m => ((m - T0)/(T1 - T0)*100).toFixed(2)+'%';
+  const hm = s => { const [h,m] = s.split(':').map(Number); return h*60+m; };
+  const LANES = [
+    {n:'Auditorio', full:[['9:30','10:30',C.verde],['11:00','16:30',C.cian],['17:00','18:00',C.verde]], solo:[['8:30','18:30',C.platino]]},
+    {n:'Aulas', full:[['11:00','16:30',C.platino]], solo:[]},
+    {n:'Patio', full:[['8:30','18:30',C.bruma]], solo:[]}
+  ];
+  const rows = LANES.map(l => { const r = document.createElement('div'); r.className='lane'; r.innerHTML = `<span>${l.n}</span><div class="bar"></div>`; box.appendChild(r); return r; });
+  const TXT = {full:'Con auditorio, aulas y patio, la grilla corre con actividades en paralelo.', solo:'Si solo contamos con el auditorio, el evento se reorganiza en una grilla única.'};
+  function set(v){
+    document.querySelectorAll('#tecnica .ttog button').forEach(b => b.classList.toggle('on', b.dataset.v===v));
+    LANES.forEach((l,i) => {
+      const bar = rows[i].querySelector('.bar'); bar.innerHTML = '';
+      l[v].forEach(([a,b,c]) => { const s = document.createElement('i'); s.className='seg'; s.style.left = P(hm(a)); s.style.width = `calc(${P(hm(b))} - ${P(hm(a))})`; s.style.background = c; bar.appendChild(s); });
+      rows[i].classList.toggle('off', !l[v].length);
+    });
+    cap.textContent = TXT[v];
+  }
+  document.querySelectorAll('#tecnica .ttog button').forEach(b => b.onclick = () => set(b.dataset.v));
+  set('full');
+})();
+
+/* ---- 6 · las dos capas del día ---- */
+(() => {
+  const svg = document.getElementById('layersvg'), NS='http://www.w3.org/2000/svg';
+  const el = (t,a={},p=svg) => { const e=document.createElementNS(NS,t); for(const k in a) e.setAttribute(k,a[k]); p.appendChild(e); return e; };
+  const X0 = 150, X1 = 890, T0 = 8.5*60, T1 = 18.5*60;
+  const hm = s => { const [h,m]=s.split(':').map(Number); return h*60+m; };
+  const X = s => X0 + (hm(s)-T0)/(T1-T0)*(X1-X0);
+  ['8:30','10:30','12:30','14:30','16:30','18:30'].forEach(t => { el('line',{x1:X(t),y1:16,x2:X(t),y2:300,stroke:'rgba(227,227,227,.08)'}); const tx=el('text',{x:X(t),y:322,'text-anchor':'middle',class:'hr'}); tx.textContent=t; });
+  // bandas "sin nada en paralelo"
+  [['9:30','10:30'],['17:00','18:00']].forEach(([a,b]) => { el('rect',{x:X(a),y:10,width:X(b)-X(a),height:290,fill:'rgba(162,198,23,.10)',stroke:'rgba(162,198,23,.5)','stroke-dasharray':'3 5'}); });
+  const t1 = el('text',{x:X('9:30')+4,y:296,class:'hr'}); t1.textContent='sin nada en paralelo';
+  // capa 1
+  const l1 = el('text',{x:0,y:70,class:'ln'}); l1.textContent='Grilla principal';
+  const l1b = el('text',{x:0,y:88,class:'ln'}); l1b.textContent='· Auditorio';
+  const blk = (a,b,y,h,fill,txt,cls='lt') => { el('rect',{x:X(a),y,width:X(b)-X(a),height:h,fill}); if(txt){ const narrow = X(b)-X(a) < 120; const t=el('text',{x: narrow ? (X(a)+X(b))/2 : X(a)+10, y:y+h/2+5, class:cls, 'text-anchor': narrow?'middle':'start', style: narrow?'font-size:11.5px':''}); t.textContent=txt; } };
+  blk('9:30','10:30',44,56,C.verde,'Magistral');
+  blk('11:00','16:30',44,56,C.cian,'Charlas, podcast, debate y revisión de portfolios');
+  blk('16:30','17:00',44,56,C.platino,'');
+  blk('17:00','18:00',44,56,C.verde,'Magistral');
+  // capa 2
+  const l2 = el('text',{x:0,y:170,class:'ln'}); l2.textContent='En paralelo';
+  const l2b = el('text',{x:0,y:188,class:'ln'}); l2b.textContent='· Aulas y patio';
+  blk('11:00','16:30',144,56,C.platino,'Talleres, rondas íntimas y co-diseño');
+  el('rect',{x:X('8:30'),y:222,width:X('18:30')-X('8:30'),height:26,fill:C.bruma});
+  const t2 = el('text',{x:X('8:30')+10,y:240,class:'lt2'}); t2.textContent='Instalaciones todo el día: photo spot, muestra de pósters y mural';
+})();
+
+/* ---- 7 · actividades, con objetivo, público y forma de participar ---- */
+(() => {
+  const B = [
+    {n:'Aprender', a:[
+      {t:'Conferencias magistrales (2)', d:'Una charla de una hora de un referente de peso, a la mañana y al cierre, sin nada en paralelo.', o:'Traer a Córdoba voces que hoy solo se escuchan viajando, y reunir a todo el público en torno a ellas.', q:'Todos los asistentes.', c:'Abierto.'},
+      {t:'Charlas temáticas', d:'Charlas de 45 minutos sobre áreas concretas del oficio; por ejemplo, branding e identidad visual o IA en el diseño gráfico.', o:'Profundizar en un área mostrando procesos reales: cómo se pensó un proyecto, qué salió mal y qué se aprendió.', q:'Estudiantes y profesionales interesados en cada área.', c:'Abierto.'},
+      {t:'Workshops', d:'Talleres prácticos de hora y media; por ejemplo, de tipografía, motion graphics, packaging o ilustración.', o:'Que cada asistente aprenda haciendo y se vaya con algo hecho.', q:'Estudiantes y diseñadores que quieren sumar una herramienta concreta.', c:'Inscripción previa, con cupo según el aula.'},
+      {t:'Revisión de portfolios y proyectos', d:'Dueños de estudios y agencias revisan en vivo proyectos postulados antes del evento.', o:'Dar devoluciones profesionales sobre trabajos reales y conectar a quienes se forman con quienes contratan.', q:'Estudiantes avanzados, egresados recientes y diseñadores que buscan insertarse o crecer.', c:'Postulación previa del proyecto.'}
+    ]},
+    {n:'Conversar', a:[
+      {t:'ORBYT Podcast', d:'Una entrevista en vivo en el escenario; por ejemplo, sobre diseño en la música.', o:'Mostrar el lado humano del oficio en un formato descontracturado. El material grabado se reutiliza en redes después del evento.', q:'Todos los asistentes.', c:'Abierto.'},
+      {t:'Debate', d:'Dos referentes con miradas opuestas discuten una pregunta del rubro; por ejemplo, si hace falta marca personal para conseguir trabajo. El público participa con preguntas.', o:'Ayudar a formar criterio propio sobre temas en los que circulan muchas opiniones y pocas conversaciones.', q:'Estudiantes y profesionales.', c:'Abierto.'},
+      {t:'Rondas íntimas', d:'Un referente charla con unas 20 personas, sin presentación, como tomando un café.', o:'Permitir un intercambio cercano que en una charla masiva no es posible.', q:'Quienes quieren profundizar en un área o hacer sus propias preguntas a un referente.', c:'Inscripción previa, unas 20 personas por ronda.'},
+      {t:'Preguntas en órbita', d:'Un momento tranquilo en el auditorio, a la hora de la merienda y antes de la conferencia de cierre: durante el día, los asistentes dejan sus preguntas (en tarjetas o desde un formulario) y el presentador las lee a un panel con speakers de la jornada.', o:'Dar lugar a las preguntas que no se hicieron en las charlas, y reunir al público en el auditorio antes de la conferencia de cierre.', q:'Todos los asistentes.', c:'Dejando preguntas durante el día; el presentador elige cuáles se leen.'}
+    ]},
+    {n:'Conectar', a:[
+      {t:'Networking (4 momentos)', d:'Pausas distendidas con música en vivo o DJ: media mañana, almuerzo, merienda y despedida.', o:'Que la gente se conozca y genere vínculos profesionales a lo largo de todo el día, no en un momento aislado.', q:'Todos: estudiantes, egresados, profesionales y speakers. Los pines por área ayudan a romper el hielo.', c:'Abierto.'},
+      {t:'Co-diseño en vivo', d:'Equipos de unas 5 personas, que mezclan estudiantes y profesionales, resuelven una consigna real; por ejemplo, armar un tarifario o manejar a un cliente difícil. Los resultados se presentan en el cierre.', o:'Romper con la soledad del trabajo freelance y mostrar que el diseño también es colectivo.', q:'Estudiantes que quieren trabajar junto a profesionales, y profesionales que quieren compartir su experiencia.', c:'Se arman equipos en el momento.'}
+    ]},
+    {n:'Participar y llevarse algo', a:[
+      {t:'Impresión en vivo', d:'Una estación de serigrafía en el patio donde cada asistente imprime una pieza de ORBYT.', o:'Acercar los procesos de producción gráfica manuales y dejar un recuerdo físico del evento.', q:'Todos los asistentes, de paso.', c:'Abierto.'},
+      {t:'Vasos intervenidos', d:'En los food trucks se entregan vasos blancos y fibrones para dibujarlos mientras se come.', o:'Convertir un momento cotidiano en una experiencia de diseño. Los más creativos se premian en los ORBYT Awards.', q:'Todos los asistentes.', c:'Abierto.'},
+      {t:'ORBYT Photo Spot', d:'Una instalación fotográfica diseñada para el festival, con un fondo tipográfico o una estructura de órbitas.', o:'Generar recuerdo y contenido. Las fotos que se comparten en redes amplían el alcance del evento y de la universidad.', q:'Todos los asistentes, durante toda la jornada.', c:'Abierto.'},
+      {t:'Muestra de pósters', d:'Una exposición de pósters de participantes, abierta todo el día.', o:'Dar visibilidad a diseñadores emergentes y generar conversación entre quienes recorren la muestra.', q:'Diseñadores emergentes que exponen y todos los asistentes.', c:'Los pósters se entregan en la acreditación.'},
+      {t:'Mural colectivo', d:'Un gran afiche con la frase “Después de ORBYT me llevo…”, donde los asistentes dejan una palabra, un mensaje o un dibujo con post-its.', o:'Construir una memoria colectiva del festival. A las 17:30 se fotografía y se imprime en tamaño carta para que cada asistente se lleve una copia en la despedida.', q:'Todos los asistentes.', c:'Abierto.'},
+      {t:'ORBYT Awards', d:'Premios simbólicos y con humor en dos entregas (después del almuerzo y en el cierre); por ejemplo, a la idea más creativa, la más arriesgada, la más graciosa, y al mejor equipo de co-diseño.', o:'Incentivar la participación y cerrar el día con un momento compartido.', q:'Todos los asistentes.', c:'Participando en las actividades del día.'}
+    ]}
+  ];
+  const tabs = document.querySelector('#actividades .actabs'), grid = document.getElementById('acgrid'), det = document.getElementById('acdet');
+  const short = s => { const i = s.indexOf('; por ejemplo'); const j = s.indexOf('. '); let r = s; if(i>0) r = s.slice(0,i)+'.'; else if(j>0 && j < 150) r = s.slice(0,j+1); return r.length > 130 ? r.slice(0,127).replace(/\s+\S*$/,'')+'…' : r; };
+  let cb = -1, ca = 0;
+  const tb = B.map((b,k) => { const e = document.createElement('button'); e.className='actab'; e.innerHTML = `<b>${b.n}</b><span>${b.a.length} ${b.a.length===1?'actividad':'actividades'}</span>`; e.onclick = () => setB(k); tabs.appendChild(e); return e; });
+  function setA(j){
+    ca = j; const a = B[cb].a[j];
+    grid.querySelectorAll('.acc').forEach((c,k)=>c.classList.toggle('on',k===j));
+    det.innerHTML = `<h4>${a.t}</h4><p class="d">${a.d}</p><dl><dt>Objetivo</dt><dd>${a.o}</dd><dt>Para quién</dt><dd>${a.q}</dd><dt>Cómo se participa</dt><dd>${a.c}</dd></dl>`;
+  }
+  function setB(k){
+    if(k===cb) return; cb = k;
+    tb.forEach((t,i)=>t.classList.toggle('on',i===k));
+    grid.innerHTML = B[k].a.map((a,j)=>`<button class="acc" style="--i:${j}"><b>${a.t}</b><p>${short(a.d)}</p></button>`).join('');
+    grid.querySelectorAll('.acc').forEach((c,j)=>{ c.onclick = () => setA(j); c.onmouseenter = () => setA(j); });
+    setA(0);
+  }
+  setB(0);
+})();
+
+/* ---- 9 · en qué se apoya la proyección (CTRL G) ---- */
+(() => {
+  const svg = document.getElementById('ctrlgsvg'), NS='http://www.w3.org/2000/svg';
+  const el = (t,a={},p=svg) => { const e=document.createElementNS(NS,t); for(const k in a) e.setAttribute(k,a[k]); p.appendChild(e); return e; };
+  const L = 250, W = 520, MAX = 500, sc = v => v/MAX*W;
+  const R = [
+    {l:'CTRL G · 1.ª edición', v:60, n:'unas 60 personas · entradas agotadas en una hora', c:C.cian},
+    {l:'CTRL G · 2.ª edición', v:150, n:'unas 150 personas · con entrada paga', c:C.cian},
+    {l:'Comunidad de CTRL G', v:400, n:'unas 400 personas', c:C.bruma},
+    {l:'ORBYT · proyección', v:[300,500], n:'entre 300 y 500 · entrada gratuita', c:C.verde}
+  ];
+  const bars = [];
+  R.forEach((r,i) => {
+    const y = 10 + i*72;
+    const lt = el('text',{x:0,y:y+24,class:'bl'}); lt.textContent = r.l;
+    el('rect',{x:L,y:y+6,width:W,height:26,fill:'rgba(227,227,227,.04)'});
+    if(Array.isArray(r.v)){
+      el('rect',{x:L,y:y+6,width:sc(r.v[0]),height:26,fill:'rgba(162,198,23,.35)'});
+      const b = el('rect',{class:'b',x:L,y:y+6,width:0,height:26,fill:r.c}); bars.push([b,sc(r.v[1])]);
+      el('line',{x1:L+sc(r.v[0]),y1:y,x2:L+sc(r.v[0]),y2:y+38,stroke:C.azul,'stroke-width':2});
+    } else { const b = el('rect',{class:'b',x:L,y:y+6,width:0,height:26,fill:r.c}); bars.push([b,sc(r.v)]); }
+    const nt = el('text',{x:L,y:y+54,class:'bn'}); nt.textContent = r.n;
+  });
+  hooks.convocatoria = {
+    enter(){ bars.forEach(([b])=>b.setAttribute('width',0)); setTimeout(()=>bars.forEach(([b,w])=>b.setAttribute('width',w)), 600); },
+    leave(){}
+  };
+})();
+
+/* ---- 11 · speakers posibles por temática ---- */
+(() => {
+  const SPK = [
+    ['Branding e identidad visual', ['Guille Leal','Sebastián Aguirre','Un/medio','Libertad','Aguantadero de Ideas','Pizca','Grupo Berro']],
+    ['Tipografía', ['Pandaletras','Fontana','Fernanda Cozzi|Buenos Aires','Lo Celso · Pampatype|Córdoba','Juan Lo Bianco|Buenos Aires']],
+    ['Señalética', ['Shakespear']],
+    ['Packaging', ['Diego Giaccone']],
+    ['Motion graphics', ['Mauritens','Andrés Rossi · Wildthings Studio|Córdoba']],
+    ['Ilustración', ['Pilar Dibujito','Andrés Rossi · Wildthings Studio|Córdoba']],
+    ['IA en el diseño gráfico', ['Carlos Carpintero|Buenos Aires','Arturo Moya|docente de la Siglo 21, Córdoba']],
+    ['Marca personal', ['Gio','Guille Leal']],
+    ['Diseño en la música', ['Gio','Kiriacos']],
+    ['Opinión y debate', ['Manusito','Foro Alfa']],
+    ['Revisión de proyectos', ['Dueños de estudios de branding de Córdoba']]
+  ];
+  const tabs = document.querySelector('#speakers .sptabs'), panel = document.getElementById('sppanel');
+  let cur = -1;
+  const bt = SPK.map(([t,n],k) => { const b = document.createElement('button'); b.className='spt'; b.innerHTML = `<b>${t}</b><span>${n.length}</span>`; b.onclick = () => set(k); b.onmouseenter = () => set(k); tabs.appendChild(b); return b; });
+  function set(k){
+    if(k===cur) return; cur = k;
+    bt.forEach((b,i)=>b.classList.toggle('on',i===k));
+    const [t,n] = SPK[k];
+    panel.innerHTML = `<span class="cap">Temática</span><h3>${t}</h3><div class="spnames">${n.map((x,i)=>{ const [a,b] = x.split('|'); return `<span style="--i:${i}">${a}${b?`<small>${b}</small>`:''}</span>`; }).join('')}</div><p class="tag">Referentes posibles · no confirmados</p>`;
+  }
+  set(0);
+})();
+
+/* ---- 12 · el mismo valor, con más o menos recursos ---- */
+(() => {
+  const MIN = ['El auditorio con sonido y proyección','Las conferencias y charlas','Al menos un workshop','Las rondas íntimas','Los momentos de networking','La acreditación con certificado','Un presentador','El equipo organizador'];
+  const MAX = ['Música en vivo o DJ','Food trucks','Impresión en vivo','Photo spot','Merch','Premios para los ORBYT Awards','Pantallas fuera del auditorio'];
+  const svg = document.getElementById('sossvg'), NS='http://www.w3.org/2000/svg', list = document.getElementById('slist');
+  const el = (t,a={},p=svg) => { const e=document.createElementNS(NS,t); for(const k in a) e.setAttribute(k,a[k]); p.appendChild(e); return e; };
+  const CX = 410, CY = 410, R1 = 190, R2 = 330;
+  const r2 = el('circle',{class:'ring',cx:CX,cy:CY,r:R2,stroke:C.cian,'stroke-width':1.4,'stroke-dasharray':'4 8'});
+  const r1 = el('circle',{class:'ring',cx:CX,cy:CY,r:R1,stroke:C.verde,'stroke-width':1.6});
+  el('circle',{cx:CX,cy:CY,r:92,fill:C.verde});
+  const c1 = el('text',{x:CX,y:CY-6,'text-anchor':'middle',class:'ctr'}); c1.textContent = 'El mismo';
+  const c2 = el('text',{x:CX,y:CY+24,'text-anchor':'middle',class:'ctr'}); c2.textContent = 'objetivo';
+  const place = (arr, R, col, off) => arr.map((t,i) => {
+    const a = -Math.PI/2 + off + i/arr.length*Math.PI*2, x = CX + Math.cos(a)*R, y = CY + Math.sin(a)*R;
+    const g = el('g');
+    el('circle',{cx:x,cy:y,r:8,fill:col},g);
+    const right = Math.cos(a) > 0.15, left = Math.cos(a) < -0.15;
+    const tx = el('text',{x: x + (right?16:left?-16:0), y: y + (Math.abs(Math.cos(a))<=0.15 ? (Math.sin(a)<0?-18:26) : 5), 'text-anchor': right?'start':left?'end':'middle', class:'lbl'}, g);
+    tx.textContent = t; return g;
+  });
+  const g1 = place(MIN, R1, C.verde, 0), g2 = place(MAX, R2, C.cian, Math.PI/7);
+  function set(v){
+    document.querySelectorAll('#sostiene .stog button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
+    const arr = v==='min' ? MIN : MAX, col = v==='min' ? C.verde : C.cian;
+    list.innerHTML = arr.map((t,i)=>`<li style="--i:${i}"><i style="background:${col}"></i>${t}</li>`).join('');
+    g2.forEach(g=>g.style.opacity = v==='min' ? .25 : 1); r2.style.opacity = v==='min' ? .3 : 1;
+    g1.forEach(g=>g.style.opacity = 1);
+  }
+  document.querySelectorAll('#sostiene .stog button').forEach(b=>b.onclick=()=>set(b.dataset.v));
+  set('min');
 })();
 
 /* ============ inicio ============ */
