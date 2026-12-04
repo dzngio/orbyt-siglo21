@@ -857,6 +857,205 @@ body.is-light #progress{background:var(--orbyt-bruma-oceanica)}
 #s11 .creds{margin-top:110px}
 #s11 .hint11{margin-top:24px}
 
+/* ================= VERSIÓN MÓVIL (pantallas angostas: body.mobile) =================
+   Las slides se apilan y se recorren con scroll, a una columna y con textos legibles. */
+body.mobile, html:has(body.mobile){overflow:auto!important;overflow-x:hidden!important;height:auto!important}
+body.mobile #viewport{position:relative;inset:auto;overflow:visible}
+body.mobile #stage{position:relative;left:auto;top:auto;width:100%;height:auto;transform:none!important}
+body.mobile #lightbg,body.mobile #ui,body.mobile #overview,body.mobile #progress{display:none!important}
+body.mobile section.slide{position:relative;inset:auto;visibility:visible;opacity:1;pointer-events:auto;padding:72px 22px 64px;min-height:auto;transition:none;border-bottom:1px solid var(--brand-border);overflow:hidden}
+body.mobile section.slide.light{background:var(--orbyt-platino)}
+body.mobile .logo-corner{display:none}
+body.mobile .kicker{font-size:12px;letter-spacing:.12em}
+body.mobile #ctrlgsvg .bl{font-size:22px}body.mobile #ctrlgsvg .bn{font-size:18px}
+
+/* tipografía */
+body.mobile .slide .h1{font-size:34px!important;line-height:1.08!important;max-width:none!important;margin-top:18px!important}
+body.mobile .slide .display{font-size:40px!important;line-height:1.02!important}
+body.mobile .slide .lead{font-size:18px!important;max-width:none!important}
+body.mobile .slide p,body.mobile .slide li,body.mobile .slide dd{max-width:none!important}
+body.mobile .cap{font-size:11px}
+
+/* todo lo posicionado vuelve al flujo */
+body.mobile #s1 .bajada,body.mobile #s1 .keys,body.mobile #s3 .src,body.mobile #s4 .pillars,body.mobile #s7 .wrap,body.mobile #s7 .note,
+body.mobile #s9 .take,body.mobile #s8 .pillars8,body.mobile #cronsvg,body.mobile #s8 .agenda,body.mobile #vista .vindex,
+body.mobile #pedido .pl-l,body.mobile #pedido .pl-r,body.mobile #pedido .offer,body.mobile #pasos .close,body.mobile #pasos .contact,
+body.mobile #pasos .pos4,body.mobile .acgrid,body.mobile .acdet,body.mobile .mfoot,body.mobile #mapsvg,body.mobile #campus{position:relative!important;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;width:auto!important}
+
+/* portada */
+body.mobile #s1{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+body.mobile #s1 .logo{width:78%}
+body.mobile #s1 .lema{font-size:26px;margin-top:34px}
+body.mobile #s1 .psub{font-size:16px}
+body.mobile #s1 .bajada{margin-top:36px;font-size:12px}
+body.mobile #s1 .keys{display:none}
+
+/* vistazo */
+body.mobile #vista .vhead{grid-template-columns:1fr;gap:16px}
+body.mobile #vista .vhead .logo{width:150px}
+body.mobile #vista .vlema{font-size:20px}
+body.mobile #vista .vkick{text-align:left;font-size:11px}
+body.mobile #vista .vcards{grid-template-columns:1fr;gap:10px;margin-top:24px}
+body.mobile .vc{min-height:0;padding:18px}
+body.mobile .vc p{font-size:15.5px}
+body.mobile .vc .vbig{font-size:44px}
+body.mobile #vista .vindex{margin-top:28px}
+body.mobile .vrow{flex-direction:column;gap:8px;margin-bottom:14px}
+body.mobile .vlvl{width:auto;flex-direction:row;gap:10px;align-items:baseline}
+body.mobile .vrow button,body.mobile .n2idx button{font-size:15px;padding:12px 16px}
+
+/* problema + mapa */
+body.mobile #s2 .cols{grid-template-columns:1fr;gap:20px;height:auto}
+body.mobile #s2 .left{gap:22px}
+body.mobile .mctl{flex-direction:column;gap:14px}
+body.mobile .mcap{font-size:20px;min-height:0}
+body.mobile #s2 .facts{grid-template-columns:1fr}
+body.mobile #s2 .fact{border-right:none!important;padding:16px 0 4px!important}
+body.mobile #s2 .fact .big{font-size:26px}
+body.mobile .mapcol{height:auto}
+body.mobile #mapsvg{height:auto!important;aspect-ratio:560/900;max-height:70vh;margin:0 auto;display:block}
+
+/* manifiesto */
+body.mobile #s3 .pre{font-size:20px;margin:22px 0 28px}
+body.mobile #s3 .post{font-size:19px;margin-top:30px;gap:14px}
+body.mobile #s3 .post::before{width:40px}
+
+/* concepto */
+body.mobile #s4 .top{grid-template-columns:1fr;height:auto;gap:10px}
+body.mobile #s4 #sys{width:100%!important;height:auto!important;aspect-ratio:760/610;margin-top:10px}
+body.mobile #s4 .stamp{flex-wrap:wrap;border-radius:20px;font-size:15px}
+body.mobile #s4 .pillars{grid-template-columns:1fr;margin-top:24px}
+body.mobile .pillar h3{font-size:26px}
+
+/* origen y objetivos · qué gana */
+body.mobile .ogrid{grid-template-columns:1fr;gap:34px;margin-top:10px}
+body.mobile .otext{font-size:17px}
+body.mobile .ogen p{font-size:19px}
+body.mobile .olist span{font-size:16.5px}
+body.mobile .ggrid{grid-template-columns:1fr;gap:10px;margin-top:24px}
+body.mobile .gc{min-height:0;padding:20px}
+body.mobile .gc h4{font-size:21px}
+
+/* fecha */
+body.mobile .fgrid{grid-template-columns:1fr;gap:28px;margin-top:10px}
+body.mobile .fdate{font-size:52px}
+body.mobile .fhour{font-size:20px}
+body.mobile .flist li{font-size:16px}
+body.mobile .cal{margin-top:0!important}
+body.mobile .calhead{flex-direction:column;gap:4px}
+body.mobile .calhead b{font-size:24px}
+body.mobile .calgrid{gap:4px}
+body.mobile .calgrid .d{height:50px;padding:5px 6px;font-size:15px}
+body.mobile .calgrid .d small{font-size:8px;left:5px;bottom:4px;letter-spacing:.02em}
+body.mobile .callegend{gap:12px;font-size:12px}
+
+/* espacios (campus) */
+body.mobile #campus{height:auto!important;aspect-ratio:1120/920;margin:20px -10px 0}
+body.mobile #s7 .wrap{margin-top:10px}
+body.mobile .spi b{font-size:18px}
+body.mobile #s7 .note{margin-top:16px;text-align:left}
+
+/* técnica */
+body.mobile .tgrid{grid-template-columns:1fr;gap:28px;margin-top:20px}
+body.mobile .tblock p{font-size:16.5px}
+body.mobile .ttog{flex-wrap:wrap;border-radius:18px}
+
+/* pedido */
+body.mobile #pedido{padding:0}
+body.mobile #pedido .pl-l{padding:72px 22px 30px}
+body.mobile #pedido .zero{font-size:72px;margin-top:20px}
+body.mobile #pedido .offer{margin-top:28px}
+body.mobile #pedido .offer p{font-size:18px}
+body.mobile #pedido .pl-r{padding:24px 22px 40px}
+body.mobile .ped{grid-template-columns:1fr}
+body.mobile .ped b{font-size:19px}
+
+/* próximos pasos */
+body.mobile .steps{grid-template-columns:1fr;gap:6px;margin-top:30px}
+body.mobile .st{padding:0 0 18px 40px;border-left:1px dashed var(--orbyt-cian-fuerte);margin-left:10px}
+body.mobile .st::before{left:-12px;top:0}
+body.mobile .st b{font-size:19px}
+body.mobile .stline{display:none}
+body.mobile #pasos .close{font-size:32px;margin-top:36px}
+body.mobile #pasos .contact{text-align:left;margin-top:24px}
+body.mobile #pasos .pos4{width:150px;margin-top:28px}
+
+/* nivel 2 */
+body.mobile #nivel2 .n2{font-size:46px!important}
+body.mobile .n2idx{grid-template-columns:1fr;margin-top:30px}
+
+/* cómo es el día */
+body.mobile .dgrid{grid-template-columns:1fr;gap:30px;margin-top:20px}
+body.mobile #layersvg{width:100%!important;height:auto!important;aspect-ratio:900/330}
+body.mobile .dnotes{grid-template-columns:1fr;margin-top:20px}
+body.mobile .fmts dt{font-size:18px}
+
+/* actividades */
+body.mobile .actabs{width:auto;overflow-x:auto;gap:18px;margin-top:20px}
+body.mobile .actab{flex:none}
+body.mobile .actab b{font-size:18px;white-space:nowrap}
+body.mobile .acgrid{grid-template-columns:1fr;margin-top:18px}
+body.mobile .acc{min-height:0}
+body.mobile .acdet{margin-top:22px}
+body.mobile .acdet h4{font-size:26px}
+body.mobile .acdet dd{font-size:17px}
+
+/* qué se lleva */
+body.mobile #s9 .take{grid-template-columns:1fr 1fr!important;gap:10px;margin-top:24px}
+body.mobile #s9 .tk{min-height:300px!important;padding:16px!important}
+body.mobile #s9 .tk.hero{grid-column:1 / 3;min-height:180px!important}
+body.mobile #s9 .tk h4{font-size:18px!important}
+body.mobile #s9 .tk p{font-size:14px}
+body.mobile .badge{width:120px;height:160px}
+
+/* público */
+body.mobile #s6 .grid{grid-template-columns:1fr;height:auto;gap:10px}
+body.mobile #orbsvg{width:100%;height:auto!important;aspect-ratio:900/880}
+body.mobile #gain{min-height:230px}
+body.mobile #s6 .gpanel .who{font-size:24px}
+body.mobile #s6 .gpanel p{font-size:19px}
+
+/* convocatoria */
+body.mobile .cvgrid{grid-template-columns:1fr;gap:30px;margin-top:10px}
+body.mobile .cvgrid > div:last-child{padding-top:0}
+body.mobile #ctrlgsvg{width:100%!important;height:auto!important;aspect-ratio:860/300}
+
+/* cronograma */
+body.mobile #cronsvg{width:100%!important;height:auto!important;aspect-ratio:700/760;margin-top:10px}
+body.mobile #s8 .pillars8{width:auto!important;margin-top:10px}
+body.mobile #s8 .agenda{margin-top:10px}
+body.mobile #flist li{grid-template-columns:12px 84px 1fr!important}
+body.mobile #flist li em{display:none}
+
+/* speakers · marcas · sostenibilidad */
+body.mobile .spgrid{grid-template-columns:1fr;gap:24px;margin-top:20px}
+body.mobile .sppanel h3{font-size:28px}
+body.mobile .spnames span{font-size:18px;padding:10px 16px}
+body.mobile .mgrid{grid-template-columns:1fr;gap:10px}
+body.mobile .mc{min-height:0}
+body.mobile .mfoot{grid-template-columns:1fr;gap:22px;margin-top:30px}
+body.mobile .sgrid{grid-template-columns:1fr;gap:10px}
+body.mobile #sossvg{width:100%!important;height:auto!important;aspect-ratio:1;margin-top:10px}
+body.mobile .stog{flex-wrap:wrap;border-radius:18px}
+
+/* equipo */
+body.mobile #s11 .grid{grid-template-columns:1fr!important;gap:30px}
+body.mobile .tstats b{font-size:48px}
+body.mobile .team{grid-template-columns:1fr}
+body.mobile #s11 .creds{margin-top:0!important}
+body.mobile #s11 .creds li{grid-template-columns:64px 1fr 34px}
+body.mobile #s11 .creds .k{font-size:30px}
+body.mobile #s11 .creds b{font-size:20px}
+
+/* drawer a pantalla completa */
+body.mobile #drawer{position:fixed}
+body.mobile #drawer .panel{width:100%;padding:70px 22px 30px;overflow:auto}
+body.mobile #drawer .dk{font-size:44px}
+body.mobile #drawer h3{font-size:28px}
+body.mobile #drawer p{font-size:17px}
+body.mobile #drawer .photo{height:240px;margin-top:24px;flex:none}
+body.mobile #jumpback{left:16px;bottom:16px}
+
 @media (prefers-reduced-motion:reduce){
   .a,.slide.active .a{transform:none!important;transition-duration:200ms!important}
   .grain{animation:none}
@@ -1381,11 +1580,17 @@ const C = {azul:'#001A25', platino:'#E3E3E3', verde:'#A2C617', cian:'#4AB9AD', b
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const TILT = -23.5 * Math.PI/180;
 const modal = {open:false, close(){}};
+// Versión móvil: en pantallas angostas las slides se apilan y se recorren con scroll.
+const isNarrow = () => innerWidth < 900;
+const MOBILE = isNarrow();
+if(MOBILE) document.body.classList.add('mobile');
+addEventListener('resize', () => { if(isNarrow() !== MOBILE) location.reload(); });
 const easeOrbit = t => t<.5 ? 4*t*t*t : 1-Math.pow(-2*t+2,3)/2;
 
 /* ============ escenario escalado ============ */
 const stage = document.getElementById('stage');
 function fit(){
+  if(MOBILE) return;
   const s = Math.min(innerWidth/1920, innerHeight/1080);
   stage.style.transform = `translate(-50%,-50%) scale(${s})`;
 }
@@ -1400,6 +1605,7 @@ const progress = document.getElementById('progress');
 
 function go(i){
   i = Math.max(0, Math.min(N-1, i));
+  if(MOBILE){ if(modal.open) modal.close(); cur = i; slides[i].scrollIntoView({behavior:'smooth', block:'start'}); history.replaceState(null,'','#'+(i+1)); return; }
   if(i===cur) return;
   if(modal.open) modal.close();
   const vp = document.getElementById('viewport'); vp.scrollLeft = vp.scrollTop = 0;
@@ -1420,6 +1626,7 @@ document.getElementById('prev').onclick = () => go(cur-1);
 document.getElementById('next').onclick = () => go(cur+1);
 
 addEventListener('keydown', e => {
+  if(MOBILE){ if(modal.open && e.key==='Escape') modal.close(); return; }
   const tg = e.target;
   if(tg && (tg.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(tg.tagName))){ if(e.key==='Escape') tg.blur(); return; }
   if(modal.open){ if(['Escape','ArrowLeft','ArrowRight',' ','PageUp','PageDown','g','G'].includes(e.key)){ e.preventDefault(); modal.close(); } return; }
@@ -1749,7 +1956,7 @@ const hooks = {};
 
   // ===== planta isométrica en SVG puro: se ve siempre primero y queda si no hay conexión/WebGL =====
   const iso = box.querySelector('svg.iso'), NSI = 'http://www.w3.org/2000/svg';
-  const LITE = /[?&](lite|offline)\b/.test(location.search);
+  const LITE = MOBILE || /[?&](lite|offline)\b/.test(location.search);
   const isoG = [], isoL = [];
   let isoPulse = [], isoPeople = [], isoRun = false, isoT = 0;
   // vista desde el sur-sureste (como las fotos aéreas de referencia)
@@ -2568,8 +2775,22 @@ document.getElementById('ibtn').onclick = () => go(slides.findIndex(s => s.id ==
 
 /* ============ inicio ============ */
 const start = Math.max(0, Math.min(N-1, (parseInt(location.hash.slice(1))||1)-1));
+if(MOBILE){
+  // en el celular cada sección se activa (animaciones y piezas interactivas) al entrar en pantalla
+  const on = new Set();
+  const io = new IntersectionObserver(es => es.forEach(en => {
+    const s = en.target, k = slides.indexOf(s);
+    if(en.isIntersecting){
+      s.classList.add('active');
+      if(!on.has(s.id)){ on.add(s.id); hooks[s.id]?.enter?.(); }
+      halo.to(k); cur = k;
+    } else if(on.has(s.id)){ on.delete(s.id); hooks[s.id]?.leave?.(); }
+  }), {threshold:0.12});
+  slides.forEach(s => io.observe(s));
+  if(start > 0) setTimeout(() => slides[start].scrollIntoView({block:'start'}), 300);
+}
 halo.a = {...HS[start]}; halo.from={...HS[start]}; halo.to_={...HS[start]};
-requestAnimationFrame(()=>go(start));
+if(!MOBILE) requestAnimationFrame(()=>go(start));
 })();
 </script>
 </body>
